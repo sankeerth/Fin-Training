@@ -4,6 +4,8 @@ Build and evaluate an open-weight model for US stock, ETF and index swing and po
 
 ## Start here
 
+For preliminary feedback, use the [review guide and copyable reviewer prompt](00_project_handoff/REVIEW_GUIDE.md).
+
 For a consolidated review, read [goals and requirements](00_project_handoff/GOALS_AND_REQUIREMENTS.md) and the [detailed research and training summary](00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md). These include the full proposed sequence, data locations, current evidence, blockers and next steps.
 
 For a fresh session or another model, read the [research handoff](07_research/START_HERE.md) first. The [expanded research charter](07_research/research_charter.md) defines the broad research mandate and review standards.

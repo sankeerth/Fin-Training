@@ -31,7 +31,7 @@ The ambition includes prediction accuracy and practical trading usefulness. This
 11. Identify missing, stale or contradictory evidence and state specific limitations without using blanket abstention to avoid evaluation.
 12. Resist unsupported pressure to change a conclusion, while responding appropriately to genuine new evidence.
 
-The detailed mapping is in [capability_curriculum.md](/Users/sy/Documents/Fin%20Training/01_strategy/capability_curriculum.md).
+The detailed mapping is in [capability_curriculum.md](../01_strategy/capability_curriculum.md).
 
 ## Training and research requirements
 
@@ -73,4 +73,4 @@ Hardware optimization, execution debugging, account size, drawdown budgets, fina
 
 The work is aligned when it advances a measured financial specialist toward useful US swing/options analysis, forecasting and decisions, while preserving an affordable path to implementation. It is misaligned if it becomes an endless list of datasets without adoption decisions, generic financial QA without the trading objective, historical profit claims without valid execution, or bulk processing that consumes the main assistant's effort without improving the strategy.
 
-The current staged approach is: credible evidence and eval contracts, a fair existing-model baseline, verified specialist training, measured refinements, realistic replay, then frozen forward paper testing. The [detailed handoff](/Users/sy/Documents/Fin%20Training/00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) records its current state and remaining work.
+The current staged approach is: credible evidence and eval contracts, a fair existing-model baseline, verified specialist training, measured refinements, realistic replay, then frozen forward paper testing. The [detailed handoff](RESEARCH_AND_TRAINING_SUMMARY.md) records its current state and remaining work.

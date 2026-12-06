@@ -8,7 +8,7 @@ Build an open-weight financial specialist for US stocks, ETFs, indexes and commo
 
 Start from a capable existing instruction/post-trained checkpoint, establish a fair baseline, then use a small verified supervised fine-tuning dataset. Add more complex post-training only when an observed failure justifies it. Keep changing market facts in dated evidence retrieval, reliable calculations in tools and economic outcomes in an independently checked ledger. This is the current strategy recommendation; it has not yet been validated by training results.
 
-The complete user requirements are in [GOALS_AND_REQUIREMENTS.md](/Users/sy/Documents/Fin%20Training/00_project_handoff/GOALS_AND_REQUIREMENTS.md). This handoff consolidates the present state; the linked catalogs and technical documents remain the detailed evidence. No complete internet/GitHub survey or complete free Yahoo archive is claimed.
+The complete user requirements are in [GOALS_AND_REQUIREMENTS.md](GOALS_AND_REQUIREMENTS.md). This handoff consolidates the present state; the linked catalogs and technical documents remain the detailed evidence. No complete internet/GitHub survey or complete free Yahoo archive is claimed.
 
 ## What is saved and what has actually run
 
@@ -44,7 +44,7 @@ No checkpoint has been downloaded, run through this evaluation suite, fine-tuned
 | `07_research/` | Evidence registers, code findings, synthesis, decisions and continuation queue |
 | `08_artifacts/` | Artifact-location guidance; no bulk training corpus is stored here |
 
-For a fresh session, read this summary and the requirements, then [AGENTS.md](/Users/sy/Documents/Fin%20Training/AGENTS.md), [START_HERE.md](/Users/sy/Documents/Fin%20Training/07_research/START_HERE.md), [post_training_program.md](/Users/sy/Documents/Fin%20Training/01_strategy/post_training_program.md), [evaluation_blueprint.md](/Users/sy/Documents/Fin%20Training/04_evaluation/evaluation_blueprint.md) and [first_training_corpus_plan.md](/Users/sy/Documents/Fin%20Training/03_data/first_training_corpus_plan.md). Consult the catalogs for evidence rather than repeating discovery or treating old recommendations as proven results.
+For a fresh session, read this summary and the requirements, then [AGENTS.md](../AGENTS.md), [START_HERE.md](../07_research/START_HERE.md), [post_training_program.md](../01_strategy/post_training_program.md), [evaluation_blueprint.md](../04_evaluation/evaluation_blueprint.md) and [first_training_corpus_plan.md](../03_data/first_training_corpus_plan.md). Consult the catalogs for evidence rather than repeating discovery or treating old recommendations as proven results.
 
 ## System responsibilities
 
@@ -62,7 +62,7 @@ Financial diagnostic checkpoints include Salesforce Llama-Fin-8b and TheFinAI Fi
 
 Numerical forecast controls start with base rates, random walks, simple momentum, trailing volatility/EWMA and a tabular model. Optional pretrained tools include Chronos-2, TimesFM 2.5, Moirai 2.0 and FinCast, subject to artifact and overlap checks. None has run. A marginal quantile forecast is not a joint price path or a ready-made barrier/option-profit probability.
 
-The model-selection record is [02_models/model_selection.md](/Users/sy/Documents/Fin%20Training/02_models/model_selection.md). Exact revisions, tokenizer/chat template, thinking mode, precision, tool schema and budgets must be frozen before execution.
+The model-selection record is [02_models/model_selection.md](../02_models/model_selection.md). Exact revisions, tokenizer/chat template, thinking mode, precision, tool schema and budgets must be frozen before execution.
 
 ## The full training sequence
 
@@ -122,7 +122,7 @@ First verify cash/share/contract transitions with an independent ledger. Then as
 
 Freeze the model, adapter, tools, prompts and strategy before forward paper evaluation. Log all eligible forecasts and decisions, including no-trade and unresolved long-horizon targets. Brokerage and account decisions remain deferred. A few wins or losses must not trigger automatic online fine-tuning.
 
-The operational recipe is [post_training_program.md](/Users/sy/Documents/Fin%20Training/01_strategy/post_training_program.md); all 18 comparisons are in [experiment_register.csv](/Users/sy/Documents/Fin%20Training/05_experiments/experiment_register.csv).
+The operational recipe is [post_training_program.md](../01_strategy/post_training_program.md); all 18 comparisons are in [experiment_register.csv](../05_experiments/experiment_register.csv).
 
 ## How published company and research methods inform this plan
 
@@ -137,11 +137,11 @@ The operational recipe is [post_training_program.md](/Users/sy/Documents/Fin%20T
 | Thinking Machines and the public Bridgewater case | Expert financial document judgments, disagreement review, task batching and optional on-policy feedback |
 | Financial forecasting and trading-agent research | Proper scores, opportunity-selection controls, exact context preservation and separately qualified economic claims |
 
-These are published methods and hypotheses, not access to private internal recipes. The [75-record evidence register](/Users/sy/Documents/Fin%20Training/07_research/post_training_evidence.csv) records what was actually inspected and the limits on transfer.
+These are published methods and hypotheses, not access to private internal recipes. The [75-record evidence register](../07_research/post_training_evidence.csv) records what was actually inspected and the limits on transfer.
 
 ## Training data selection and exact locations
 
-No final accepted training dataset exists yet. The working selection is a set of priority bundles and audit candidates. Source IDs below resolve to complete entries in [source_index.csv](/Users/sy/Documents/Fin%20Training/03_data/source_index.csv). External addresses identify candidate inputs; local planning paths identify instructions, not downloaded payloads.
+No final accepted training dataset exists yet. The working selection is a set of priority bundles and audit candidates. Source IDs below resolve to complete entries in [source_index.csv](../03_data/source_index.csv). External addresses identify candidate inputs; local planning paths identify instructions, not downloaded payloads.
 
 ### Official evidence and concepts
 
@@ -156,7 +156,7 @@ No final accepted training dataset exists yet. The working selection is a set of
 | OIC, Cboe education and OCC, S013/S014/S039/S109 | `https://www.optionseducation.org/`; `https://www.cboe.com/optionsinstitute/learningportal`; `https://infomemo.theocc.com/infomemo/search` | Options concepts and exact contract events |
 | MIT/Yale/NYU, S040/S117/S118 | Official course pages listed in the source index | Selected concepts, exercises, explanations and assumption-sensitive reasoning |
 
-Preparation contracts: [01_official_filings.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/01_official_filings.md), [02_macro_releases_and_vintages.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/02_macro_releases_and_vintages.md) and [05_authors_and_video.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/05_authors_and_video.md).
+Preparation contracts: [01_official_filings.md](../03_data/worker_specs/01_official_filings.md), [02_macro_releases_and_vintages.md](../03_data/worker_specs/02_macro_releases_and_vintages.md) and [05_authors_and_video.md](../03_data/worker_specs/05_authors_and_video.md).
 
 Additional macro sources include Philadelphia Fed SPF, Cleveland nowcasts, GDPNow, FRED-MD/QD, Econoday partner previews, SF Fed Economic Letter, NY Fed Liberty Street Economics, NY Fed surveys and USMPD. Their roles differ: surveys, numerical forecasts, later-published responses, post-event reactions and explanatory research cannot be merged into one generic contemporaneous consensus field. FRASER provides a concrete older-document route, with issue-level coverage/OCR qualification still pending.
 
@@ -179,7 +179,7 @@ Additional macro sources include Philadelphia Fed SPF, Cleveland nowcasts, GDPNo
 
 The published Defeat Beta spec and pinned file listing are the routing authority for the transcript filename. Dataset update times are not article publication times. Compressed files and Parquet LIMIT queries can still move substantial bytes, so later workers must enforce actual byte/time budgets.
 
-The archive plan is [free_archive_access_plan.md](/Users/sy/Documents/Fin%20Training/03_data/free_archive_access_plan.md); extraction instructions are [03_yahoo_and_common_crawl.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/03_yahoo_and_common_crawl.md) and [06_existing_corpora.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/06_existing_corpora.md). Useful partial collections exist; a complete, freely usable, decades-long Yahoo full-text archive has not been established.
+The archive plan is [free_archive_access_plan.md](../03_data/free_archive_access_plan.md); extraction instructions are [03_yahoo_and_common_crawl.md](../03_data/worker_specs/03_yahoo_and_common_crawl.md) and [06_existing_corpora.md](../03_data/worker_specs/06_existing_corpora.md). Useful partial collections exist; a complete, freely usable, decades-long Yahoo full-text archive has not been established.
 
 ### Price history and options observations
 
@@ -191,7 +191,7 @@ QuantConnect/AlgoSeek S158/S159 list free equity/index option data access within
 
 Free equity-history and lifecycle candidates include Stooq, legacy WIKI, Nasdaq directory snapshots, US Markets TimeMachine, selected community panels, pitindex, Stock-Data and filing-based delisting discovery. No broad free survivorship-safe total-return panel has passed qualification. OpenSourceAP S147 offers released factors/portfolio returns as optional controls; its raw reconstruction has separate input dependencies. Paid CRSP, Sharadar, OptionMetrics, Norgate and other feeds remain gap comparisons rather than purchase decisions.
 
-Instructions: [08_equity_history.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/08_equity_history.md) and [04_options_history.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/04_options_history.md). Require stable identities, action conventions, raw versus adjusted bases, actual expiries, deliverables, bid/ask and temporal provenance. Unknown terminal values must not be replaced with invented realized losses.
+Instructions: [08_equity_history.md](../03_data/worker_specs/08_equity_history.md) and [04_options_history.md](../03_data/worker_specs/04_options_history.md). Require stable identities, action conventions, raw versus adjusted bases, actual expiries, deliverables, bid/ask and temporal provenance. Unknown terminal values must not be replaced with invented realized losses.
 
 ### Existing demonstrations and general retention data
 
@@ -199,13 +199,13 @@ NVIDIA S123, `nvidia/Nemotron-SFT-Agentic-Finance-v1`, is a priority tiny audit 
 
 Optional general anchors are S095 `nvidia/Llama-Nemotron-Post-Training-Dataset`, S096 `open-thoughts/OpenThoughts3-1.2M`, S097 `allenai/Dolci-Instruct-SFT` and S098 `Salesforce/APIGen-MT-5k`. Select relevant small slices only after provenance, role formatting and benchmark-overlap checks. Existing financial QA/CoT mixtures are also candidates, not wholesale defaults.
 
-The source-to-task and labeling rules are in [data_design.md](/Users/sy/Documents/Fin%20Training/03_data/data_design.md). An unfilled candidate schema is [post_training_record.template.json](/Users/sy/Documents/Fin%20Training/03_data/post_training_record.template.json); it is not training data. Worker instructions are [07_post_training_data.md](/Users/sy/Documents/Fin%20Training/03_data/worker_specs/07_post_training_data.md).
+The source-to-task and labeling rules are in [data_design.md](../03_data/data_design.md). An unfilled candidate schema is [post_training_record.template.json](../03_data/post_training_record.template.json); it is not training data. Worker instructions are [07_post_training_data.md](../03_data/worker_specs/07_post_training_data.md).
 
 ### Expert authors and subscriptions
 
 The roster includes Kobeissi, Kris Abdelmessih/Moontower, Robert Carver, Adam Grimes, Bill McBride/Calculated Risk, Ernest Chan, Euan Sinclair, tastylive educators, Damodaran, AQR, Alpha Architect, Robot Wealth, QuantStart, Newfound/Corey Hoffstein and other selected viewpoints. Priority is original public writing/slides/transcripts; paid subscriptions are not yet recommended.
 
-Teach verifiable concepts, attributed interpretations and research discipline rather than an individual's style or a policy of copying famous forecasts. Preserve opposing views and failed calls. X API training is excluded from the default route under the terms inspected; separately hosted author material needs its own qualification. Prefer official/publisher transcripts before new YouTube transcription. The full roster and passage audits are in [individual_sources.csv](/Users/sy/Documents/Fin%20Training/03_data/individual_sources.csv) and [author_lesson_audits.md](/Users/sy/Documents/Fin%20Training/03_data/author_lesson_audits.md).
+Teach verifiable concepts, attributed interpretations and research discipline rather than an individual's style or a policy of copying famous forecasts. Preserve opposing views and failed calls. X API training is excluded from the default route under the terms inspected; separately hosted author material needs its own qualification. Prefer official/publisher transcripts before new YouTube transcription. The full roster and passage audits are in [individual_sources.csv](../03_data/individual_sources.csv) and [author_lesson_audits.md](../03_data/author_lesson_audits.md).
 
 ## Data preparation and labeling contract
 
@@ -229,7 +229,7 @@ Economic comparisons must retain every attempted variant and the full eligible o
 
 ## Repository decisions and findings that affect implementation
 
-Use [repository_inventory.csv](/Users/sy/Documents/Fin%20Training/07_research/repository_inventory.csv) and [code_review_findings.md](/Users/sy/Documents/Fin%20Training/07_research/repository_reviews/code_review_findings.md) for exact scope and paths. The principal decisions are:
+Use [repository_inventory.csv](../07_research/repository_inventory.csv) and [code_review_findings.md](../07_research/repository_reviews/code_review_findings.md) for exact scope and paths. The principal decisions are:
 
 - Adapt FinGPT/FinDAP/Fin-R1/Fino1 and other finance work as references, after correcting task-specific provenance, labels and temporal assumptions. FinGPT's inspected forecast teacher sees future-return information, so its rationale recipe is not our default.
 - Qualify a minimal PEFT/TRL or established trainer path rather than adopting a financial research repository's complete stack. Pin code and actual loss/mask behavior.
@@ -277,4 +277,4 @@ These do not prevent curriculum, source indexing, original evaluation design or 
 
 The user wants the main assistant to remain the strategy brain and conserve effort on bulk tasks. Continue independent authorized research across checkpoints, send concise updates and save findings. Do not promise hidden background work, exhaustive internet coverage or uninterrupted runtime. Do not ask again for account balance or hardware details during the current strategy phase.
 
-When updating this handoff, refresh counts from actual CSV/JSONL files, distinguish proposals from executed results, preserve the user requirements and link new evidence. Do not overwrite historical queue entries merely to make old counts look current. Update [START_HERE.md](/Users/sy/Documents/Fin%20Training/07_research/START_HERE.md), [research_tracker.csv](/Users/sy/Documents/Fin%20Training/07_research/research_tracker.csv) and the relevant canonical topic file so a new session can resume without reconstructing the conversation.
+When updating this handoff, refresh counts from actual CSV/JSONL files, distinguish proposals from executed results, preserve the user requirements and link new evidence. Do not overwrite historical queue entries merely to make old counts look current. Update [START_HERE.md](../07_research/START_HERE.md), [research_tracker.csv](../07_research/research_tracker.csv) and the relevant canonical topic file so a new session can resume without reconstructing the conversation.
