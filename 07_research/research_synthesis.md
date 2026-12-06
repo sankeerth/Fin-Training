@@ -1,0 +1,95 @@
+# Research synthesis and revised plan
+
+## Recommended direction
+
+Build a small, auditable US financial analysis model with reliable tools and staged trading evaluations. Start from a general instruction checkpoint, establish baselines, then perform targeted SFT. Use existing components selectively. Prioritize credible free sources; postpone paid acquisition until a measured coverage gap warrants it. Research findings support this direction but do not establish a profitable trading policy.
+
+## What the survey changes
+
+1. Add a matched domain-adaptation experiment informed by [FinDAP](https://github.com/SalesforceAIResearch/FinDap) and [AdaptLLM](https://github.com/microsoft/LMOps/tree/main/adaptllm): compare SFT alone with domain text plus instruction replay followed by the same SFT, or reading-comprehension transformations. Avoid assuming raw continued pretraining always helps.
+2. Add an existing financial checkpoint, Salesforce Llama-Fin-8b, as a diagnostic comparison after resolving its model/base/data terms. It is not automatically the model to train, and evaluation overlap must be considered.
+3. Audit free Yahoo-derived corpora and Common Crawl before paid news. Separate full text from summaries and publication claims from preserved snapshots.
+4. Make timestamp validation a training-data gate. FNSPID preprocessing and FinGPT retrospective explanation generation show concrete risks worth preventing in our own pipeline.
+5. Treat bloggers as attributed interpretation sources. Do not promote author sentiment, popularity or self-reported performance into financial truth or future-return labels.
+6. Exclude X API content from the default fine-tuning corpus under the agreement inspected. Seek usable original publications and official data instead.
+7. Prefer Qlib-inspired numerical baselines and LEAN/Optopsy candidates over building all financial simulation and indicator code from scratch. No framework is selected until assumptions and data contracts fit.
+
+## Proposed component choices
+
+| Component | Initial choice | Reason and alternatives |
+|---|---|---|
+| Language model | Qwen3-8B remains provisional initial control | Compare Qwen3.5-9B and a qualified financial checkpoint; do not choose by finance branding |
+| Training objective | SFT first | CPT/instruction-replay and preferences are evidence-driven branches |
+| Training implementation | Minimal pinned PEFT/TRL or a qualified LLaMA-Factory/Axolotl recipe | Finance research scripts are references, not infrastructure commitments |
+| Numerical forecasts | Simple rules plus a tabular model | Establish whether text/model training contributes anything |
+| Financial calculations | Deterministic tools and verified formulas | Model explains and uses results; tests catch unit and convention mistakes |
+| News ingestion | Small provider-neutral schema; free archives/official sources first | OpenBB and FinNLP provide patterns, not archive rights/completeness |
+| Knowledge retrieval | As-of evidence store with original/version metadata | Retrieval indices enforce timing and split isolation |
+| Equity replay | Compare Qlib/LEAN and lightweight alternatives | US conventions and realistic fill timing must be explicit |
+| Options research | Optopsy screening and LEAN lifecycle evaluation candidates | Need real historical chains and independent portfolio accounting checks |
+| Agent memory | Minimal rolling evidence first | FinMem-inspired recency only if it beats a simpler baseline |
+| Evaluation | Original capability cases plus selective public benchmarks and prospective testing | General finance scores are insufficient |
+
+## Training experiment sequence
+
+E001: untouched model, no tools vs same model with tools. E002: SFT with the same tools. E003: SFT versus domain adaptation plus the identical SFT, with controlled data/compute comparisons. E004: preference optimization against measured error categories. E005: matched model comparison. E006: incremental economic value and source ablations. Do not run all branches automatically; each branch needs a testable failure/hypothesis.
+
+Use data quality, coverage and reviewer effort as primary scaling controls. Fix the trade horizon and as-of conventions per episode. Add stocks and options cases across days to months; do not truncate curriculum to one broker's present capabilities. Keep numerical prediction, narrative quality and action economics separate.
+
+## Data organization
+
+Raw immutable references and manifests feed normalized article/release/price/contract tables. Derived examples reference those records and their transformations. Train/validation/test registries prevent event/issuer-document duplicates from crossing boundaries. Outcomes and realized returns stay in separate label tables. Keep provenance and quality status on every derived example. Heavy files remain outside the planning workspace.
+
+## What remains unresolved
+
+Exact dataset licenses and rights chains; source-specific date coverage; reconstruction of FinDAP mixtures and loss masking; original revisions for inspected repositories; free historical options breadth/long maturities; survivorship-aware equities; historical consensus; complete Yahoo archive coverage. Repository inventory and source index explicitly distinguish inspected findings from unreviewed leads.
+
+The research is broad but not an exhaustive scan of GitHub or the internet. No training run, historical return replication, paid subscription or bulk corpus acquisition has occurred. Use the tracker to continue evidence gathering rather than treating this checkpoint as a finished market-data due-diligence exercise.
+
+## Further reasoning and data-design findings
+
+Fin-R1 and Fino1 add financial QA SFT-to-verifiable-reward references; consider a tightly scoped numerical-reasoning experiment only after the baseline identifies a need. Fin-o1-8B offers a same-Qwen3-base diagnostic checkpoint pending its gated research/use conditions and benchmark-overlap checks. Trading-R1 is a trading curriculum paper reference, but the current linked repository is a research terminal rather than an established reproduction of its trainer. Keep these artifact identities separate.
+
+The [data-routing blueprint](../03_data/data_design.md) now states what each source should teach, which labels can be calculated, which require reviewer judgment, and what gates a smaller collection/labeling worker must pass. This makes source selection serve capabilities instead of allowing whichever large corpus is easiest to download to determine the model's behavior.
+
+## Public post-training recipes now translated into experiments
+
+The [post-training program](../01_strategy/post_training_program.md) is the operational strategy: fixed evals and a fair untouched baseline; small verified SFT; targeted feedback comparisons; deterministic financial/tool rewards; then a separate proper-score forecasting branch. [The evidence register](post_training_evidence.csv) distinguishes published lab methods from our proposed adaptations. Large-lab flagship recipes are not prerequisites to adapt an already instruction-trained small model.
+
+The first [corpus plan](../03_data/first_training_corpus_plan.md) specifies source bundles and routing. A 1000-example seed mixture is a proposal to test with learning curves, not a proven sufficient dataset size. Teacher fluency, preference agreement and historical prediction correctness are different signals. Exact template masking, reward normalization, loss reduction and inference budgets are experiment variables.
+
+The evaluation suite now includes real-source availability distinctions plus hypothetical index settlement, adjusted deliverables and profitable-direction/unprofitable-option examples. Binary and quantile/interval forecast diagnostics are runnable; independent review, dependence-aware uncertainty and sealed promotion cases remain. Evaluations can proceed before bulk corpus preparation.
+
+Numerical foundation models are optional forecast controls and tools; see [model selection](../02_models/model_selection.md). Generic time-series leaderboard gains do not establish stock-market edge. Qualify their training overlap just as for language checkpoints.
+
+## Latest refinements to the core recommendation
+
+The plan now covers [four financial task environments](../04_evaluation/environment_contracts.md), conditional retention-aware SFT, reviewer-efficient failure selection and explicit continuous forecast scores. These improve the experiment design without committing to every branch. The next operational training sequence remains: adjudicated evals and source pilot, strongest fair untuned baseline, then the smallest intervention that addresses measured failures.
+
+Free-first qualification improved: official MIT/Yale/NYU materials support foundational lessons; a Calculated Risk pre-release archive supplies a concrete reported-consensus lead; OCC memos support exact contract events. Broad historical coverage is still not established by these samples. A Common Crawl browser query reached the real index but the bounded Yahoo endpoint returned HTTP 504; no archive rows were obtained.
+
+A follow-up Yahoo-regression loader inspection found a path-specific auxiliary-feature alignment risk and missing targets converted to zero without a returned item mask. Another factory avoids the alignment issue, and downstream losses were inaccessible. This reinforces using a narrow audited pipeline rather than adopting a research repository's entire data path.
+
+## Further qualification: methods and execution interfaces
+
+The public Bridgewater/Thinking Machines work is especially relevant to expert financial document judgments, but does not establish forecasting or trading skill. The program now separates stored teacher demonstrations, frozen-base retention and student-rollout teacher feedback. Task batching is a controlled conditional comparison rather than a required recipe. Reward-noise research reinforces separate audits of reference answers and verifier equivalence.
+
+External benchmark integration must be tested as software: correct tasks can be misgraded. FinChain supplies useful symbolic designs but its inspected parser/tolerances cannot be our unqualified options oracle; RealFin motivates complete/missing-premise controls. Direct Dolt access is now verified on a tiny sample, while timestamp meaning and long-expiry coverage remain unresolved. No inference, training or economic backtest has run.
+
+## Latest implications for the first execution handoff
+
+The source plan now has stronger concrete free routes: older Commerce/BEA releases through FRASER, Defeat Beta's published Yahoo-derived news/transcript files, NIST Reuters research windows, and named Econoday survey previews on public partner pages. These routes fill different needs; none establishes one complete decades-long news/chain/consensus warehouse. Prefer a bounded metadata and quality pilot over importing every newly found collection.
+
+The first smaller-worker assignment is a proposed 24-task preparation pilot with explicit accepted/rejected/adjudication records, independent checks and a native-template audit. It uses training-owned events/templates, excluding all visible development fixtures. No teacher generation has run. Domain text, verified demonstrations, forecast outcomes and preference judgments have distinct labeling requirements.
+
+The eval starter now has 23 cases and seven source extracts. Binary and continuous quantile diagnostics are runnable; eight continuous engineering tests and a CLI check passed. A source-based CPI case checks arithmetic against a named survey while rejecting invented predictive intervals or preserved-version claims. Expert adjudication, sealed ownership, baseline inference, dependence-aware uncertainty and market replay remain outstanding.
+
+Trading-specific papers sharpen the controls rather than overturning SFT-first. Preserve exact per-turn context if compaction is introduced, compare full eligible opportunity sets, distinguish class/format/tool rewards from proper forecast scores, and keep lawful simple momentum as a benchmark. The refreshed model shortlist includes optional independent-family and larger controls; one frozen model begins adaptation after reviewed baseline results.
+
+Further primary-source qualification separates macro observations from surveys, event-window reactions and model decompositions. NY Fed survey responses gathered before a meeting are published later; USMPD reactions are post-event outcomes; FRED-MD vintage bundles can themselves be rewritten. Each is useful for a different task, but none should acquire an earlier availability timestamp simply from the date it describes. Source records and macro worker instructions preserve these distinctions.
+
+Free equity follow-up adds released OpenSourceAP factors, community index reconstruction, delisting leads and prospective directory capture. The selected membership code enriches historical rows with current metadata; a separate delisting helper assigns assumed loss/recovery policies. Reuse qualified components rather than whole pipelines. Raw prices, exact historical membership, metadata vintages and terminal economic outcomes remain separate qualification problems; paid Norgate is only a gap comparison. No broad survivorship-safe market panel has been established.
+
+## Consolidated review and latest practical routes
+
+The [detailed handoff](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) and [requirements](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) consolidate the current strategy for user review. Public publisher interview text and annotated earnings calls can precede video processing. Official QuantConnect listings offer free hosted equity/index-options data access, with separate local-download products; this is a candidate replay route, not a local training warehouse. Preserve Alpaca indicative versus actual OPRA feed semantics. E018 tests answer-correctness confidence separately from future-event forecasting. These refine the same baseline/verified-SFT-first recommendation; none is a completed model, corpus or replay result.

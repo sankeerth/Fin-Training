@@ -1,0 +1,60 @@
+{
+  "template_only": true,
+  "schema_version": "proposal_v1",
+  "task_id": null,
+  "capability_id": null,
+  "task_family": null,
+  "ownership": {
+    "purpose": null,
+    "split": null,
+    "source_group_ids": [],
+    "event_group_ids": [],
+    "template_family_id": null,
+    "protected_overlap_check_report": null
+  },
+  "origin": {
+    "kind": null,
+    "source_ids": [],
+    "evidence_version_ids": [],
+    "decision_at": null,
+    "availability_audit": null,
+    "transformation_version": null
+  },
+  "student_input": {
+    "messages": [],
+    "tools": [],
+    "allowed_evidence_ids": [],
+    "environment_version": null
+  },
+  "candidate_target": {
+    "messages": [],
+    "teacher_id_and_revision": null,
+    "teacher_prompt_hash": null,
+    "generation_settings": null,
+    "future_outcomes_visible": false,
+    "target_kind": null
+  },
+  "verification": {
+    "checker_versions": [],
+    "numeric_results_ref": null,
+    "claim_source_alignment_ref": null,
+    "temporal_check_ref": null,
+    "context_sufficiency": null,
+    "teacher_answer_correctness": null,
+    "reviewer_and_rubric": null,
+    "status": "unreviewed",
+    "reason_codes": [],
+    "adjudication_ref": null
+  },
+  "serialization": {
+    "tokenizer_revision": null,
+    "chat_template_hash": null,
+    "loss_mask_audit_ref": null,
+    "truncation_check_ref": null
+  },
+  "external_labels": {
+    "outcome_table_ref": null,
+    "reward_reference_ref": null,
+    "preference_pair_ref": null
+  }
+}

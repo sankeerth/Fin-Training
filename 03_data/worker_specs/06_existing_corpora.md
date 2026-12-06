@@ -1,0 +1,25 @@
+# Worker specification for existing financial corpora
+
+## Selection
+
+Audit source_index.csv rows for FinTrain, PIXIU/FIT, Yahoo-derived corpora, FNSPID and CCFinance. Do not download all subsets. Read cards, licenses, file lists and provenance first; pin revisions and choose only subsets serving named capabilities. Record training-use and evaluation-use permissions separately.
+
+## Pilot contract
+
+Stream or project metadata columns where possible. Inspect a bounded sample by year, publisher, task and edge case after collection is authorized. Validate source identity, date precision, original/derived text, language, missingness, duplication, message roles, tokenizer artifacts, generated labels and known benchmark overlap. Uploader tags do not resolve original-content rights.
+
+For FinTrain, inspect how raw text and supervised messages are represented; do not interpret a whole serialized conversation inside an assistant field as a clean demonstration. Rebuild chat formatting for our tokenizer from auditable semantic roles and apply the intended loss mask. For FNSPID, resolve conflicting licensing notices and audit original timestamp parsing before accepting converted dates.
+
+For CCFinance, evaluate availability at the decision timestamp independently of its usable flag; publication date plus later crawl is insufficient proof of that historical text version. Check source-text joins and preserve original text hashes. Do not download embedded vectors when a metadata/text pilot does not need them.
+
+## Split and output
+
+Exclude public benchmark tests and related source contexts from all training and generation. Cluster duplicates before splitting. Keep outcome columns inaccessible to teachers generating contemporary explanations. Deliver candidate subset manifests, rights/quality findings, accepted/rejected examples and estimated usable coverage. Stop at ambiguous provenance, corrupted roles or unexplained date inconsistencies rather than guessing.
+
+## Upstream archive restriction
+
+Fine-News states that its source bulk text is restricted to academic research and that publisher rights remain. Treat it as restricted pending suitability for this project, not a default free trading-model corpus. INFINI-NEWS index/derived metadata terms differ from article-body terms. Its local index also requires a matching engine build; a generic engine can yield incorrect retrievals according to the card. Do not download a terabyte-scale index just to test one publisher.
+
+## Earnings calls and reasoning collections
+
+Qualify Strux and other earnings-call collections separately from ordinary articles. Preserve prepared remarks, speaker roles and Q&A; distinguish call start/end, publication and transcript correction times. Return-based Strong Buy/Buy/Hold classes are future outcomes, not contemporaneous expert labels. Prevent those classes from entering evidence or teacher instructions. For FinCoT/Fin-R1-derived collections, deduplicate original financial QA documents and benchmark questions before training. A teacher's positive judgment is not an independently verified numerical answer.

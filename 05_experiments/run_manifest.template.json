@@ -1,0 +1,90 @@
+{
+  "template_only": true,
+  "run_id": null,
+  "hypothesis_id": null,
+  "purpose": "noncommercial research",
+  "model": {
+    "checkpoint": null,
+    "revision": null,
+    "tokenizer_revision": null,
+    "chat_template_hash": null,
+    "adapter_parent": null
+  },
+  "data": {
+    "training_manifest_hash": null,
+    "validation_manifest_hash": null,
+    "split_policy_version": null,
+    "source_ids": [],
+    "teacher_versions": [],
+    "reviewer_rubric_version": null,
+    "contamination_report": null,
+    "teacher_selection_policy": null,
+    "teacher_tokenizer_alignment": null,
+    "source_event_template_group_manifest_hash": null,
+    "label_maturity_rule": null,
+    "accepted_rejected_audit_manifest_hash": null
+  },
+  "objective": {
+    "method": null,
+    "assistant_observation_masks_verified": false,
+    "loss_reduction": null,
+    "reward_contract_version": null,
+    "advantage_scaling": null,
+    "reference_policy": null,
+    "truncation_policy": null,
+    "divergence_direction": null,
+    "teacher_routing_policy": null,
+    "on_policy_sample_fraction": null,
+    "per_task_reward_scales": null,
+    "format_reward_gating": null
+  },
+  "evaluation": {
+    "development_version": null,
+    "validation_version": null,
+    "sealed_set_accessed": false,
+    "primary_metrics": [],
+    "critical_error_policy": null,
+    "tool_snapshot_hash": null,
+    "forecast_target_version": null,
+    "harness_version": null,
+    "per_task_availability_gate_version": null,
+    "judge_reference_versions": [],
+    "trial_count_and_aggregation": null,
+    "event_cluster_uncertainty_method": null,
+    "comparison_conditions": [],
+    "selection_aware_comparison": {
+      "search_family_id": null,
+      "preregistered_primary_comparison": null,
+      "all_attempts_manifest_hash": null,
+      "loss_or_return_panel_hash": null,
+      "test_implementation_revision": null,
+      "candidate_exclusions_and_reasons": [],
+      "resampling_design": null,
+      "block_length_and_sensitivity": null,
+      "replications_and_seed": null,
+      "independent_trial_count_and_sensitivity": null
+    }
+  },
+  "inference": {
+    "thinking_mode": null,
+    "output_budget": null,
+    "sampling_parameters": null,
+    "candidate_selection_policy": null
+  },
+  "execution": {
+    "code_revision": null,
+    "dependency_lock_hash": null,
+    "seeds": [],
+    "compute_cost": null,
+    "training_tokens": null,
+    "hardware_notes": "deferred until execution",
+    "attempt_registry_path": null,
+    "teacher_and_reviewer_cost": null,
+    "tool_calls_and_failures": null
+  },
+  "results": {
+    "raw_output_paths": [],
+    "failure_report": null,
+    "promotion_decision": null
+  }
+}

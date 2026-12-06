@@ -1,0 +1,43 @@
+# Decision log
+
+| Date | Status | Decision and rationale |
+|---|---|---|
+| 2026-12-04 | Confirmed | Scope US equities and common equity and ETF options; include news and macro |
+| 2026-12-04 | Confirmed | Holding periods can extend to months; 2–20 days was not accepted as a limit |
+| 2026-12-04 | Confirmed | Assistant primarily provides strategic judgment; source indexing rather than dataset collection |
+| 2026-12-04 | Confirmed | Defer hardware tuning, account sizing, drawdown budgets and execution setup |
+| 2026-12-04 | Proposed | Start instruction-model SFT, not foundation training from scratch |
+| 2026-12-04 | Proposed | Qwen3-8B initial reference checkpoint; Qwen3.5-9B later comparison |
+| 2026-12-04 | Proposed | Continued pretraining only as controlled branch if domain gaps justify it |
+| 2026-12-04 | Proposed | Preference training and RL follow evidence of a specific failure, not a mandatory recipe |
+| 2026-12-04 | Required design constraint | Historical LLM replay can be contaminated; use prospective evaluation |
+
+## Missing pieces to resolve during strategy iteration
+
+Define which capabilities belong to the LLM versus numerical forecasting tools; specify representative tasks and rubrics; define horizon taxonomy and data splits; qualify source rights and point-in-time coverage; choose who audits a small demonstration set; establish comparison baselines and statistical acceptance criteria. These are strategy tasks, not a request to settle brokerage settings now.
+
+## Research mandate expansion on 2026 12 04
+
+Confirmed: research broadly across relevant open-source projects and data sources, inspect promising implementations, adopt/adapt useful pieces, and revise the training plan. Maintain a fresh-session handoff and an auditable outline. Include Yahoo Finance, major journalism, credible X/YouTube sources and subscription/archive candidates. Source-specific fetching and cleaning should be specified for later smaller-model execution; small feasibility tests are allowed, bulk preparation is deferred. Historical Yahoo articles are an unresolved access question, not an established downloadable archive.
+
+## Research findings and decisions
+
+- Confirmed: credible free/open sources take priority; paid feeds require a demonstrated gap. Broad research started with the user's authorization.
+- Proposed: adapt FinDAP/AdaptLLM experiment ideas, preserve SFT-first control, and compare an existing financial checkpoint only after terms/overlap review.
+- Findings: free partial Yahoo corpora and Common Crawl routes exist; a complete free Yahoo archive remains unestablished. FelixDrinkall corpus has CC BY-NC-SA restrictions.
+- Findings: timestamp conversion issue in FNSPID processor and outcome-conditioned explanation generation in FinGPT need fixes before reuse. These observations do not establish every published record/result is invalid.
+- Decision: X API content excluded from default model training under the agreement inspected; author-origin material separately qualified.
+- Proposed: qualify direct-provider free options products before paid history; avoid treating community mirrors as vetted primary data.
+- Scope update: the user explicitly included US indexes and index options. Preserve exercise, settlement and deliverable differences from stock/ETF options.
+
+The capability map, horizon proposal, 33 evaluation families, worked fixtures and data-routing blueprint are now written. They remain designs requiring reviewer agreement and implemented checks. Next decisions concern source qualification, answer-key ownership and baseline registration rather than repeating the original scope questions. Financial QA SFT/GRPO recipes from Fin-R1/Fino1 add optional numerical-reasoning comparisons; they do not justify immediate trading RL.
+
+Confirmed in follow-up: continue qualification and refinement; the earlier checkpoint did not finish the research mandate. Evals are a parallel priority and must not wait for all data to be collected. Controlled comparisons mean testing optional changes against fixed baselines, not committing to every stage. A complete free Yahoo archive remains an investigation, not a promised asset. The runnable development starter and scorer have since expanded; see START_HERE.md for current counts. Engineering checks are not model proficiency.
+
+## Continued research, December 5
+
+Confirmed: noncommercial research does not narrow the desired forecasting capabilities; US indexes and index options are included. Public post-training methods from leading labs are references for a detailed specialist program, with private practices explicitly unknown. Continue independent research across intermediate artifacts, subject to actual execution constraints.
+
+Proposed: retain SFT-first and compare preference/verified-reward/forecasting stages separately. A time-series foundation model may be a numerical tool or comparison, not automatically the assistant's replacement. No inference or model-performance conclusions exist. Seven tiny source fact extracts and local scoring tools are the only acquired evaluation material, alongside original hypothetical fixtures.
+
+Further design decisions: qualify public benchmark graders before adopting their scores; retain original sealed cases; use dated evidence at every tool boundary, including direct fetches. Distinguish offline demonstration SFT, retention distillation, on-policy teacher feedback and privileged correction supervision. Teacher routing and task batching remain conditional comparisons. The latest source/repository/research counts and outstanding checks are centralized in START_HERE.md and the tracker.

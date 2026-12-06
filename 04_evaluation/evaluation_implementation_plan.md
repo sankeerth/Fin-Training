@@ -1,0 +1,55 @@
+# Evaluation build plan and data dependencies
+
+## Build evaluations before scaling training data
+
+Evaluation design does not depend on downloading the full corpus. Define the task, observation boundary, output, scorer, failure conditions and data ownership first. A small verified packet is sufficient to start measuring capability. Economic claims require qualified historical data later; knowledge questions cannot establish trading performance.
+
+## Evaluation layers and when they can start
+
+| Layer | Can begin now? | Smallest useful evidence | What must wait |
+|---|---|---|---|
+| Numerical mechanics | Yes; 17 synthetic development cases and scorer now exist | Original self-contained calculations and synthetic snapshots | Broad independent case coverage and held-back promotion set |
+| Evidence and interpretation | Yes, design and original fictional packets | Conflicting release/article snippets with source IDs and availability | Small rights-qualified real releases for external validity |
+| Tool execution | Yes, design; later a small mock tool harness | Fixed tool responses, failures, staleness and argument schemas | Live provider integration, not the complete archive |
+| Historical document reasoning | Design now; run after a small source sample | Preserved release/filing snapshots and independent answer keys | Accurate historical availability and revisions |
+| Forecast skill | Design targets/splits now; score when outcomes exist | Qualified prices plus fixed horizons/universe and timestamped inputs | Sufficient independent out-of-sample episodes |
+| Stock/options backtest | Design accounting and stress cases now | Corporate actions, prices/chains, executable timing and costs | Validated data and replay engine; options P&L needs option observations |
+| Prospective paper test | Design logs and freeze rules now | Frozen model/system, real-time evidence, paper execution | Enough elapsed time and independent decisions, especially long horizons |
+
+## Concrete build sequence
+
+1. **Development checks, implemented starter.** Run self-contained prompts through candidate models later; score typed answers and manually review explanations. Current starter has 17 original synthetic questions plus six original tasks over tiny source fact packets. Local scorer checks are engineering verification, not model results.
+2. **Rubric pilot.** Proposed initial target: five independently authored examples for each of the 33 case families (165 total), stratified for positives, hard negatives and missing evidence. This is a debugging target, not a sufficient sample for proficiency claims. Use a smaller worker for drafts and extraction, then deterministic checks and expert adjudication. Expand based on error diversity and uncertainty rather than row quotas alone.
+3. **Small real-evidence pack.** Choose official macro releases/vintages, company filings/releases and qualified option snapshots. Keep exact evidence IDs, hashes, publication/availability basis and permitted use. Test source contradictions, revised values, unit changes, unavailable chains and decision timing. No decades-long archive is required to reach this milestone.
+4. **Separate development, validation and sealed promotion sets.** Training authors see development cases; model selection uses validation. An independent reviewer retains promotion answers. Separate original documents, events, near duplicates and numerical variants, not just JSON rows. Repository fixtures visible during development are not the sealed test.
+5. **Untuned baseline.** Freeze checkpoint/template, generation settings and evidence/tool versions. Compare no-tool and tool-enabled performance as distinct conditions. Record numerical errors, temporal leakage, citations, feasibility, abstention and tool cost. Diagnose failures before deciding what to label/train.
+6. **Forecast and economic replay.** Register targets and costs; validate engines with hand-derived accounting oracles; use chronological folds, overlap purging and source/event grouping. Train transforms only within training folds. Compare the same decision episodes and portfolio rules across systems.
+7. **Prospective validation.** Freeze system and chosen strategy before recording forward decisions. Keep data versions, recommendations, tool traces, rejected orders, fills, daily mark-to-market and subsequent outcomes. Treat immature long-horizon outcomes as pending, not zero or successful.
+
+## Mandatory case record
+
+case_id and version; capability/family; development/validation/promotion ownership; synthetic versus historical origin; decision_at and horizon; evidence records with availability; exact prompt; allowed tool responses; expected fields; units and tolerances; permitted alternative answers; critical failures; reviewer adjudication; exclusion/duplicate groups; source and transformation provenance. Store expected answers separately from model input.
+
+## What we score and how we compare
+
+Report a per-capability scorecard. Separate exact arithmetic, evidence entailment, temporal validity, tool correctness, mechanical feasibility and uncertainty. Critical errors such as fabricated quotes or use of future releases must remain visible even if average accuracy rises. Blind reviewers to model/adapter identity; double-review a stratified subset and adjudicate disagreement. A second LLM can triage, but cannot certify all financial judgments.
+
+For forecasts use horizon-specific proper probability scores/calibration and numerical errors against unconditional and tabular baselines. For economics report costs, daily mark-to-market, drawdown, exposure, turnover and tail scenarios as well as returns. Log every attempted configuration, including failed ones, before examining a final holdout. Use time/event-aware uncertainty and enough independent episodes; five fixtures per family cannot establish a low failure rate.
+
+[Deflated Sharpe Ratio](https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf) and [Probability of Backtest Overfitting](https://carmamaths.org/resources/jon/backtest2.pdf) are primary methodological references for selection/multiple-testing risks. Qualify assumptions before adding their statistics; neither cures leaked inputs, bad fills or foundation-model memory. Do not use combinatorial validation to silently replace our forward chronological/prospective tests.
+
+## Decisions to fix before promotion testing
+
+Select primary metrics, critical-error policy, uncertainty method, sample/power justification and tolerances before seeing sealed results. Trading capital/risk-budget choices remain deferred as requested; knowledge and extraction evaluation does not depend on them. No universal Sharpe, win-rate or portfolio target is imposed here. A candidate must improve the intended capability without introducing critical regressions; economic improvement needs its own evidence.
+
+## Expansion after post-training literature review
+
+The case index now includes 33 families: user-stance pressure, document instructions, probability consistency, index-option conventions, underlying direction versus option profit, release reissues, output/coverage gaming and evidence-based updates have been added. The starter now has 17 synthetic cases plus six original questions over seven small manually checked BLS/Cboe/Apple/Econoday fact extracts. These extracted records are not raw contemporaneous snapshots; record hashes cover our extracts, not original web pages. They demonstrate useful evaluation work before bulk collection.
+
+For reliability planning, zero observed failures is not zero true error. Under an illustrative independent identically distributed Bernoulli assumption, the one-sided 95% upper bound after zero failures in n cases is 1 - 0.05^(1/n). About 299 genuinely independent cases with zero errors are needed to put that bound below 1%; correlated variants do not supply that independence. Use this only as sample-size intuition, not a certification of market or portfolio risk. A small rubric pilot is for finding mistakes; promotion sample sizes require task-specific uncertainty and dependence assumptions.
+
+## Workflow and continuous-score follow-through
+
+Implement the [four financial environment contracts](environment_contracts.md) as small frozen state/observation tests before historical engine integration. Initial success is correct terminal mechanics and recovery, not a profitable policy. Use independently authored versions for training versus promotion. Prevent policy tools from reading the answer store, outcome table or evaluator source.
+
+The continuous-score contract now has a [runnable quantile diagnostic](continuous_forecast_metrics.py) with eight engineering tests. It pins symmetric quantile levels, median weighting, invalid/missing fallback and single-stratum units. Independently review the schema and cross-check an external reference package before operational use. Both binary and continuous diagnostics remain separate from confidence intervals and economic replay.

@@ -1,0 +1,75 @@
+# Worker specification for macro releases and vintages
+
+## Scope
+
+Proposed pilot of CPI, employment, PCE and FOMC tasks. Use official BLS/BEA/Fed releases plus ALFRED vintages. The official [real-time-period guide](https://fred.stlouisfed.org/docs/api/fred/realtime_period.html) describes realtime_start and realtime_end; omitted values default to current information, which is unsuitable for historical as-of replay.
+
+## Collection contract
+
+Create separate release-event and observation-vintage tables. Store series ID, observation period, unit, seasonal adjustment, value, source, vintage date, precise public release time when known, fetch time and source hash. API keys remain outside logs. Partition by series and vintage/time range within documented limits; checkpoint completed partitions and keep empty/error results distinct.
+
+Do not substitute today's revised BLS/BEA values for original releases. Join an observation to a decision only when its release was publicly available then. A date-only vintage needs a conservative documented rule or an exact release timestamp for intraday tasks. Record changes to release schedules and data definitions.
+
+## Expectations and historical documents
+
+Consensus forecasts require a documented pre-release snapshot. Philadelphia Fed SPF is a separate quarterly expectations source, not a replacement for each CPI/payroll consensus. Missing expectations stay null. FOMC minutes, transcripts and staff forecasts can become public well after the meeting; archive access today is not contemporaneous availability.
+
+## Acceptance
+
+Pilot includes initial/revised releases, a daylight-saving boundary and a delayed-publication document. Validate unit/annualization distinctions and recompute changes independently. Deliver vintage coverage, release links, as-of joins, missing fields and failures. No silent forward/back filling across releases. Financial surprise labels require valid expectations and vintage inputs.
+
+## Forecasts and expectations, expanded source plan
+
+Qualify Cleveland Fed inflation nowcasts and Atlanta Fed GDPNow as named model-forecast baselines. Do not label them market consensus. For GDPNow the official workbook distinguishes a pre-live deep archive (2011Q3–2014Q1) from the archive beginning in 2014Q2. A hindcast calculated later is not a public historical signal. Use update publication times, not simply the time of the economic input release; updates can arrive hours afterward.
+
+Philadelphia Fed Tealbook/Greenbook datasets are useful research material but the projections become public after a roughly five-year lag. They cannot be placed in a historical retail decision packet at the original FOMC meeting date. Keep retrospective educational use separate from tradable evidence. Public FOMC projections, statements, minutes and delayed staff materials are different document types.
+
+A community FRED/calendar collection (S102) provides partial consensus fields and admits approximate dates for many older records. Inspect original generation and joins before any reuse. Do not equate latest FRED observations with initial releases; do not assign every old event a modern standard release hour. Match the exact measure: nominal versus real GDP, year-over-year versus monthly inflation, and commodity PPI versus final-demand PPI. A text label such as replay-ready is not a verification result.
+
+## Free expectation archive pilot
+
+Calculated Risk offers a concrete candidate to test before paid consensus feeds. A January 8, 2015 evening archive post reports 240,000 expected payrolls for the next morning; BLS's January 9 release reports 252,000. Inspect exact original post/version, underlying poll/provider if named, units and release linkage. Do not silently call every reported expectation Bloomberg/Reuters consensus or treat a model nowcast as a survey.
+
+For a bounded pilot select several pre-release posts across eras and event types, including a missing expectation and a changed forecast. Extract indicator/reference period, expected value, mean/median/range if stated, survey/source, posted timestamp/precision, capture/version and actual first-release document ID. Keep source-specific consensus values when providers disagree. Today's retrodated page has lower availability confidence than a preserved contemporaneous capture. If only a post-release article cites an expectation, mark that provenance explicitly rather than relabeling it an independently archived pre-release poll.
+
+## Survey expectations and release consensus have separate contracts
+
+The official [SPF CPI definition](https://www.philadelphiafed.org/surveys-and-data/cpi-spf) is quarterly-average-index growth at an annualized seasonally adjusted rate. Do not subtract that figure from a monthly CPI print and call the difference a release surprise. Store target variable, transformation, reference period, forecast horizon, survey close/publication time and realization vintage. Forecaster cross-sectional dispersion measures disagreement; it is not automatically a predictive interval for inflation. Use a survey's probability/density fields only under their own documented bins.
+
+S127 Finance Calendar is a paid gap candidate, not a free historical consensus solution. Current provider docs separate schedule-only free access from paid figures/history and distinguish official observations from retained release records. No account or API request was made. Only revisit after the Calculated Risk/public pre-release pilot, and require original poll provenance and timestamp/version evidence rather than accepting a marketing coverage number.
+
+For S128 create a metadata-only index first, separating Data Watch release commentary from pre-release outlooks. A bounded pilot should pair one preview and subsequent report with the original government release. Extract expectations provider/statistic if stated; otherwise mark unknown, not Bloomberg/Reuters by inference. Keep report-level publication/capture evidence and chart attribution. S129 supplies a model-news baseline: a release minus the model's expectation is not a market-survey surprise. Example code omits some production inputs; do not claim to reproduce the published nowcast from the repository alone.
+
+## BEA and older Commerce releases: qualified collection route
+
+Start with the [BEA release archive](https://www.bea.gov/news/archive), apply product/year filters, and save a metadata-only manifest before fetching selected documents. The archive explicitly warns that its values may have been superseded. Qualify HTML/PDF duplicates by release identity and content rather than counting both as events. The [April 2000 release](https://www.bea.gov/news/2000/personal-income-april-2000) was readable and contains its stated transmission time and prior-versus-revised observations. A stated release time is evidence about the scheduled publication, not proof of when today's archive copy first appeared. Preserve original units, seasonal adjustment, nominal/real status and reference-year basis. Do not conflate PCE spending growth with PCE price inflation.
+
+For older material, use [FRASER Commerce news title 6148](https://fraser.stlouisfed.org/title/united-states-department-commerce-news-6148). Its [JSON metadata](https://fraser.stlouisfed.org/metadata.php?id=6148&json=1&type=title) was readable; an individual 1947 release citation was visible. This establishes a long-history route, not complete monthly coverage. The metadata advertises a title API, but that endpoint was inaccessible through this research tool; the rendered API documentation did not expose operational instructions. Do not invent an API schema or launch unbounded enumeration. Inspect current documentation and test a bounded metadata request before selecting the worker transport. Record missing years/issues explicitly.
+
+Pilot proposal: six releases across eras, including an original/revised pair and an older scanned item. Save stable title/item IDs, release number, observation period, stated publication date/time with precision, original/capture/version evidence, document hash, page/table/cell coordinates and OCR confidence. Reject uncertain signs, decimal points, parentheses and table-column alignment for human adjudication. Preserve historical GNP/GDP terminology rather than silently renaming series. Separate original issue date from modern digitization date. Acceptance includes independent cell checks and a coverage report; no automatic large OCR run.
+
+[BEA's GDP conventions](https://www.bea.gov/news/gdp-release-additional-information) distinguish advance, second and third estimates, annualized quarterly growth, and later annual/benchmark updates. Third estimates remain revisable. Chained-dollar components generally do not sum to the headline aggregate. Use vintage-specific conventions, not a current definition page as proof of every historical regime. Add paired evals for annualized versus quarter-on-quarter growth and preliminary versus later estimates before training examples are generated.
+
+## Econoday public partner archive: concrete older expectation pilot
+
+S140 adds a named-survey route. The [2010 Fidelity-hosted report](https://fidelity.econoday.com/byshoweventarticle?cust=fidelityFIPlus&fid=445897&lid=0&year=2010) identifies Econoday Consensus Survey and previews the following week's CPI. Its heading and byline have differing dates, both earlier than the release; exact original-publication clock and preserved pre-release version remain unestablished. Follow source-linked archive navigation; the 2010 index endpoint was inaccessible through the research tool. Do not brute-force fid IDs or silently merge partner mirrors.
+
+Proposed pilot: six prespecified previews across event types/eras, including [2005 payrolls](https://fidelity-advisor.econoday.com/byshoweventarticle?fid=757&lid=0&year=2005), one missing survey statistic and one ambiguous source date. Save original URL, article/partner IDs, byline/heading dates separately, preview window, survey attribution, units, target month, point forecast, reported range and timing confidence. Mean/median and sample size stay unknown unless stated. For signed ranges, preserve printed order and numeric endpoints before normalization. Join each to its original government release; preserve all survey versions if found rather than choosing the one nearest the eventual actual.
+
+The visible R006 development case now pairs the 2010 preview with BLS and distinguishes arithmetic from availability evidence. It is excluded from training, including derivative questions on the same source event. The preparation pilot must use different events/templates. An archive page readable today is not proof of unchanged original content; use captured/version evidence where available and retain qualified educational use when replay eligibility remains unknown.
+
+S141 is a lower-priority field/schema lead only. Its claimed structured CSV does not establish survey provenance or point-in-time actuals. No scrape or historical CSV has run here. Paid Econoday enterprise archives and other vendor APIs remain later gap candidates; do not move to them before the free public-preview pilot is measured.
+
+## Public expectations and event-study boundaries
+
+S144's [official schedule](https://www.newyorkfed.org/markets/market-intelligence/survey-of-market-expectations) distinguishes survey distribution/questions from public aggregate results. Current results are published approximately three weeks after the meeting, following minutes. Keep distribution, response, meeting and public-result dates separately; verify historical exceptions. An older pre-meeting response cannot become a public feature at that same meeting merely because it is a forecast. Keep survey redesign/merged populations distinct when building time series.
+
+S145 [USMPD](https://www.frbsf.org/research-and-insights/data-and-indicators/us-monetary-policy-event-study-database/) is a compact public derived artifact with event timestamps and separate statement, conference, combined-event and minutes windows. Qualify a few rows and definitions before acquisition at scale. A 70-minute conference-window return is available after that window, not at its start. Do not include a full-window reaction in a pre-event decision or shorter-window outcome prediction. Inspect any PCA/normalization fitting window and preserve derived-shock revision; raw commercial tick data is not supplied by the existence of these public summaries.
+
+S146 is a model-derived decomposition with an ambiguous class, not direct observed supply/demand truth. Preserve the published method version, input vintage, classification uncertainty and availability; use retrospective conceptual tasks if contemporaneous observations cannot be established. Do not fill missing CPI consensus with this PCE decomposition.
+
+## FRED-MD/QD vintage and correction pilot
+
+S071's [official page](https://www.stlouisfed.org/research/economists/mccracken/fred-databases) gives separate vintage bundles and current-month files. Inventory metadata first; do not fetch the ZIP bundles in this research phase. Preserve header/transform metadata separately from dated rows, and qualify per-series release lags and transformations before estimating factors. Fit any imputation, standardization, PCA and predictive coefficients within permitted training windows.
+
+The [official change log](https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/fredmdchanges0324.pdf) records wrong seasonal-adjustment inputs, changed claims aggregation, volatility-series replacement and retrospective changes to older vintage files, including removal of a series from all vintages in 2024. Thus a vintage-named file retrieved today is not guaranteed to equal the originally distributed bytes. Store retrieval time/hash and known correction provenance. Keep corrected-research and originally-available representations separate where reconstructible; unknown original bytes remain unknown. These findings qualify the shortcut of using current.csv as a historical macro panel.

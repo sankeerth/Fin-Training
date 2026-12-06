@@ -1,0 +1,69 @@
+# Initial model selection
+
+## Proposed first checkpoint
+
+Use [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) as the first text-only instruction-capable baseline and SFT candidate. Its official card identifies Apache 2.0 licensing and tool/agent capabilities. It is a practical reference checkpoint, not a claim of best current quality or financial superiority. Freeze the exact revision and chat template before any comparison.
+
+The project's immediate inputs can be structured prices, calculated indicators and text. Chart images are an optional later ablation, so visual capability is not a starting requirement. Evaluate thinking mode consistently; fix generation settings and output budget across comparisons.
+
+## Candidate sequence
+
+| Candidate | Purpose | Selection condition |
+|---|---|---|
+| Qwen3-8B | Initial baseline and first SFT experiment | Default proposal pending task-level baseline |
+| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | Newer same-scale comparison, official card lists Apache 2.0 | Compare text performance and actual training compatibility; multimodal support alone is not a reason to switch |
+| Qwen3-8B-Base | Controlled continued-pretraining then SFT branch | Only if domain comprehension errors justify it; reverify card before use |
+| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Later capacity comparison | Official post-trained dense card reviewed; select only if measured failures justify scale; no training-fit claim |
+| A different model family | Independent comparison | Review current official cards and licenses at selection time |
+
+Do not select a finance-branded checkpoint based only on benchmark marketing. Establish provenance, training data transparency, temporal contamination, licensing and an untuned baseline.
+
+## Adaptation and resources
+
+Try adapter SFT with quantization as the initial training approach. Feasibility depends on actual VRAM, sequence length, batch size, optimizer, kernels and architecture; no fit or runtime guarantee is made. The desktops are separate: their VRAM is not one shared pool. Defer hardware decisions as requested.
+
+Model cards and PEFT documentation reviewed 2026-12-04. No checkpoint downloaded or benchmarked locally. Newer model releases may exist; this is a bounded shortlist rather than an exhaustive leaderboard review.
+
+## Additional diagnostic candidate from repository research
+
+[Salesforce Llama-Fin-8b](https://huggingface.co/Salesforce/Llama-Fin-8b) is linked to FinDAP and its released training/evaluation resources. Its model card carries a CC BY 4.0 tag and a research-use statement referring to original-data obligations. Resolve model/base/data terms and benchmark overlap before use; do not treat that tag as an uncomplicated deployment license. Evaluate as an existing financial-specialist control, while preserving the general instruction model as the initial adaptation experiment. No candidate has been run locally.
+
+
+[TheFinAI Fin-o1-8B](https://huggingface.co/TheFinAI/Fin-o1-8B) is a particularly useful same-base diagnostic candidate: its card identifies Qwen3-8B plus financial QA SFT/GRPO. The card also requires gated research access and states human-oversight/use conditions despite its Apache tag. Qualify these before use. Compare financial calculations and grounding first; exclude overlapping public benchmarks from evidence of independent improvement. No access form submitted and no weights downloaded.
+
+## Numerical forecasting controls, not replacements for the language model
+
+Keep the financial assistant and numerical forecasters as separately versioned components. First compare historical base rates, random-walk price forecasts, simple momentum/volatility models and a tabular predictor. Then test pretrained time-series tools with the same admissible inputs and origins. An impressive general forecasting benchmark does not establish US stock or options profitability.
+
+| Candidate | Verified public artifact | Project disposition |
+|---|---|---|
+| [Chronos-2](https://huggingface.co/amazon/chronos-2) | Amazon card: 120M, multivariate/covariate support, quantile output, Apache 2.0 | First optional numerical foundation-model control; card and README reviewed, no inference |
+| [TimesFM 2.5](https://huggingface.co/google/timesfm-2.5-200m-pytorch) | Google card: 200M, quantile interface, specified pretraining sources, Apache 2.0 | Independent control; check exact configuration and revision |
+| [Moirai 2.0 small](https://huggingface.co/Salesforce/moirai-2.0-R-small) | Salesforce card: 11.4M, quantile forecasting, missing-value information, noncommercial research terms | Research-eligible small control; no trading evidence inferred |
+| [FinCast](https://arxiv.org/html/2508.19609v1) | Sydney authors' paper: financial time-series pretraining and held-out series benchmarks; [released repo](https://github.com/vincent05r/FinCast-fts) | Financial-specialist diagnostic; underlying training-period/instrument overlap needs qualification |
+
+The [TimesFM repository](https://github.com/google-research/timesfm) currently advertises 3.0 while distinguishing its terms from checkpoints through 2.5. Preserve exact checkpoint identity. The [Chronos repository](https://github.com/amazon-science/chronos-forecasting) displayed a Chronos-3 announcement dated December 6, 2026 during this December 5 review. This date inconsistency is recorded rather than treating that announcement as an established available baseline. The specific earlier Chronos-2 card is the qualified lead above.
+
+Proposed comparison procedure: freeze a modest set of forecast origins, instrument identities, horizons and outcomes; score each component independently before giving its predictions to the LLM. Compare LLM alone, numerical model alone, and LLM plus frozen numerical output. Add news through a separate controlled branch. Fit any ensemble weights or calibration only on training/validation origins.
+
+For each tool response require origin, actual last observation time, input revision, target definition, horizon in trading sessions, preprocessing, quantile levels and model revision. Past-only covariates must stay past-only. Known-future inputs can include genuinely scheduled calendar facts, not realized CPI or earnings values. Transform prices/returns consistently and report results separately by horizon and regime.
+
+Marginal quantiles at several dates do not define a joint price path: do not turn them directly into barrier-touch, stop-loss or path-dependent options probabilities. A sparse quantile grid also does not uniquely identify an arbitrary event probability. Report a specified interpolation/model assumption or obtain a validated distribution/trajectory method. Physical forecasts do not replace risk-neutral option prices. Compare calibration, proper scores and economic results separately; no numerical model has been downloaded or run.
+
+## Exact checkpoint identity and recipe evidence
+
+The current [Fin-o1-8B card](https://huggingface.co/TheFinAI/Fin-o1-8B) distinguishes it from **Fino1-8B**, the earlier Llama-3.1-based model. These similar names are not interchangeable controls. Its current card reports a GRPO-stage summary from training logs, whereas older indexed text contains placeholder hyperparameters. Use the actual pinned artifact/logs and complete reward implementation before reproducing a recipe; reported training hours without matched hardware/context are not an estimate for our machines. This refines the diagnostic candidate, not our first-model recommendation.
+
+## Refreshed shortlist and selection gate, December 5
+
+Qwen3-8B remains the reproducible provisional control, partly because same-base financial checkpoints help isolate the effect of specialization. This is not a preference for older models over measured improvements. Before the first training run, compare it with the already-shortlisted Qwen3.5-9B on the same independently reviewed finance tasks. Freeze one winner for the first adaptation experiment; do not keep changing the backbone while changing data and objective. If a single initial control must be prepared before comparison, use Qwen3-8B as recorded, then challenge it rather than treating it as the final choice.
+
+The refreshed [Qwen3.5-9B card](https://huggingface.co/Qwen/Qwen3.5-9B) describes a post-trained dense language component with vision encoder and hybrid DeltaNet/attention layers. Its family-level MoE description is not proof that this 9B variant is MoE. Qualify the actual architecture and training stack. [Transformers documents](https://huggingface.co/docs/transformers/model_doc/qwen3_5) the supported model interfaces; a working inference interface alone does not validate a quantized adapter/RL recipe.
+
+A useful independent-family candidate is [Google Gemma 4 E4B IT](https://huggingface.co/google/gemma-4-E4B-it), whose official card lists Apache 2.0 and 4.5B effective parameters, approximately 8B including embeddings. Effective count is not total weight memory or a claim of equal capacity to Qwen3-8B. Its native function-call/thinking/turn conventions differ. Evaluate text inputs first; multimodality alone is not an advantage for our initial structured-data task. This is a later control after the first model's pipeline, not an instruction to train three models simultaneously.
+
+[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) now gives a concrete larger dense candidate from an official Apache-tagged post-trained card. It remains conditional on measured capacity limits and later execution feasibility. Do not infer that a model's advertised long context is an affordable or accurate training window. No new weights, packages or benchmarks were acquired.
+
+Selection scorecard: critical mechanics/timing failures; per-capability accuracy and grounded explanation review; structured/tool reliability; inference-budget sensitivity; retention behavior; and reproducibility/adapter support. Forecasting needs its own target-specific tests and numerical controls. Do not combine these into an opaque popularity/leaderboard rank. Pin revision, tokenizer/template, thinking mode, precision/quantization, tool schema, evidence and output budgets. Compare untouched and adapted models under the same conditions.
+
+Terminology: untouched/untuned baseline here means an existing general instruction/post-trained checkpoint before our finance adaptation. A checkpoint explicitly named Base or PT is a pretrained model requiring a different instruction-training comparison. Starting from open pretrained weights is distinct from training an entire foundation model from scratch.
