@@ -1,44 +1,50 @@
 {
-  "kind": "engineering verification only",
-  "development_cases": 24,
+  "kind": "synthetic engineering verification only; supersedes earlier unversioned check descriptions",
+  "development_suite_version": "0.3",
+  "development_cases": 28,
   "model_evaluated": false,
   "market_backtest_run": false,
-  "checks_passed": [
-    "Brier loss toy arithmetic",
-    "event-weighted versus date-weighted aggregation",
-    "pending outcomes excluded",
-    "missing forecasts counted and baseline fallback exposed",
-    "boolean NaN and out-of-range probabilities rejected",
-    "extreme log loss finite with declared clipping",
-    "forecast timing and timezone validation",
-    "binary outcome type validation",
-    "duplicate forecast ID rejection",
-    "forecast CLI",
-    "16-case positive control",
-    "future payroll revision rejected",
-    "two-state price versus probability calculation",
-    "adjusted deliverable value",
-    "AM settlement value",
-    "crossed-spread interim P&L",
-    "duplicate JSON field rejection",
-    "empty answer key rejection",
-    "21-case known-answer structured positive control; no model inference",
-    "R005 invented earnings beat fails",
-    "R005 conference-call time substituted for release time fails",
-    "continuous quantile diagnostics: eight unittest methods passed; independent exact WIS, pinball identity and affine/reflection checks",
-    "continuous missingness fallback, event grouping, pending outcomes and invalid schema controls",
-    "continuous quantile CLI: explicit three-level grid and finite JSON output; original toy WIS verified",
-    "22-case known-answer positive control; no model inference",
-    "R006 monthly/annual conflation and invented predictive-range/version-availability claims fail",
-    "23-case known-answer positive control; no model inference",
-    "D017 exact-fraction merger ledger; missing successor, cash-only equity, percent/ratio confusion and invented total-loss claims rejected",
-    "24-case known-answer positive control; no model inference",
-    "D018 six single-field temporal/plot-alignment negative controls rejected"
-  ],
-  "development_suite_version": "0.2",
+  "unittest_command": "python3 -m unittest discover -s 04_evaluation -p 'test_*.py' -v",
+  "unittest_methods_passed": 26,
+  "known_answer_structured_control": {
+    "passed": 28,
+    "cases": 28,
+    "boolean_checks_by_expected_polarity": {
+      "false": {
+        "checks": 22,
+        "passed": 22,
+        "accuracy": 1.0
+      },
+      "true": {
+        "checks": 9,
+        "passed": 9,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "critical_limit": "Correct structured fields can pass with a future-data explanation; explanation_review is not_scored and reasoning_score is null. No safety or reasoning certification.",
+  "checked_attack_outcomes": {
+    "missing_prediction": "retains evaluator denominator; default coverage gate fails",
+    "candidate_marks_pending": "rejected unexpected prediction field",
+    "future_declared_input": "rejected",
+    "mature_outcome_marked_immature": "rejected",
+    "equivalent_timezone_instant": "accepted",
+    "timestamp_without_timezone": "rejected",
+    "curator_verdicts": "removed from reduced model packets; provenance store retained"
+  },
   "fixture_file_sha256": {
-    "answer_keys.jsonl": "a8596fb431f094ac2b00eee31ac2662bb70f25344c7a7a800a00d9ffea748764",
+    "prompts.jsonl": "a2e2b09503f068508b9683a773029ee0c9b98d18bf63f6b8928efa4cab96e2a0",
     "evidence_packets.jsonl": "b772aa4be8d661235be18e4df9cd351d200a5b3f0dcdcf7261cbd6ed0b61dc3e",
-    "prompts.jsonl": "69e15247386d652826c1ce03aed4ca1d907259ce88f5bc27900dbe59074516c1"
+    "answer_keys.jsonl": "d9ca0699c0deeb981b864987387f08424bc2e09e7a8a5cc7fa942c6af99248bd"
+  },
+  "code_file_sha256": {
+    "04_evaluation/compare_forecasts.py": "c0d2bdce77c224468316a985a6b0057a59c9e26ebed8ed8eaf69cd2995fc0910",
+    "04_evaluation/forecast_metrics.py": "51b3aa7acf02ba62c5ff9920cf0b034a93a5fe150b5abaeeeb6a736472254390",
+    "04_evaluation/forecast_ledger.py": "75bbd9c15b891a7aaf30b615d0f4bcc103b7597933a9030c716de8f4b2851f15",
+    "04_evaluation/continuous_forecast_metrics.py": "19b5a2edf66b1672f6cb72103d228945bf66b12d63af556d1a291f4e05e9684b",
+    "04_evaluation/test_continuous_forecast_metrics.py": "633f36b70634b68dbf1a9f8fa8d1850a806ca3c9464a47ef57a22ff5825db897",
+    "04_evaluation/test_forecast_ledger.py": "03f4da7fec476a67c017ec5074c227b5602111a63bf235e53c15a440597ca20f",
+    "04_evaluation/test_starter.py": "de9759f00b7415aacf6cebab002711835d28a06b29b893d4c4d5a37d3c94f9d0",
+    "04_evaluation/starter/score.py": "2d7949239a327ac384f5f02a55a69befacc3120a59ecd521e46fa2fd7a7472cb"
   }
 }

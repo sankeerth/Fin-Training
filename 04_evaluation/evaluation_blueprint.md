@@ -4,7 +4,7 @@
 
 Maintain three distinct collections: public benchmarks for external comparison, an original project benchmark for relevant skills, and sequential historical/prospective episodes for economic claims. Public benchmarks cannot establish an uncontaminated trading edge. See evaluation_protocol.md for split, fill and statistical rules.
 
-The accompanying evaluation_case_index.csv specifies 33 original case families, not completed labeled examples. Begin with a small adjudicated set per case family and expand by measured failure rates and confidence intervals. Do not generate thousands of answers before the rubric is validated.
+The accompanying evaluation_case_index.csv specifies 34 original case families, not completed labeled examples. Begin with a small applied diagnostic of checkable claims; expand by measured failures and uncertainty. Judgment-only labels require qualified adjudication. Do not generate thousands of answers before the rubric is validated.
 
 ## Scoring
 
@@ -48,7 +48,7 @@ Use FinSearchComp selectively to inspire time-stamped retrieval, historical look
 
 ## Implementation status
 
-The [build plan and dependency map](evaluation_implementation_plan.md) now separates work that can begin immediately from data-dependent economic tests. A [23-case runnable development starter](starter/README.md) supplies original prompts, separate answer keys and a standard-library scorer. Local scorer/oracle checks passed; no candidate model was evaluated. The 33 case-family designs still need broader examples, expert adjudication and independently held-back promotion cases. Do not count engineering checks as model proficiency.
+The [build plan and dependency map](evaluation_implementation_plan.md) now separates work that can begin immediately from data-dependent economic tests. A [28-case runnable development starter](starter/README.md) supplies original prompts, separate answer keys and a standard-library scorer. Local scorer/oracle checks passed; no candidate model was evaluated. The 34 case-family designs still need broader examples, expert adjudication and independently held-back promotion cases. Do not count engineering checks as model proficiency.
 
 ## Trading benchmark inspection update
 

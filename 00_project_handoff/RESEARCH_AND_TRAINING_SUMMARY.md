@@ -6,28 +6,30 @@ Updated December 6, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
 
 Build an open-weight financial specialist for US stocks, ETFs, indexes and common options strategies over days to months and potentially longer. The intended system should understand evidence, calculate correctly, reason through scenarios, forecast with measurable uncertainty and contribute useful trading decisions. Historical backtests and eventual paper trading must test that contribution.
 
-Start from a capable existing instruction/post-trained checkpoint, establish a fair baseline, then use a small verified supervised fine-tuning dataset. Add more complex post-training only when an observed failure justifies it. Keep changing market facts in dated evidence retrieval, reliable calculations in tools and economic outcomes in an independently checked ledger. This is the current strategy recommendation; it has not yet been validated by training results.
+Follow the ordered roadmap: first qualify the untuned forecasting pilot and applied-finance diagnostic, then train a small verified SFT dataset only for measured correctable failures. Add more complex post-training only when an observed failure justifies it. Keep changing market facts in dated evidence retrieval, reliable calculations in tools and economic outcomes in an independently checked ledger. This is the current strategy recommendation; it has not yet been validated by training results.
 
 The complete user requirements are in [GOALS_AND_REQUIREMENTS.md](GOALS_AND_REQUIREMENTS.md). This handoff consolidates the present state; the linked catalogs and technical documents remain the detailed evidence. No complete internet/GitHub survey or complete free Yahoo archive is claimed.
+
+Current counts are generated in [PROJECT_STATUS.json](../07_research/PROJECT_STATUS.json).
 
 ## What is saved and what has actually run
 
 | Asset | Current state | Authoritative local path |
 |---|---|---|
-| Data-source catalog | 246 entries with provenance, access, timing, inspection depth and disposition | `03_data/source_index.csv` |
-| Book/edition catalog | 66 records with exact free/partial access distinctions | `03_data/book_index.csv` |
-| Repository catalog | 114 entries with scoped reuse decisions | `07_research/repository_inventory.csv` |
-| Research-method evidence | 78 records, ranging from abstracts to selected implementation reviews | `07_research/post_training_evidence.csv` |
-| Individual and institutional authors | 25 candidates with access and quality notes | `03_data/individual_sources.csv` |
+| Data-source catalog | Indexed records; live count in generated status | `03_data/source_index.csv` |
+| Book/edition catalog | Edition-specific records; live count in generated status | `03_data/book_index.csv` |
+| Repository catalog | Scoped reuse records; live count in generated status | `07_research/repository_inventory.csv` |
+| Research-method evidence | Evidence records with explicit inspection depth; live count in generated status | `07_research/post_training_evidence.csv` |
+| Individual and institutional authors | Candidates with access/quality notes; live count in generated status | `03_data/individual_sources.csv` |
 | Capability curriculum | 12 areas | `01_strategy/capability_curriculum.md` |
 | Evaluation families | 34 designs | `04_evaluation/evaluation_case_index.csv` |
-| Runnable development tasks | 24 cases: 18 original hypothetical tasks and six original source-based questions | `04_evaluation/starter/fixtures/` |
+| Runnable development tasks | 28 cases: 22 original hypothetical tasks and six original source-based questions | `04_evaluation/starter/fixtures/` |
 | Small source extracts | Seven manually checked BLS, Cboe, Apple and Econoday records | `04_evaluation/starter/fixtures/evidence_packets.jsonl` |
 | Advanced task designs | Eight expert blueprints, nine worked explanations, four proposed task environments | `04_evaluation/` |
-| Worker handoffs | Nine bounded preparation specifications | `03_data/worker_specs/` |
+| Worker handoffs | Ten bounded preparation specifications | `03_data/worker_specs/` |
 | Experiment hypotheses | 18 planned or conditional comparisons | `05_experiments/experiment_register.csv` |
 
-These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and eight continuous-forecast test methods. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
+These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and 26 regression test methods across ledgers, continuous formulas and development fixtures. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
 
 No checkpoint has been downloaded, run through this evaluation suite, fine-tuned or trained. No market backtest or paper-account connection has run. No bulk corpus, full option-history file or large news shard has been acquired. There is no accepted production training corpus or performance-selected final backbone yet. Evaluation fixtures are development assets and must not become training examples.
 
@@ -294,8 +296,17 @@ Archive access has advanced beyond the earlier failure-only state:
 
 Selected companion code received real immutable scoped review. Palomar's example stock builder selects on full-period missingness and has an unresolved upstream-source mismatch. Jansen main is third-edition code; the second edition has its own branch. A public equity sample is distinct from licensed option inputs. Selected HTM implementation assumes prior-quote buybacks, cash-intrinsic expiry and premium-normalized cohort returns. Those disclosed research conventions cannot silently become actual fills, complete physical delivery or funded account ROI. A news KG derivative has a visible geographic-dateline-to-bank linking error; generated entities/themes remain claims to verify, not expert gold. An older FinBERT Yahoo corpus claim has no established reusable full-corpus route.
 
-Live counts are 246 sources, 114 repositories, 78 methods records, 25 author candidates and 66 book/edition records, with nine worker specifications. Source/example data remain candidates; no inference, training or economic replay has run. Resume from START_HERE and the capability-readiness table. The December 5 GitHub ZIP is a frozen earlier snapshot and was not regenerated or pushed during this continuation.
+At the earlier book-research checkpoint, counts were 246 sources, 114 repositories, 78 methods records, 25 author candidates and 66 book/edition records, with nine worker specifications. Source/example data remain candidates; no inference, training or economic replay has run. Resume from START_HERE and the capability-readiness table. The December 5 GitHub ZIP is a frozen earlier snapshot and was not regenerated or pushed during this continuation.
 
 The later historical-company pass adds public annual-report PDFs, a small Columbia/Internet Archive scan/OCR collection, separate NARA record systems and library guides (S234–S239). These have source-specific access and count units, not complete market coverage. Berkshire/Oaktree remain selected financial-concept references; the 1977 Berkshire letter is signed in 1978. The latest book set also includes broader statement-analysis/efficiency classics as secondary references, preserving the swing/options focus.
 
 Chronos-3 (S233) now has pinned public official cards and metadata. It is an optional numerical challenger under E006/E009, with a published January 2025 cutoff claim and separate text-steering/aggregate-output qualification. No service, weights or inference were executed. General time-series benchmark claims do not establish financial accuracy or trading value.
+
+
+## Review-driven execution order — December 6, 2026
+
+The [ordered runbook](../01_strategy/roadmap.md) supersedes earlier stage ordering and convenience quotas. Current counts come from [generated status](../07_research/PROJECT_STATUS.json). Start with an untuned A/B/C forecast comparison and an original applied-knowledge diagnostic; train verified SFT only against a measured correctable failure. Optional advanced training branches are parked. The first ETF/macro pilot is a bounded experiment, not a reduction of the long-term market/options/horizon scope.
+
+The binary/quantile scorers now require evaluator-owned opportunity and outcome stores plus prediction-only submissions. The old combined input is deliberately unsupported. Omission cannot shrink the test population; pending status comes from evaluator maturity rules. Reports distinguish row/session/event weighting, standalone valid-only scores, coverage and model-plus-baseline-fallback scores. A paired moving-block comparison is exploratory, with development-derived statistical settings still pending. The 28-case public starter removes curator verdicts, fixes family/time comparison issues and adds four source-sufficient controls. Twenty-six engineering tests pass; none is a model, safety, reasoning or economic result.
+
+Source-catalog status/disposition columns now use controlled vocabularies; original nuanced notes remain in detail columns. Worker 10 specifies article-version availability and a separately owned outcome ledger. Model cards were pinned again: the inspected Qwen cards did not disclose an explicit cutoff line, leaving historical exposure unresolved. No expert adjudicators, accepted market pilot, measured model fit, teacher selection or corrective corpus are claimed complete. See REVIEW_GUIDE for item-level dispositions and blockers.

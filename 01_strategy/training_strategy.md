@@ -2,7 +2,7 @@
 
 ## Recommendation
 
-Start from an existing instruction-capable open-weight model and perform supervised post-training on high-quality, tool-grounded financial tasks. Establish its untrained baseline first. Do not train a foundation model from scratch for the initial project. Evaluate continued pretraining as a separate branch only if domain comprehension remains a measured bottleneck.
+Follow the [ordered runbook](roadmap.md): first repair evaluation and run a bounded untuned forecasting pilot alongside an applied-finance diagnostic. Start from existing instruction-capable open weights; train verified SFT only after identifying a measured, correctable failure. Do not train a foundation model from scratch for the initial project. Continued pretraining remains a parked branch requiring a measured comprehension gap.
 
 This is a proposed experiment order, not an established winning recipe for trading. QLoRA is a memory-efficient adaptation technique; it does not change the learning objective or prove that finance specialization helps.
 

@@ -1,5 +1,9 @@
 # Research synthesis and revised plan
 
+## Active execution order after review
+
+The [ordered roadmap](../01_strategy/roadmap.md) supersedes the historical experiment sequence below. Active specifications are E001 plus untuned E009: repair the evaluator, qualify dated sources/ledgers, compare A numerical / B cheap text / C frozen LLM fields, and run an applied-knowledge diagnostic. E002 training requires a measured correctable failure and accepted data; all other branches are parked. Current counts are generated in PROJECT_STATUS.json.
+
 ## Recommended direction
 
 Build a small, auditable US financial analysis model with reliable tools and staged trading evaluations. Start from a general instruction checkpoint, establish baselines, then perform targeted SFT. Use existing components selectively. Prioritize credible free sources; postpone paid acquisition until a measured coverage gap warrants it. Research findings support this direction but do not establish a profitable trading policy.
@@ -119,3 +123,9 @@ Risk-book follow-through adds Danielsson's free companion notebook/slides, Gentl
 Wayback now adds a genuine pre-2008 legacy Yahoo route: exact metadata/replay checks reached a February 2000 homepage and an August 2000 Business Wire section/article. Observed old hosts guide later discovery; broad-prefix timeout is not archive absence. OpenStax's public catalog API also resolved its exact 2e PDF, with a successful bounded HEAD check. Archive and book evidence are saved under access_probes; no raw article/book corpus was persisted. The consolidated handoff now incorporates these findings without repeating earlier partial counts.
 
 Further historical sources distinguish public report PDFs, selected university-digitized reports and separate NARA metadata systems. The pre-EDGAR catalog is not a full text warehouse; proposed-sale records are not executed insider trades. Berkshire/Oaktree writing supplies secondary concept material with original dates and selection caveats. Broader finance classics are cataloged without shifting the first corpus into long-term asset allocation. Chronos-3 is now a pinned public numerical candidate, with text/aggregate outputs as separate qualified comparisons and no inference result. Current live totals: 246 sources, 114 repositories, 78 methods records, 25 authors and 66 book/edition records; 34 eval families and 24 development cases.
+
+## Targeted evidence after review
+
+The chronological-control gap now has concrete optional leads (S247–S250; P079–P083), with pinned official metadata, a three-row schema preview and selected loader code. Artifact availability has advanced beyond literature discovery; historical purity, data lineage and actual task performance have not been established. These controls do not replace the first financial instruction model or require new pretraining. No current-model date prompt can erase learned future information.
+
+FRASER title144 (S251) is a free older employment-document route. S252 adds issuer-side ETF identity/definition and file endpoints, while tiny Yahoo/Stooq requests failed without retries. Keep the pilot's official text, event calendar, market close and outcome accounting as separately qualified components. For live totals consult PROJECT_STATUS.json; record count growth is not readiness.

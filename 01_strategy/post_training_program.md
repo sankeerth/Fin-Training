@@ -1,5 +1,7 @@
 # Specialization program: research-to-training recipe
 
+The [ordered runbook](roadmap.md) now governs execution: untuned forecasting and applied-knowledge diagnosis come first; the branches below are conditional references, not required stages.
+
 ## Objective and evidence standard
 
 Develop a model that reliably analyzes and forecasts US stocks, ETFs, indexes and options, using contemporaneous evidence and explicit uncertainty. This is noncommercial research. We adopt publicly supported methods from frontier and open-model teams, then test their value on this task. We cannot reproduce undisclosed internal company recipes merely from model branding. The [paper evidence register](../07_research/post_training_evidence.csv) distinguishes inspected sections, abstracts and our proposed transfers.

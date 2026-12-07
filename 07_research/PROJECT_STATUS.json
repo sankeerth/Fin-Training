@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-07T06:35:52.005827+00:00",
+  "counts": {
+    "sources": 252,
+    "books": 66,
+    "repositories": 115,
+    "methods": 83,
+    "authors": 25,
+    "evaluation_families": 34,
+    "development_cases": 28,
+    "synthetic_cases": 22,
+    "source_cases": 6,
+    "worker_specs": 10,
+    "experiment_hypotheses": 18
+  },
+  "development_boolean_checks": {
+    "expected_true": 9,
+    "expected_false": 22
+  },
+  "active_order": "01_strategy/roadmap.md",
+  "model_run": false,
+  "training_run": false,
+  "market_backtest_run": false,
+  "readiness": "Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending",
+  "counts_mean": "Indexed records and development designs, not qualified corpora or demonstrated skill"
+}

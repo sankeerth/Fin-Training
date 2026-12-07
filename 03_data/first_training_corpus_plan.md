@@ -1,5 +1,7 @@
 # First research corpus: concrete selection and preparation plan
 
+The ordered roadmap now precedes this candidate corpus plan. The 1,000-example mix is a planning allocation, not a quota; prepare only failure-targeted checkable records after the untouched baseline. Discretionary strategy judgments are deferred until qualified adjudication exists.
+
 ## Select by learning objective
 
 The source catalog is a discovery inventory, not a request to import every feed. Start with a small auditable core, establish the baseline, then add source families where failures justify them. The proposed [seed allocation](initial_data_mix.csv) is a learning-curve hypothesis. Keep independent evaluation documents/events out of every training mixture and teacher context.

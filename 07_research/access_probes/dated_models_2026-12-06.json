@@ -1,0 +1,231 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "Metadata/cards only, no weights or dataset rows",
+  "case_sensitive_discovery_note": "author=datedGPT returned empty; search=Dated found lowercase datedgpt artifacts",
+  "artifacts": [
+    {
+      "kind": "models",
+      "id": "datedgpt/datedgpt-2020-instruct",
+      "revision": "407cf0c746be710a268e0ed54c012d43d0453b6c",
+      "gated": false,
+      "card_data": {
+        "language": [
+          "en"
+        ],
+        "tags": [
+          "causal-lm",
+          "llama",
+          "instruction-tuned",
+          "point-in-time",
+          "dated",
+          "lookahead-bias-free"
+        ],
+        "pipeline_tag": "text-generation"
+      },
+      "card_url": "https://huggingface.co/datedgpt/datedgpt-2020-instruct/raw/407cf0c746be710a268e0ed54c012d43d0453b6c/README.md",
+      "card_sha256": "1804cb33402a9bf93760831734b552f937059bd10c1201499ee01addf95178e1",
+      "file_names": [
+        ".gitattributes",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "requirements.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer.model",
+        "tokenizer_config.json",
+        "training_recipe.json"
+      ],
+      "training_recipe": {
+        "url": "https://huggingface.co/datedgpt/datedgpt-2020-instruct/raw/407cf0c746be710a268e0ed54c012d43d0453b6c/training_recipe.json",
+        "sha256": "80461c86ced3850c6e5c81d390fd6360ccd0820ed27502f7cc9b23544d261314",
+        "content": {
+          "base_model": "/data/users/zhenyugao/sjd/last_ckpt/ckpt_model_single_2020_iter_0025000/hf_model",
+          "tokenizer": "/data/users/zhenyugao/sjd/LLaMA-Factory/saves/dated_mining_2013_final_v4_financialv2",
+          "data": "/data/users/zhenyugao/sjd/LLaMA-Factory/data/sft_mixed_pt10tok_2020_with_nyt2k.json",
+          "loss": "model_native",
+          "world_size": 1,
+          "per_device_batch": 1,
+          "gradient_accumulation": 32,
+          "global_batch": 32,
+          "learning_rate": 1e-05,
+          "epochs": 3,
+          "total_steps": 5796,
+          "max_length": 2048,
+          "seed": 42
+        }
+      }
+    },
+    {
+      "kind": "models",
+      "id": "datedgpt/datedgpt-2024-base",
+      "revision": "ed8abac3e81ba4f964fc92cf9e9b412123f681f4",
+      "gated": false,
+      "card_data": {
+        "language": [
+          "en"
+        ],
+        "tags": [
+          "causal-lm",
+          "llama",
+          "point-in-time",
+          "dated",
+          "lookahead-bias-free"
+        ],
+        "pipeline_tag": "text-generation"
+      },
+      "card_url": "https://huggingface.co/datedgpt/datedgpt-2024-base/raw/ed8abac3e81ba4f964fc92cf9e9b412123f681f4/README.md",
+      "card_sha256": "e774fc89327c97742cd97cc511414172ea761ec71d18c8d63825138498fd7a28",
+      "file_names": [
+        ".gitattributes",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer.model",
+        "tokenizer_config.json"
+      ]
+    },
+    {
+      "kind": "datasets",
+      "id": "datedgpt/datedgpt-instruct-train",
+      "revision": "6d028d5f5426641b6f83f623bb3d58f9c6ab7cdc",
+      "gated": false,
+      "card_data": {
+        "pretty_name": "DatedInstruct",
+        "configs": [
+          {
+            "config_name": "2013",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2013-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2014",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2014-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2015",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2015-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2016",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2016-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2017",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2017-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2018",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2018-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2019",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2019-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2020",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2020-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2021",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2021-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2022",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2022-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2023",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2023-instruct-train.json"
+              }
+            ]
+          },
+          {
+            "config_name": "2024",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "datedgpt-2024-instruct-train.json"
+              }
+            ]
+          }
+        ]
+      },
+      "card_url": "https://huggingface.co/datasets/datedgpt/datedgpt-instruct-train/raw/6d028d5f5426641b6f83f623bb3d58f9c6ab7cdc/README.md",
+      "card_sha256": "11b714a89a58157b11e32351f04445a048f4e7bf257344ccdfd5c336c5ec66c4",
+      "file_names": [
+        ".gitattributes",
+        "README.md",
+        "datedgpt-2013-instruct-train.json",
+        "datedgpt-2014-instruct-train.json",
+        "datedgpt-2015-instruct-train.json",
+        "datedgpt-2016-instruct-train.json",
+        "datedgpt-2017-instruct-train.json",
+        "datedgpt-2018-instruct-train.json",
+        "datedgpt-2019-instruct-train.json",
+        "datedgpt-2020-instruct-train.json",
+        "datedgpt-2021-instruct-train.json",
+        "datedgpt-2022-instruct-train.json",
+        "datedgpt-2023-instruct-train.json",
+        "datedgpt-2024-instruct-train.json"
+      ]
+    }
+  ]
+}

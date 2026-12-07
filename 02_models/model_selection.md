@@ -77,3 +77,44 @@ Add it as a challenge to Chronos-2 under E006/E009, without changing the financi
 Optional text steering is a separate ablation: freeze the translator, original as-of documents, statement schema and all costs; then compare with the same numerical model without text. The example uses an external Bedrock LLM and credentials. No service call, install or spend occurred. Scheduled calendar facts may be known-future inputs; realized CPI, earnings or future returns must not be supplied before release. Teacher-generated confident forecasts are not scheduled facts.
 
 The native aggregate head can be investigated for sum/max/min of the **defined target series**. Maximum daily close is not maximum intraday high or arbitrary barrier-touch probability. Even direct aggregate quantiles do not establish a full joint path distribution, stop-fill mechanics or option-return distribution. Preserve earlier marginal-quantile limitations and qualify target-specific calibration. Provider claims of general benchmark improvements do not select a finance winner.
+
+## Review correction: active model sequence, timelines and memory
+
+The [ordered runbook](../01_strategy/roadmap.md) governs execution. Only untuned comparisons are active initially. Add [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) as the smaller same-family inference challenger to Qwen3-8B; its official card declares a 4.0B post-trained model and Apache 2.0. Keep Qwen3.5-9B as an optional challenger if the result could change selection, not a requirement to train several models. Choose the smallest candidate meeting predeclared quality/critical-error/latency criteria within an agreed loss margin. Wide uncertainty means inconclusive, not equivalent. Lock the chosen revision before final testing.
+
+The December 6 [metadata/card probe](../07_research/access_probes/model_timelines_2026-12-06.json) inspected only official metadata and README bytes, not weights. No explicit knowledge-cutoff line was found in the three pinned cards; absence of that line does not establish the absence of later exposure.
+
+| Component | Inspected revision / identity | Advertised base cutoff | Instruction/teacher exposure | Project freeze and test status |
+|---|---|---|---|---|
+| Qwen3-4B | `1cfa9a7208912126459214e8b04321603b3df60c` | Unknown from inspected card | Unknown; card says pretraining and post-training | Not run; no project freeze |
+| Qwen3-8B | `b968826d9c46dd6066d109eabc6255188de91218` | Unknown from inspected card | Unknown; card says pretraining and post-training | Not run; no project freeze |
+| Qwen3.5-9B | `c202236235762e1c871ad0ccb60c8ee5ba337b9a` | Unknown from inspected card | Not established by this probe | Optional; not run |
+| Chronos-3 control | Earlier pinned card in access probes | Provider claims 2025-01-15 | Text translator has its own unresolved exposure | Parked until numerical controls needed |
+| Numerical pilot estimator/calibrator | Exact implementation/configuration pending | Fit-window end must be registered | No future labels in fitting/tuning | Must fill before pilot |
+| Training-data teacher | Not selected; no calls | Must qualify exact artifact | Must obey evidence/time boundary; no outcome-conditioned rationales | Not needed for untuned pilot |
+| Stronger inference reference | Candidate such as already-shortlisted Qwen3.8-27B; not selected | Must qualify | Must qualify | Optional capacity diagnostic, not ground truth |
+
+For each actual run additionally record decision cutoffs, last input availability, label maturity/resolution, source data freeze, model/adapter hash, teacher/calibrator lineage and final test date. An unknown-history current model on old financial events yields retrospective diagnostics, even with correctly dated retrieval. Historical data caps apply to teacher inputs, generated supervision, transforms and tuning, not only the student text file. Refitting after evaluation creates a new version and a new forward evidence record.
+
+### Illustrative storage floors, not measured fit
+
+Decimal GB below use exact bytes-per-parameter assumptions. Actual architecture, quantization metadata, optimizer, master weights, activations, context, batch size, cache, kernels and temporary buffers change the result. Separate desktops do not pool VRAM. No new hardware configuration is requested during strategy design.
+
+| Illustrative parameter count | BF16 weights only (2 bytes) | Raw 4-bit weights only (0.5 bytes) | Full update: weights + gradients + two FP32 moments (12 bytes) | With additional FP32 master copy (16 bytes total) |
+|---|---:|---:|---:|---:|
+| 4.0B | 8.0 GB | 2.0 GB | 48.0 GB | 64.0 GB |
+| 8.2B | 16.4 GB | 4.1 GB | 98.4 GB | 131.2 GB |
+| 9.0B nominal | 18.0 GB | 4.5 GB | 108.0 GB | 144.0 GB |
+| 27B nominal | 54.0 GB | 13.5 GB | 324.0 GB | 432.0 GB |
+
+These are parameter-state arithmetic, not a universal optimizer allocation recipe. Raw 4-bit size excludes scales/zeros and layers left at higher precision. Adapter training keeps the base frozen but adds adapter states and activations; it is the proposed first path, with actual fit measured later at the intended context. Do not claim that an 8B full update fits a nominal 96 GB ceiling, or that adapter training automatically fits. A larger inference reference need not be trained.
+
+## Targeted follow-up: optional dated controls
+
+New source records S247–S250 address the historical-memory gap rather than expand the first training shortlist. [DatedGPT](https://huggingface.co/datedgpt) has public sampled base/instruction cards and year-organized DatedInstruct files; [ChronoGPT/ChronoBERT](https://huggingface.co/manelalab) offers vintage decoder/encoder controls. They remain optional diagnostics, not replacements for the initial capable instruction candidate or evidence of trading edge. The [dated](../07_research/access_probes/dated_models_2026-12-06.json) and [chrono](../07_research/access_probes/chrono_models_2026-12-06.json) probes pin actual artifacts.
+
+DatedGPT-2020-Instruct revision `407cf0c746be710a268e0ed54c012d43d0453b6c` claims a 2020 vintage, approximately 1.3B parameters and 2,048-token context; its card records an October 2026 SFT refresh. Resolve exact year-end boundary, current recipe/data lineage and absent explicit license declaration before acquisition. A historical-vintage checkpoint built later is a reconstructed control; it did not necessarily exist for a real trader in that historical year.
+
+ChronoGPT-Instruct-19991231 revision `297f9ba7262dc86e71084ba214f4ee05a891c638` claims pre-cutoff training, approximately 1.55B parameters, 1,792-token context and MIT. ChronoBERT-20191231 revision `33a5fc6e87910b614cf4319eb995301195d9a99d` is an encoder, not an interchangeable chat backbone. Its card's example code names other vintages; override with the exact approved artifact rather than copying examples literally. Custom decoder loading also needs revision forwarding and matching tokenization; see the code review.
+
+If used, compare one qualified vintage on an eligible subsequent period against the modern extraction arm under matched short-context evidence. Keep an encoder embedding control distinct from a generative extraction control. Smaller context/capacity and different architectures confound a naive ranking. Provider chronology claims, lexical filters and high-confidence date classifiers need independent auditing; they do not certify all hidden training sources or generated implications.

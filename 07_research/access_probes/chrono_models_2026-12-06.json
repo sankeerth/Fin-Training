@@ -1,0 +1,254 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "Metadata and cards only; no weights or data rows",
+  "artifacts": [
+    {
+      "id": "manelalab/chrono-gpt-instruct-v1-19991231",
+      "kind": "models",
+      "revision": "297f9ba7262dc86e71084ba214f4ee05a891c638",
+      "gated": false,
+      "card_data": {
+        "library_name": "pytorch",
+        "license": "mit",
+        "language": [
+          "en"
+        ],
+        "tags": [
+          "chronologically consistent",
+          "instruction following",
+          "modded-nanogpt",
+          "large language model",
+          "lookahead-bias-free"
+        ],
+        "pipeline_tag": "text-generation",
+        "inference": false
+      },
+      "card_url": "https://huggingface.co/manelalab/chrono-gpt-instruct-v1-19991231/raw/297f9ba7262dc86e71084ba214f4ee05a891c638/README.md",
+      "card_sha256": "6b4ffabf37ce97eacd2c208bb5ba5a8598f442b6ec50134835ee513bc03bdb54",
+      "files": [
+        ".gitattributes",
+        "ChronoGPT_instruct.py",
+        "README.md",
+        "config.json",
+        "config.pt",
+        "pytorch_model.bin",
+        "requirements.txt"
+      ]
+    },
+    {
+      "id": "manelalab/chrono-bert-v1-20191231",
+      "kind": "models",
+      "revision": "33a5fc6e87910b614cf4319eb995301195d9a99d",
+      "gated": false,
+      "card_data": {
+        "library_name": "transformers",
+        "license": "mit",
+        "language": [
+          "en"
+        ],
+        "tags": [
+          "chronologically consistent",
+          "modernbert",
+          "glue"
+        ],
+        "pipeline_tag": "fill-mask",
+        "inference": false
+      },
+      "card_url": "https://huggingface.co/manelalab/chrono-bert-v1-20191231/raw/33a5fc6e87910b614cf4319eb995301195d9a99d/README.md",
+      "card_sha256": "7e457666de2dcd9cb9ae8bf1cbe9bc14b3a2e51cb8d4ddf23470e6759d40a897",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "config.json",
+        "model.safetensors",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ]
+    },
+    {
+      "id": "manelalab/ChronoInstruct-SFT-v1",
+      "kind": "datasets",
+      "revision": "e104f50dc8e477f60d8d5302e1f5b7c5821815ef",
+      "gated": false,
+      "card_data": {
+        "license": "odc-by",
+        "task_categories": [
+          "question-answering"
+        ],
+        "language": [
+          "en"
+        ],
+        "size_categories": [
+          "100K<n<1M"
+        ],
+        "dataset_info": {
+          "features": [
+            {
+              "name": "conversation",
+              "struct": [
+                {
+                  "name": "input",
+                  "dtype": "string"
+                },
+                {
+                  "name": "instruction",
+                  "dtype": "string"
+                },
+                {
+                  "name": "output",
+                  "dtype": "string"
+                }
+              ]
+            },
+            {
+              "name": "label",
+              "dtype": "string"
+            },
+            {
+              "name": "source",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 1520790851,
+              "num_examples": 647944
+            }
+          ],
+          "download_size": 790360205,
+          "dataset_size": 1520790851
+        },
+        "configs": [
+          {
+            "config_name": "default",
+            "data_files": [
+              {
+                "split": "train",
+                "path": "data/train-*"
+              }
+            ]
+          }
+        ]
+      },
+      "card_url": "https://huggingface.co/datasets/manelalab/ChronoInstruct-SFT-v1/raw/e104f50dc8e477f60d8d5302e1f5b7c5821815ef/README.md",
+      "card_sha256": "e9598009cfac1b65aa1ca6e8dfda15885e5ab3c28825b0b91cd817abda8d5e04",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "data/train-00000-of-00004.parquet",
+        "data/train-00001-of-00004.parquet",
+        "data/train-00002-of-00004.parquet",
+        "data/train-00003-of-00004.parquet"
+      ]
+    }
+  ],
+  "bounded_preview": {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=manelalab%2FChronoInstruct-SFT-v1&config=default&split=train&offset=0&length=3",
+    "response_bytes": 1378,
+    "response_sha256": "8045fc0563ef0c68cc88283e9ef96a6aea916e117d5873ce52c124f46ce63909",
+    "features": [
+      {
+        "feature_idx": 0,
+        "name": "conversation",
+        "type": {
+          "input": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "instruction": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "output": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        }
+      },
+      {
+        "feature_idx": 1,
+        "name": "label",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 2,
+        "name": "source",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "observations": [
+      {
+        "row_idx": 0,
+        "keys": [
+          "conversation",
+          "label",
+          "source"
+        ],
+        "source": "LLMs-from-scratch",
+        "label_value": "{\"label\": 0, \"confidence\": 10, \"suspected_term\": \"none\"}",
+        "conversation_type": "dict",
+        "conversation_keys": [
+          "input",
+          "instruction",
+          "output"
+        ],
+        "conversation_character_counts": {
+          "input": 17,
+          "instruction": 73,
+          "output": 89
+        }
+      },
+      {
+        "row_idx": 1,
+        "keys": [
+          "conversation",
+          "label",
+          "source"
+        ],
+        "source": "LLMs-from-scratch",
+        "label_value": "{\"label\": 0, \"confidence\": 10, \"suspected_term\": \"none\"}",
+        "conversation_type": "dict",
+        "conversation_keys": [
+          "input",
+          "instruction",
+          "output"
+        ],
+        "conversation_character_counts": {
+          "input": 28,
+          "instruction": 40,
+          "output": 30
+        }
+      },
+      {
+        "row_idx": 2,
+        "keys": [
+          "conversation",
+          "label",
+          "source"
+        ],
+        "source": "LLMs-from-scratch",
+        "label_value": "{\"label\": 0, \"confidence\": 10, \"suspected_term\": \"none\"}",
+        "conversation_type": "dict",
+        "conversation_keys": [
+          "input",
+          "instruction",
+          "output"
+        ],
+        "conversation_character_counts": {
+          "input": 0,
+          "instruction": 32,
+          "output": 30
+        }
+      }
+    ],
+    "scope": "First three preview rows; no full text retained, not representative or accepted training data"
+  }
+}

@@ -73,3 +73,10 @@ After checking that the query plan and source access fit this bounded research s
 The broad legacy-prefix query timed out while exact requests succeeded. Keep per-request timeout and byte ceilings, no unbounded retry/crawl fallback, and do not infer no history from timeout. An exact article replay is a feasibility sample, not permission to enumerate/replay an entire publisher. Preserve capture timestamp and resolved replay target; do not accept an automatic nearest future capture as then-known evidence. The saved 7,704-byte replay hash identifies that response, not original publication bytes or independent WARC integrity. No body from this check is an accepted training record.
 
 Once archive identity/content are qualified, an older preserved version can conservatively be routed no earlier than its capture time, rather than being unusable forever because the exact first-release time is unknown. This establishes a conservative availability bound for that version, not actual original publication time. Do not pull later versions or live embedded data/images into the older packet. Each required embedded resource needs its own qualified capture/version; reject unresolved dependencies rather than filling them from today's web.
+
+
+## Review correction: version table and usable counts are required
+
+Use worker 10's article-version schema, not a single published_at column. Preserve exact body/headline hashes, claimed publish/modify clocks and precision, capture, earliest demonstrated public availability, proof reference, syndication parent and declared ingestion delay. A capture only proves its own version no earlier than capture. A wire original and a Yahoo copy are separate versions. Neither a headline-only fallback nor a next-day delay repairs unknown silent edits.
+
+Return counts by source/year/horizon at every qualification stage, including timestamp failures and decision-ineligible records. Material that fails dated replay can remain concept/reference text under its conditions, with that route explicitly recorded. Do not equate a large corpus row count with historically usable forecast inputs.

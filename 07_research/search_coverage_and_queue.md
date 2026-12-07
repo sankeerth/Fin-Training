@@ -1,5 +1,7 @@
 # Search coverage, evidence and continuation queue
 
+The dated notes below preserve previous discovery checkpoints. Current counts and active priorities come from PROJECT_STATUS.json and the ordered roadmap; earlier “live totals” are historical statements.
+
 ## What this record means
 
 This is a category-level search log reconstructed from the research pass, not a transcript of every query or a claim of exhaustive coverage. Search engines, GitHub, author papers, official provider docs and model/dataset cards were used. Followed leads were checked against primary sources where reachable. Inventories record individual inspection depth and dispositions. Search visibility is not proof of quality, legality, completeness or availability.
@@ -109,3 +111,10 @@ Risk-reference pass adds B057–B059 and S232, plus Danielsson to author candida
 Latest depth: exact Wayback requests and bounded replay work for sampled 2000 Yahoo navigation/Business Wire article; legacy hosts are now observed evidence. Broad prefix timeout remains separate. OpenStax 2e's real PDF field was recovered from its official public catalog API and returned HEAD 200. Capability readiness and the consolidated handoff were reconciled; eval suite version is 0.2 after D018. No corpus/model/replay result claimed.
 
 Extended discovery adds AnnualReports issuer listings, NARA's distinct historical record systems, Columbia's small public report collection and free official Oaktree/Berkshire reference routes; access evidence records metadata versus bodies and item versus report counts. Broader finance classics fill statement-analysis and competing-market-view references without changing the swing/options priority. Chronos-3 now has public pinned card metadata; optional numerical comparison only. Latest totals are 246/114/78/25 source/repository/method/author records and66 book/edition records. Eval suite0.2 has34 families/24 cases. No whole book, archive scan, model inference or training ran.
+
+
+## Review-driven targeted depth, local December 6
+
+Completed evaluator/schema/fixture corrections and ordered pilot/training gates; no model/data job. New depth targets historical memory and macro/ETF input qualification. DatedGPT and ChronoGPT artifacts/cards were pinned; selected chronological curation and memory-detection methods were inspected. A three-row ChronoInstruct preview confirms nested conversation and classifier-label shape but does not resolve a model-card/dataset-count mismatch. Selected ChronoGPT loader code ignores revision kwargs and truncates effective context; qualify integration before any vintage comparison.
+
+FRASER title144 metadata and one early employment release establish a concrete older document route, not complete clean historical coverage. ALFRED revision dates are not a full release-event calendar. One Yahoo SPY chart request returned429 and one Stooq CSV route404; no retries or accepted price rows. Issuer definitions/file endpoints provide action/NAV references, not an independently qualified daily close series. Next depth: precise source/version inventory, exact ETF price/total-return semantics and a qualified small ledger. Statistical thresholds need development data; do not invent readiness.

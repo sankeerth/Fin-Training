@@ -1,0 +1,6 @@
+{
+  "checked_on": "2026-12-06",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1280707200&period2=1281398400&interval=1d&events=div%2Csplits",
+  "scope": "Single bounded 2010 SPY daily-window feasibility request; not article data or an accepted market panel",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+}

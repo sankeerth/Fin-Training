@@ -11,3 +11,10 @@ Priority order: official releases and filings; vetted free market/news corpora; 
 Use [capability/source readiness](capability_source_readiness.csv) to see how source qualification connects to each evaluation and training capability.
 
 The [book catalog](book_index.csv) has 66 book/edition records. Read [books and curriculum](books_and_curriculum.md) for the free-first shortlist, full-versus-partial access findings and teaching/evaluation routing. [Worker 09](worker_specs/09_books_and_reference_texts.md) specifies a bounded chapter pilot. No book payload or companion dataset was acquired.
+
+
+## Catalog schema and version-level evidence
+
+`source_index.csv` uses controlled `verification_status` values `lead` and `evidence_recorded`. The latter means some inspection evidence is recorded, not that acquisition, training or replay is approved. Exact review depth, access failures, samples and caveats remain in `verification_detail`. Controlled dispositions are `prioritize_qualification`, `optional`, `redundant`, `unsuitable`, `unresolved` and `paid_gap_candidate`; `disposition_detail` preserves the earlier specific decision. This conservative normalization makes filtering reproducible without promoting a README or catalog entry into an accepted corpus. New records must use the same vocabulary.
+
+Source-level history cannot establish article-level availability. Worker 10 defines the required version table, first-proven-public time, hash, syndication lineage and usable-count report. Worker 03 handles archive access. A Monday byline and Friday capture do not prove Tuesday availability. Current counts are generated in [PROJECT_STATUS.json](../07_research/PROJECT_STATUS.json), not inferred from dated narrative notes.

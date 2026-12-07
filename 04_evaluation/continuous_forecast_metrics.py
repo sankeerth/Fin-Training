@@ -86,88 +86,52 @@ def score_distribution(prediction, outcome, levels):
             'intervals': intervals}
 
 
-def average(values):
-    return sum(values) / len(values) if values else None
-
-
-def event_average(rows, getter):
-    groups = defaultdict(list)
-    for row in rows:
-        groups[row['event_id']].append(getter(row))
-    return average([average(group) for group in groups.values()])
-
-
-def evaluate(rows, levels=DEFAULT_LEVELS):
+def evaluate(opportunities, outcomes, predictions, levels=DEFAULT_LEVELS, min_coverage=1.0):
+    from forecast_ledger import join, in_bounds, report_scores
     levels = levels_contract(levels)
-    seen, strata = set(), set()
-    scored, valid, reasons = [], [], defaultdict(int)
-    pending = 0
+    rows, metadata = join(opportunities, outcomes, predictions, 'quantile')
+    contract = metadata['target_contract']
+    scored = []
     for row in rows:
-        identifier = row['forecast_id']
-        if not isinstance(identifier, str) or not identifier or identifier in seen:
-            raise ValueError('forecast_id must be a nonempty unique string')
-        seen.add(identifier)
-        for field in ('event_id', 'target_definition_id', 'units'):
-            if not isinstance(row[field], str) or not row[field]:
-                raise ValueError(f'{identifier}: {field} must be nonempty')
-        if type(row['nonnegative_target']) is not bool:
-            raise ValueError('nonnegative_target must be a Boolean')
-        strata.add((row['target_definition_id'], row['units'], row['nonnegative_target']))
-        if len(strata) > 1:
-            raise ValueError('Run each target definition/horizon/unit stratum separately')
-        if timestamp(row['forecast_at']) >= timestamp(row['target_at']):
-            raise ValueError(f'{identifier}: forecast must precede target')
-        baseline, error = quantiles(row['baseline_quantiles'], levels, row['nonnegative_target'])
-        if error:
-            raise ValueError(f'{identifier}: invalid preregistered baseline: {error}')
-        outcome = row.get('outcome')
-        if outcome is None:
-            pending += 1
+        baseline, error = quantiles(row['baseline_quantiles'], levels, False)
+        if error or any(not in_bounds(v, contract) for v in (baseline or {}).values()):
+            raise ValueError('Baseline quantiles violate levels or target bounds')
+        if row['outcome_status'] != 'resolved':
             continue
-        if not finite(outcome) or (row['nonnegative_target'] and outcome < 0):
-            raise ValueError(f'{identifier}: invalid resolved outcome')
-        prediction, error = quantiles(row.get('quantiles'), levels, row['nonnegative_target'])
-        baseline_score = score_distribution(baseline, outcome, levels)
-        result = {'forecast_id': identifier, 'event_id': row['event_id'],
-                  'valid': error is None, 'invalid_reason': error,
-                  'baseline': baseline_score,
-                  'forecast_with_baseline_fallback': score_distribution(
-                      prediction if prediction is not None else baseline, outcome, levels)}
-        scored.append(result)
-        if error is None:
-            valid.append(result)
-        else:
-            reasons[error] += 1
-    fallback = event_average(scored, lambda r: r['forecast_with_baseline_fallback']['wis'])
-    baseline = event_average(scored, lambda r: r['baseline']['wis'])
+        prediction, error = quantiles(row.get('quantiles'), levels, False)
+        if not error and any(not in_bounds(v, contract) for v in prediction.values()):
+            error = 'target_bounds_violation'
+        if not row['prediction_present']:
+            error = 'missing_prediction'
+        y = row['outcome']
+        base_score = score_distribution(baseline, y, levels)
+        model_score = score_distribution(prediction, y, levels) if error is None else None
+        item = {k: row[k] for k in ('forecast_id', 'event_id', 'session_key', 'prediction_present')}
+        item.update(valid=error is None, invalid_reason=error,
+                    baseline_loss=base_score['wis'], model_loss=model_score['wis'] if model_score else None,
+                    system_with_fallback_loss=model_score['wis'] if model_score else base_score['wis'],
+                    baseline_distribution_score=base_score, model_distribution_score=model_score)
+        scored.append(item)
+    report = report_scores(scored, metadata, min_coverage)
+    report.update(metric='wis', quantile_levels=list(levels),
+                  wis_convention='median once; WIS equals twice mean pinball on symmetric grid')
+    valid = [r for r in scored if r['valid']]
+    from forecast_ledger import grouped_mean
     diagnostics = []
-    for index, level in enumerate(levels):
-        diagnostics.append({'level': level, 'event_weighted_fraction_y_le_quantile_valid_only':
-                            event_average(valid, lambda r: r['forecast_with_baseline_fallback']['quantile_hits'][index])})
+    for i, t in enumerate(levels):
+        hits = [dict(r, hit=r['model_distribution_score']['quantile_hits'][i]) for r in valid]
+        diagnostics.append({'level': t, 'session_weighted_fraction_y_le_quantile_valid_only':
+                            grouped_mean(hits, 'hit', 'session_key')})
+    report['quantile_diagnostics'] = diagnostics
     intervals = []
-    for index, level in enumerate(t for t in levels if t < 0.5):
-        item = {'lower_level': level, 'nominal_coverage': 1 - 2 * level}
+    for i, t in enumerate(level for level in levels if level < .5):
+        item = {'lower_level': t, 'nominal_coverage': 1-2*t}
         for field in ('covered', 'width', 'underprediction_penalty', 'overprediction_penalty'):
-            item['event_weighted_' + field + '_valid_only'] = event_average(
-                valid, lambda r, i=index, f=field: r['forecast_with_baseline_fallback']['intervals'][i][f])
+            selected = [dict(r, value=r['model_distribution_score']['intervals'][i][field]) for r in valid]
+            item['session_weighted_'+field+'_valid_only'] = grouped_mean(selected, 'value', 'session_key')
         intervals.append(item)
-    return {'total_manifest_rows': len(rows), 'pending_outcomes': pending,
-            'resolved_rows': len(scored), 'valid_resolved_forecasts': len(valid),
-            'resolved_coverage': len(valid) / len(scored) if scored else None,
-            'resolved_event_groups': len({r['event_id'] for r in scored}),
-            'invalid_reasons': dict(reasons), 'quantile_levels': list(levels),
-            'target_stratum': list(next(iter(strata))) if strata else None,
-            'event_weighted_wis_valid_only': event_average(valid, lambda r: r['forecast_with_baseline_fallback']['wis']),
-            'event_weighted_baseline_wis_on_valid_only': event_average(valid, lambda r: r['baseline']['wis']),
-            'event_weighted_wis_with_baseline_fallback': fallback,
-            'event_weighted_baseline_wis': baseline,
-            'event_weighted_skill_with_baseline_fallback': (
-                1 - fallback / baseline if baseline is not None and baseline > 0 else None),
-            'quantile_diagnostics': diagnostics, 'interval_diagnostics': intervals,
-            'missing_forecast_policy': 'preregistered baseline fallback; coverage reported separately',
-            'wis_convention': 'median once; WIS equals twice mean pinball on the symmetric grid',
-            'scope': 'development quantile diagnostics; no full-density CRPS, confidence intervals or trading economics',
-            'rows': scored}
+    report['interval_diagnostics'] = intervals
+    return report
 
 
 def unique_object(pairs):
@@ -180,17 +144,21 @@ def unique_object(pairs):
 
 
 def main():
+    from forecast_ledger import load_json, load_predictions
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--input', required=True, type=Path)
+    parser.add_argument('--opportunities', required=True, type=Path)
+    parser.add_argument('--outcomes', required=True, type=Path)
+    parser.add_argument('--predictions', required=True, type=Path)
+    parser.add_argument('--minimum-coverage', type=float, default=1.0)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--levels', default=','.join(map(str, DEFAULT_LEVELS)))
     args = parser.parse_args()
-    rows = [json.loads(line, object_pairs_hook=unique_object)
-            for line in args.input.read_text().splitlines() if line.strip()]
-    report = evaluate(rows, tuple(float(x) for x in args.levels.split(',')))
+    report = evaluate(load_json(args.opportunities), load_json(args.outcomes),
+                      load_predictions(args.predictions), tuple(float(x) for x in args.levels.split(',')),
+                      args.minimum_coverage)
     serialized = json.dumps(report, indent=2, allow_nan=False)
     if args.output:
-        args.output.write_text(serialized + '\n')
+        args.output.write_text(serialized+'\n')
     else:
         print(serialized)
 

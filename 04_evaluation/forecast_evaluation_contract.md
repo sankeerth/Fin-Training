@@ -36,15 +36,19 @@ Do not create chosen/rejected pairs by simply rewarding whichever answer predict
 
 [Outcome-based RL](https://arxiv.org/html/2505.17989v1) studies noisy event outcomes and reward/algorithm choices. Its missing-output score convention and proprietary data need scrutiny before reuse. [AlphaBet](https://arxiv.org/abs/2610.22684) combines dated retrieval and probability training; its reported normalization findings motivate our audit, not a universal configuration choice. [ForecastBench](https://github.com/forecastingresearch/forecastbench) motivates forward-resolving evaluation. [Consistency research](https://arxiv.org/abs/2611.17735) motivates joint probability probes. These concern general events; our trading claims require separate stock/options data and execution evidence.
 
-## Runnable diagnostic status
+## Runnable binary diagnostic: evaluator-owned ledgers, schema 1.0
 
-[forecast_metrics.py](forecast_metrics.py) now provides a small binary-forecast diagnostic CLI. Input JSONL requires forecast_id, event_id (the declared dependence cluster), timezone-aware forecast_at/target_at, baseline_probability, probability (or null), and outcome (0/1 or null while pending). Run one system per file. Baseline probabilities must be registered/fitted externally using allowed training data; this script does not verify that provenance.
+The combined forecast/outcome manifest interface has been removed because a caller could omit a losing row or mark it pending. [forecast_ledger.py](forecast_ledger.py) now joins an evaluator-owned opportunity list, a separately maintained outcome snapshot, and candidate predictions. See [worker 10](../03_data/worker_specs/10_opportunity_ledger.md) for the schema and ownership requirements. Candidate prediction records contain only ID and probability/quantiles. Unknown IDs, duplicates and outcome/baseline overrides are rejected; missing predictions remain on the fixed denominator.
 
 ```sh
-python3 04_evaluation/forecast_metrics.py --input evaluation_manifest.jsonl --output forecast_report.json
+python3 04_evaluation/forecast_metrics.py --opportunities opportunities.json --outcomes outcomes.json --predictions predictions.jsonl --minimum-coverage 1.0 --output binary_report.json
 ```
 
-It reports valid-prediction Brier/log loss, matched baseline scores, resolved coverage, pending counts and an event-weighted score using explicit baseline fallback for missing/invalid predictions. Both weighting and fallback are disclosed; do not replace them after seeing results. Probabilities are distinct from token logits or the model's verbal confidence in an explanation. Current code is a diagnostic component: multiclass scoring, reliability diagrams, dependence-aware intervals and backtesting remain unimplemented; quantile scoring now has a separate development implementation below. Synthetic engineering checks passed; there are no model forecasting results.
+The evaluator distinguishes resolved, not_yet_mature, matured_unresolved and unresolvable outcomes. Maturity is checked against the evaluator's as_of snapshot, not the candidate's assertion. All opportunity counts remain visible. Resolved coverage is explicitly conditional on resolved outcomes; do not present it as coverage of every registered opportunity. Mature unresolved/censored rows prevent a promotion claim in the paired-comparison tool until the missingness policy is independently resolved.
+
+Report row-, decision-session- and event-weighted results under their actual names. Each has a standalone valid-only model loss and matched baseline, plus the explicitly named system-with-baseline-fallback score. Standalone results are conditional on coverage, not a license to answer only easy cases. Default resolved coverage gate is 100%; any different gate must be declared before the run. No-trade actions and missing forecasts are distinct.
+
+Ledger hashes identify the declared opportunity and outcome snapshots. The code checks declared input availability and target bounds; it cannot prove original publication, complete input logging, custody independence, prediction submission time, baseline fit history or absence of model memory. Immutable runner timestamps and raw source audits remain required. The current initial terminal-target schema resolves no earlier than registered maturity; early-resolving barrier targets need another qualified contract.
 
 ## Original reward-normalization unit example
 
@@ -74,18 +78,21 @@ Report quantile/interval coverage, widths and under/overprediction contributions
 
 Worker acceptance: implement versioned per-row formulas and strict input validation; compare with the original toy values and an independently configured reference package; test duplicate/misaligned levels, crossings, units, missing/pending outcomes and row-order invariance; preserve matched episode coverage. The existing forecast_metrics.py handles binary only; the separate continuous implementation below now covers quantiles. No external scoring package has been executed.
 
-## Runnable continuous diagnostic
+## Runnable continuous diagnostic and paired uncertainty
 
-[continuous_forecast_metrics.py](continuous_forecast_metrics.py) implements pinball/WIS, central-interval coverage and width, quantile-hit fractions and event-weighted baseline comparisons. It accepts one declared target/horizon/unit stratum per file. It reports crossings and invalid/missing forecasts with explicit preregistered-baseline fallback; it does not sort/repair outputs. Eight [engineering tests](test_continuous_forecast_metrics.py) cover exact arithmetic, the WIS/pinball identity, unit transformations/reflection, dependence grouping, invalid selection, pending labels and input boundaries. These tests use invented data, not market/model forecasts. An external reference package cross-check and expert schema review remain pending.
-
-Each JSONL row requires forecast_id, event_id, target_definition_id, units, nonnegative_target (Boolean), timezone-aware forecast_at and target_at, baseline_quantiles, quantiles (or null), and outcome (numeric or null pending). Both quantile objects use string probability keys, for example {"0.1": -0.1, "0.5": 0, "0.9": 0.1}; choose --levels 0.1,0.5,0.9 for that three-level grid. Default is the seven-level grid proposed above. Baselines must be complete, ordered and valid, even for pending rows. Duplicate JSON keys and numerically duplicate levels are rejected. A negative return is valid; nonnegative-target mode rejects negative outcomes/baselines and records negative model quantiles as invalid.
+[continuous_forecast_metrics.py](continuous_forecast_metrics.py) retains the declared pinball/WIS formulas and now uses the same independent-ledger interface. Each ledger fixes one kind, definition, units, horizon, price basis, calendar and explicit lower/upper bounds. A simple-return target has lower bound -1; a log-return target need not. Nonnegative volatility and binary bounds are different contracts. Invalid bounds, crossings, missing levels and nonfinite predictions are reported; an invalid baseline or outcome rejects the evaluator input.
 
 ```sh
-python3 04_evaluation/continuous_forecast_metrics.py --input quantile_manifest.jsonl --output quantile_report.json
-python3 -m unittest discover -s 04_evaluation -p test_continuous_forecast_metrics.py
+python3 04_evaluation/continuous_forecast_metrics.py --opportunities opportunities.json --outcomes outcomes.json --predictions predictions.jsonl --levels 0.05,0.1,0.25,0.5,0.75,0.9,0.95 --minimum-coverage 1.0 --output quantile_report.json
+python3 -m unittest discover -s 04_evaluation -p 'test_*.py'
+python3 04_evaluation/compare_forecasts.py --reference B_report.json --candidate C_report.json --block-sessions BLOCK_LENGTH_FROM_DEVELOPMENT --minimum-effect EFFECT_FROM_DEVELOPMENT --output paired_report.json
 ```
 
-The caller still owns evidence cutoff, outcome maturity, target meaning, source alignment, baseline fitting and event clustering. Matching text IDs cannot verify those facts. The script does not estimate confidence intervals, a full density/CRPS, trade execution or calibration parameters. It uses raw target units, so do not combine horizons or units into a misleading pooled leaderboard. Discrete/tied outcomes can make quantile-hit frequencies differ from the nominal level even for valid quantiles; interpret hit fractions alongside scores and target distributions.
+The final command's uppercase arguments are deliberately unresolved design values, not executable numeric defaults. Determine them from development before testing. The paired tool requires identical opportunity/outcome hashes, target contract, metric and quantile grid. It averages matched loss differences within decision sessions, then applies a seeded moving-block percentile bootstrap over ordered resolved sessions. It is an exploratory implementation; sparse monthly events, few effective blocks, gaps and regime change require additional design checks. At least two blocks is a software minimum, not statistical adequacy. Overlapping horizons motivate a block at least as long as the horizon, but that alone does not establish sufficient dependence protection. See the roadmap's sample-size procedure.
+
+The shared tests cover denominator attacks, maturity/status misuse, custody/target mismatches, future declared inputs, invalid values, honest grouping names and paired matching, alongside the original independent arithmetic identities. Fixture tests separately cover timestamp equivalence, positive/negative polarity and unscored explanations. These are synthetic engineering controls, not model or market results. External reference-package execution and independent schema/finance review remain pending. Static scoringutils source convention was checked at an immutable revision, as recorded in repository_reviews/code_review_findings.md.
+
+Do not combine different units/horizons or interpret a marginal quantile grid as a full density or path distribution. Discrete/tied outcomes can have hit fractions unlike nominal levels; inspect scores and target distributions as well as coverage. Prediction and option economics still require separate validation.
 
 ## Volatility labels: observable target versus latent risk
 

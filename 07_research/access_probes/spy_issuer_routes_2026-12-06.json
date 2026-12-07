@@ -1,0 +1,39 @@
+{
+  "checked_on": "2026-12-06",
+  "issuer_page": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+  "distributions_index": "https://www.ssga.com/us/en/intermediary/resources/documents/etf-dividend-distributions",
+  "observations": {
+    "inception": "1993-01-22",
+    "currency": "USD",
+    "price_meanings": "Issuer distinguishes official exchange close, bid/ask midpoint and NAV; market-value performance uses midpoint at NAV calculation",
+    "version_warning": "Live sections have distinct as-of dates (fund/listing December7; market-price December4). Do not treat the page as one as-of record. Local inspection date December6 is US/Pacific; UTC was December7.",
+    "rights": "Public reference; page has reproduction restrictions; no blanket corpus approval"
+  },
+  "head_checks": [
+    {
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "content_length": "587969",
+      "last_modified": "Wed, 02 Dec 2026 05:32:45 GMT"
+    },
+    {
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-spy.xlsx",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "content_length": "279689",
+      "last_modified": "Mon, 07 Dec 2026 05:55:52 GMT"
+    },
+    {
+      "url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/pdhist-us-en-spy.xlsx",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "content_length": "31520",
+      "last_modified": "Sat, 05 Dec 2026 07:10:16 GMT"
+    }
+  ],
+  "scope": "Issuer definitions and linked file endpoints only; no workbook body, row coverage or adjustment validation"
+}

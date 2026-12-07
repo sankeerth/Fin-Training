@@ -1,19 +1,69 @@
-# Research and training roadmap
+# Ordered research-to-training runbook
 
-| Phase | Deliverable | Evidence required to proceed |
+Updated December 6, 2026 after external review. This is the active execution order. The source catalogs and conditional experiment register remain references, not a queue of mandatory jobs. No data preparation or model run is claimed complete.
+
+## 1. Repair and lock the measurement harness — engineering implemented
+
+Use evaluator-owned opportunity and outcome ledgers, separate from candidate predictions. Run `python3 -m unittest discover -s 04_evaluation -p 'test_*.py'`. Preserve ledger hashes and all missing/invalid/censored counts. The new scorer interface deliberately rejects the earlier combined, candidate-controlled manifest. Review its [contract](../04_evaluation/forecast_evaluation_contract.md) and [ledger worker specification](../03_data/worker_specs/10_opportunity_ledger.md).
+
+The public development starter is a debugging set, not a safety, reasoning or promotion benchmark. Structured fields, explanation review and forecast quality are separate. Original applied questions and positive/negative counterexamples are needed; copying book exercises is not independent evaluation. No fixed five-per-family or 170-case quota applies.
+
+## 2. Freeze a bounded untuned forecasting pilot — specification ready, data not acquired
+
+Proposed first design: one liquid US ETF, one source family of scheduled official macro releases, one 20-session horizon, and a fixed after-release decision schedule. SPY and BLS employment releases are provisional execution defaults, not permanent scope restrictions. Verify coverage and instrument inception before fixing dates. Longer horizons, individual stocks, indexes and options stay registered for later stages. Use all scheduled eligible events, including uneventful releases; eligibility must not depend on subsequent returns or text-extraction success.
+
+Define the target as 20-session close-to-close total return from the next regular-session close after the release. This is a statistical reference, not an assumption that an after-close recommendation filled at that close. Pick exact adjustment, dividend and session conventions before construction. The evaluator retains an independent outcome store. The pilot tests a statistical forecast, not executable option profit.
+
+Three nested arms use the same training/validation/test events, numerical estimator class, tuning budget, data cutoff and target:
+
+| Arm | Features | Question |
 |---|---|---|
-| 1 Scope and task design | Capability map, horizon taxonomy, task schemas, source priorities | Tasks and success criteria are concrete enough to score |
-| 2 Evaluation design | Audited expertise cases, numerical checks, temporal replay design | Timing rules and split ownership defined before training data selection |
-| 3 Source qualification | Shortlisted providers and rights matrix | Coverage, timestamps, revisions, training rights and costs checked |
-| 4 Small pilot data | A compact audited set with provenance | Labels are consistent and detectable leakage resolved |
-| 5 Untuned baseline | Model plus identical retrieval and calculation tools | Reproducible task scores and failure categories |
-| 6 First SFT adapter | Training manifest and before/after report | Improvement beyond noise without critical regressions |
-| 7 Targeted comparisons | Conditional CPT/instruction mixtures, corrections/preferences/rewards, second checkpoint as justified | Improvements survive held-out tasks and time periods |
-| 8 Historical replay | Frozen strategy variants, costs and uncertainty analysis | Results robust to reasonable assumptions and simple baselines |
-| 9 Prospective paper trading | Timestamped immutable decisions and fills | Sufficient independent decisions across regimes, not a short winning streak |
+| A | Fixed past-only return/volatility/calendar features | What does a simple numerical model accomplish? |
+| B | A plus cheap deterministic text features, such as counts and changes | Does text help without an LLM? |
+| C | B plus schema-constrained fields extracted from the same text by a frozen untouched instruction checkpoint | Does LLM interpretation add information beyond B? |
 
-Execution infrastructure, dataset downloads, mass labeling, and paper account setup are later tasks. The curriculum, evaluation blueprint, 33 evaluation families, 23 runnable development cases, eight advanced case blueprints and eight worked synthetic explanations now exist. Next evidence gate: qualify a small source subset, finalize answer keys and lock evaluation/data boundaries before choosing training quantities or hyperparameters.
+Fit the common numerical estimator on training origins only; keep feature dimension/regularization and tuning effort controlled. A ridge-type point/quantile estimator or regularized classifier is a proposal to select on development, not a chosen implementation. Main target/metric must be selected before the final test; suggested continuous primary is WIS with a fixed seven-quantile grid. A binary positive-return Brier comparison is a separate secondary target, not an interchangeable winner. No universal 50% baseline.
 
-## Expanded research before training execution
+Primary comparator is C versus B. A versus B diagnoses cheap text value. Directly prompted LLM probabilities are secondary diagnostics; do not tune them into another primary arm. Use the same allowable evidence; a current model's historical memory still makes retrospective results diagnostic.
 
-Follow [the research charter](../07_research/research_charter.md). Capability/evaluation design and broad discovery should inform each other. Add explicit gates for repository reuse decisions, publisher/social archive feasibility, and source-specific worker specifications before scaling data preparation. The initial model and source choices are provisional until this survey is synthesized.
+Required controls: no text; wrong-event text matched for length/style; ticker/date-masked copies; shuffled training outcomes only; synthetic future-input injection; selective missing-prediction attack. Masking is a contamination diagnostic, not a cure. Never shuffle the final test labels and call the resulting score a training result. Keep extraction failure counts and an explicit missing-feature policy, with no event deletion.
+
+## 3. Freeze inference and model timelines — mandatory before a run
+
+Fill the [model timeline and memory table](../02_models/model_selection.md). Untouched means no project-specific finance adaptation, not an untrained foundation model. Include one smaller same-family checkpoint and the provisional approximately 8B checkpoint if they can be compared fairly. Add one larger or different-family inference control only if it could change the deployment/training decision. This is not permission to train several models.
+
+Separate advertised base cutoff, later instruction/teacher exposure, checkpoint release/freeze, prompt/retrieval availability, label maturity and final test date. Unknown exposure means historical performance cannot be called clean out-of-sample. Pin numerical estimator, feature schema and any teacher/translator too. Freeze the whole system for forward logging, then allow outcomes to mature. Refitting on all mature history creates a new version that must be logged/tested separately.
+
+## 4. Set comparison thresholds and sample size on development — unresolved until data exists
+
+Use paired per-session score differences, not a generic hit-rate power calculation. Predeclare minimum worthwhile absolute WIS/Brier reduction, maximum acceptable critical error rate, coverage (default 100% resolved forecasts), block method/length, horizon, stop date, missing-session/censoring treatment and maximum model-selection attempts. Do not invent universal economics or hardware thresholds.
+
+On development only, estimate score variance and temporal dependence, inspect rolling means and regime sensitivity, then simulate/resample paired differences under the proposed effect and calendar. Use a block length at least the overlapping target horizon, and assess longer blocks where event dependence persists. Account for the much smaller effective sample, nonstationarity and monthly-event sparsity. A rough planning expression `n ≈ (z_alpha + z_power)^2 * long_run_variance / effect^2` is a sensitivity calculation, not a guarantee. Use attainable calendar time as a constraint. Do not infer equality from a wide interval.
+
+The implemented moving-block percentile comparison is an exploratory tool, not a fully validated inferential method or a sample-size estimator. It resamples ordered resolved decision sessions; monthly scheduled events are not equivalent to daily sessions, and gaps matter. For a sparse event pilot, validate an event/calendar-aware design before using its interval for promotion. Longer-horizon results may remain inconclusive; retain them as pending instead of projecting the short-horizon result.
+
+## 5. Run an applied financial competence diagnostic alongside the pilot
+
+Use original tasks grounded in checked formulas or explicit source spans: indicator warmup and timing; expiry and pre-expiry option cash flows; index versus ETF settlement; macro first-print/revision interpretation; source sufficiency; and valid tool arguments. Measure task correctness, source use and critical errors separately. Include matched sufficient/insufficient evidence cases. Student answers must not receive curator judgments or answer keys.
+
+Only automatically verifiable numerical/source-entailment claims can enter accepted gold without qualified independent judgment. Defer discretionary strategy preferences and unsupported economic rankings. A second model can flag disagreement, not establish truth. No assumption that expert reviewers already exist. A teacher model may generate candidates later; identify its exact artifact/terms before any calls. A separate stronger inference reference can estimate a practical ceiling, not ground truth.
+
+## 6. Training gate — conditional, not an automatic next step
+
+Require a specific repeatable and correctable failure from the baseline/diagnostic, accepted corrective data, measured training fit and a fresh held-out comparison. Verified SFT is the first proposed intervention. If C improves forecasting but extraction is the bottleneck, train that extraction behavior and retest the complete system. A mechanics/tool failure can justify bounded SFT independently of whether this particular macro-text forecasting pilot succeeds. Failure of C does not prove that all financial post-training is useless.
+
+Books and courses support original checked lessons for these failures. Dated news/filings are evidence, past prices are inputs and future prices are labels. Broad source coverage is an inventory, not an instruction to concatenate all sources into weights. CPT, DPO, rewards, distillation, learned retrieval, simulators and compaction remain parked until simpler interventions have measured results.
+
+## 7. Later economic and long-horizon evidence
+
+A forecasting improvement is not trading edge. Options require separately qualified chains, contract lifecycle, settlement/exercise and fills. Compare physical variance forecasts with trailing/EWMA estimates and current implied variance only under matched target units/horizons. Implied minus subsequent realized variance is an ex-post diagnostic, never a contemporaneous feature. Costs, exposure, funded capital and corporate actions must be validated before account-return claims.
+
+Keep stocks/ETFs/indexes, days-to-months horizons and common options strategies in scope. Start prospective logging only after a whole-system freeze; no brokerage setup is needed in this planning phase.
+
+## Two gates and present blockers
+
+**Ready for an untuned pilot:** an accepted small source/version sample; locked eligibility/outcome/maturity rules and custodians; scorer regression tests; declared primary comparator, effect/uncertainty/stop rules; and filled timelines for all models actually used. Engineering code exists, but qualified inputs, timeline evidence and development-derived statistical settings remain unfilled. No pilot-readiness claim.
+
+**Ready for training:** a measured correctable failure; accepted corrective examples; a candidate fitting measured resources; and an independently held-out comparison. Teacher selection and discretionary judgment labels can remain deferred while numerical/source-backed diagnostic work proceeds.
+
+Active experiment scope: E001 (untuned capability), the untuned portion of E009 (forecast pilot), and E002 only after its training gate. The other experiments are parked, not abandoned. Targeted source research may continue when it closes an explicit pilot, diagnostic or later high-priority data gap; more catalog rows alone are not progress.

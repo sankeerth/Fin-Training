@@ -1,0 +1,75 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "Model metadata and cards only; no weights",
+  "models": [
+    {
+      "model_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "created_at": "2025-04-27T03:41:29.000Z",
+      "last_modified": "2025-07-26T03:46:39.000Z",
+      "card_url": "https://huggingface.co/Qwen/Qwen3-4B/raw/1cfa9a7208912126459214e8b04321603b3df60c/README.md",
+      "card_sha256": "71add1cd091c309b1cb1a6b943f2476eb2b004124b3bd1d32dcd0b24cc1abc47",
+      "card_metadata": {
+        "library_name": "transformers",
+        "license": "apache-2.0",
+        "license_link": "https://huggingface.co/Qwen/Qwen3-4B/blob/main/LICENSE",
+        "pipeline_tag": "text-generation",
+        "base_model": [
+          "Qwen/Qwen3-4B-Base"
+        ]
+      },
+      "selected_lines": [
+        "- Training Stage: Pretraining & Post-training",
+        "- Number of Parameters: 4.0B"
+      ],
+      "cutoff_status": "No explicit cutoff line found in inspected card",
+      "inference_run": false
+    },
+    {
+      "model_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "created_at": "2025-04-27T03:42:21.000Z",
+      "last_modified": "2025-07-26T03:49:13.000Z",
+      "card_url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/README.md",
+      "card_sha256": "0f36caaff9c2516411a7738db384606263ba653c1e63e61d72f511606164d5a6",
+      "card_metadata": {
+        "library_name": "transformers",
+        "license": "apache-2.0",
+        "license_link": "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE",
+        "pipeline_tag": "text-generation",
+        "base_model": [
+          "Qwen/Qwen3-8B-Base"
+        ]
+      },
+      "selected_lines": [
+        "- Training Stage: Pretraining & Post-training",
+        "- Number of Parameters: 8.2B"
+      ],
+      "cutoff_status": "No explicit cutoff line found in inspected card",
+      "inference_run": false
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "created_at": "2026-02-27T12:58:26.000Z",
+      "last_modified": "2026-03-02T00:51:43.000Z",
+      "card_url": "https://huggingface.co/Qwen/Qwen3.5-9B/raw/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md",
+      "card_sha256": "c5f5a8c2dddab69cfbf05279235aa5fddb137939a06539c4c7637aa900fef6d0",
+      "card_metadata": {
+        "library_name": "transformers",
+        "license": "apache-2.0",
+        "license_link": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE",
+        "pipeline_tag": "image-text-to-text",
+        "base_model": [
+          "Qwen/Qwen3.5-9B-Base"
+        ]
+      },
+      "selected_lines": [
+        "- Training Stage: Pre-training & Post-training",
+        "    - Number of Parameters: 9B"
+      ],
+      "cutoff_status": "No explicit cutoff line found in inspected card",
+      "inference_run": false
+    }
+  ]
+}

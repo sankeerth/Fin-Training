@@ -58,9 +58,9 @@ S124 requires an environment reconstruction plan: identify each source filing/ve
 
 The inspected NeMo environment has date-capping settings that are off/null by default and an unrestricted HTML-read path. Configure and independently challenge every tool boundary before using it for our dated tasks. Convert imported human-readable `current_date` to canonical task timestamps; do not assume it populates the server's separate `as_of_date`. Freeze cache/index/content versions. Pin the exact environment revision associated with each dataset rather than using a changing main branch.
 
-## First bounded handoff: proposed 24-task quality pilot
+## Reference preparation menu: proposed 24-task quality pilot, deferred
 
-This is a job specification, not authorization for a bulk run and not 24 acquired examples. Complete metadata/source qualification before any teacher call. The strategy owner first assigns training-pool source/event/template IDs distinct from development, validation and promotion. The visible 23-case starter and worked examples must not be copied or paraphrased into this pilot. Worker drafts return for review; they do not enter a trainer automatically.
+The ordered roadmap supersedes this convenience allocation: prepare only accepted failure-targeted numerical/source-backed tasks first; discretionary strategy/judgment slices are deferred. This is a reference job specification, not authorization for a bulk run and not 24 acquired examples. Complete metadata/source qualification before any teacher call. The strategy owner first assigns training-pool source/event/template IDs distinct from development, validation and promotion. The visible development starter and worked examples must not be copied or paraphrased into this pilot. Worker drafts return for review; they do not enter a trainer automatically.
 
 | Slice | Four distinct task candidates | Required supervision |
 |---|---|---|

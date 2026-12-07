@@ -1,0 +1,64 @@
+{
+  "checked_on": "2026-12-06",
+  "metadata_url": "https://fraser.stlouisfed.org/metadata.php?id=144&json=1&type=title",
+  "metadata_response_bytes": 6119,
+  "metadata_sha256": "83b709fae7a86b26e767c3be034f612d25d990e287aa54ac4a60a76020861efb",
+  "bounded_document_inspection": {
+    "url": "https://fraser.stlouisfed.org/files/docs/releases/bls/bls_employnews_196601.pdf",
+    "pages_reported_by_web_parser": 10,
+    "reference_month": "1966-01",
+    "printed_release_date": "1966-02-08",
+    "clock_time_established": false,
+    "observations": "First-page parsed text identifies an immediate release; OCR has damaged decimal punctuation. PDF not saved locally; no accepted training record or archive completeness audit."
+  },
+  "selected_metadata": {
+    "titleInfo": [
+      {
+        "title": "The Employment Situation"
+      },
+      {
+        "@type": "alternate",
+        "title": "EMPSIT Archived News Releases"
+      }
+    ],
+    "originInfo": {
+      "issuance": "periodical",
+      "frequency": "monthly",
+      "dateIssued": [
+        {
+          "$": "1966-02-08",
+          "@point": "start"
+        },
+        {
+          "$": "2026-11-06",
+          "@point": "end"
+        }
+      ]
+    },
+    "recordInfo": {
+      "recordIdentifier": [
+        144
+      ],
+      "recordUpdatedDate": "2026-01-29 11:13:58",
+      "recordCreationDate": "2010-03-04 08:21:46.374182",
+      "recordType": "title"
+    },
+    "physicalDescription": {
+      "form": "print",
+      "digitalOrigin": "reformatted digital"
+    },
+    "location": {
+      "url": [
+        "https://fraser.stlouisfed.org/title/employment-situation-144",
+        {
+          "@access": "preview",
+          "$": "https://fraser.stlouisfed.org/files/docs/siteimages/thumbnails/BLS.png"
+        }
+      ],
+      "apiUrl": [
+        "https://fraser.stlouisfed.org/api/title/144"
+      ]
+    }
+  },
+  "metadata_note_summary": "Archive notes include a missing October 2025 publication; date ranges and update fields are not a completeness proof."
+}

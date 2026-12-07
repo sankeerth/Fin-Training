@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+from datetime import datetime
 from pathlib import Path
 
 
@@ -21,7 +22,7 @@ def read_records(path):
             continue
         row = json.loads(line, object_pairs_hook=unique_object)
         case_id = row['case_id']
-        if not isinstance(case_id, str) or case_id in records:
+        if not isinstance(case_id, str) or not case_id or case_id in records:
             raise ValueError(f'{path}:{line_number}: invalid or duplicate case_id')
         records[case_id] = row
     return records
@@ -29,6 +30,16 @@ def read_records(path):
 
 def matches(actual, rule):
     expected = rule['expected']
+    if rule.get('comparison') == 'timestamp':
+        try:
+            def parsed(value):
+                result = datetime.fromisoformat(value.replace('Z', '+00:00'))
+                if result.tzinfo is None or result.utcoffset() is None:
+                    raise ValueError('Explicit timezone required')
+                return result
+            return isinstance(actual, str) and parsed(actual) == parsed(expected)
+        except (ValueError, TypeError, AttributeError):
+            return False
     if type(expected) in (int, float):
         return (type(actual) in (int, float) and math.isfinite(actual)
                 and abs(actual - expected) <= rule['absolute_tolerance'])
@@ -53,8 +64,19 @@ def score(keys, responses):
                         'passed': all(fields.values()), 'field_results': fields,
                         'explanation_review': 'not_scored'})
     passed = sum(row['passed'] for row in results)
+    polarity = {}
+    for expected in (False, True):
+        checks = [(responses.get(case_id, {}).get('answer', {}), field, rule)
+                  for case_id, key in keys.items() for field, rule in key['checks'].items()
+                  if type(rule['expected']) is bool and rule['expected'] is expected]
+        successes = sum(isinstance(answer, dict) and field in answer and matches(answer[field], rule)
+                        for answer, field, rule in checks)
+        polarity[str(expected).lower()] = {'checks': len(checks), 'passed': successes,
+                                         'accuracy': successes/len(checks) if checks else None}
     return {'cases': len(results), 'responses': len(responses), 'passed': passed,
             'case_pass_rate': passed / len(results) if results else None,
+            'boolean_checks_by_expected_polarity': polarity,
+            'reasoning_score': None,
             'scope': 'structured development checks only; no trading performance claim',
             'results': results}
 
