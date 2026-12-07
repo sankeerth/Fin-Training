@@ -1,0 +1,25 @@
+{
+  "kind": "public rendered page checks; no bulk collection",
+  "sources": [
+    {
+      "source_id": "S253",
+      "url": "https://www.nasdaq.com/market-activity/etf/spy/historical",
+      "observations": [
+        "SPY historical page and MAX/download controls",
+        "Rendered page reports data currently unavailable; no rows"
+      ],
+      "limits": "No underlying API inspection, archive coverage or adjustment qualification"
+    },
+    {
+      "source_id": "S254",
+      "url": "https://stockanalysis.com/etf/spy/history/",
+      "observations": [
+        "Recent OHLC, close, adjusted close, volume displayed",
+        "Historical data attributed to S&P Global Market Intelligence"
+      ],
+      "terms_url": "https://stockanalysis.com/terms-of-use/",
+      "terms_last_updated": "2026-11-10",
+      "disposition": "Do not collect for training: explicit AI/ML-training restriction; no exports/accounts used"
+    }
+  ]
+}

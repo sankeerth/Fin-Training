@@ -1,0 +1,118 @@
+{
+  "ref": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+  "query": "SELECT expiration, DATEDIFF(expiration,date) AS calendar_dte, COUNT(*) AS contracts, MIN(strike) AS min_strike, MAX(strike) AS max_strike FROM option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' WHERE date='2019-02-09' AND act_symbol='SPY' GROUP BY expiration,date ORDER BY expiration LIMIT 16",
+  "kind": "one indexed date/symbol aggregate only; no raw chains",
+  "limitations": "Observed snapshot date is Saturday; no quote-time or tradability inference; LIMIT16 not whole historical coverage",
+  "response": {
+    "query_execution_status": "Success",
+    "query_execution_message": "",
+    "repository_owner": "post-no-preference",
+    "repository_name": "options",
+    "commit_ref": "master",
+    "sql_query": "SELECT expiration, DATEDIFF(expiration,date) AS calendar_dte, COUNT(*) AS contracts, MIN(strike) AS min_strike, MAX(strike) AS max_strike FROM option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' WHERE date='2019-02-09' AND act_symbol='SPY' GROUP BY expiration,date ORDER BY expiration LIMIT 16",
+    "schema": [
+      {
+        "columnName": "expiration",
+        "columnType": "date"
+      },
+      {
+        "columnName": "calendar_dte",
+        "columnType": "bigint"
+      },
+      {
+        "columnName": "contracts",
+        "columnType": "bigint"
+      },
+      {
+        "columnName": "min_strike",
+        "columnType": "decimal(7,2)"
+      },
+      {
+        "columnName": "max_strike",
+        "columnType": "decimal(7,2)"
+      }
+    ],
+    "rows": [
+      {
+        "expiration": "2019-02-22",
+        "calendar_dte": "13",
+        "contracts": "22",
+        "min_strike": "230.00",
+        "max_strike": "307.50"
+      },
+      {
+        "expiration": "2019-03-08",
+        "calendar_dte": "27",
+        "contracts": "22",
+        "min_strike": "230.00",
+        "max_strike": "307.50"
+      },
+      {
+        "expiration": "2019-03-29",
+        "calendar_dte": "48",
+        "contracts": "22",
+        "min_strike": "230.00",
+        "max_strike": "310.00"
+      }
+    ]
+  },
+  "sha256": "7def2d9f52579b3127beb3bcbec4b56ff54b59950709123cf57971190ce37045",
+  "second_date_check": {
+    "query": "SELECT expiration, DATEDIFF(expiration,date) AS calendar_dte, COUNT(*) AS contracts, MIN(strike) AS min_strike, MAX(strike) AS max_strike FROM option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' WHERE date='2023-10-06' AND act_symbol='SPY' GROUP BY expiration,date ORDER BY expiration LIMIT 16",
+    "kind": "one second preselected ETF/macro development date; no chain export",
+    "response": {
+      "query_execution_status": "Success",
+      "query_execution_message": "",
+      "repository_owner": "post-no-preference",
+      "repository_name": "options",
+      "commit_ref": "master",
+      "sql_query": "SELECT expiration, DATEDIFF(expiration,date) AS calendar_dte, COUNT(*) AS contracts, MIN(strike) AS min_strike, MAX(strike) AS max_strike FROM option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' WHERE date='2023-10-06' AND act_symbol='SPY' GROUP BY expiration,date ORDER BY expiration LIMIT 16",
+      "schema": [
+        {
+          "columnName": "expiration",
+          "columnType": "date"
+        },
+        {
+          "columnName": "calendar_dte",
+          "columnType": "bigint"
+        },
+        {
+          "columnName": "contracts",
+          "columnType": "bigint"
+        },
+        {
+          "columnName": "min_strike",
+          "columnType": "decimal(7,2)"
+        },
+        {
+          "columnName": "max_strike",
+          "columnType": "decimal(7,2)"
+        }
+      ],
+      "rows": [
+        {
+          "expiration": "2023-10-20",
+          "calendar_dte": "14",
+          "contracts": "54",
+          "min_strike": "300.00",
+          "max_strike": "560.00"
+        },
+        {
+          "expiration": "2023-11-03",
+          "calendar_dte": "28",
+          "contracts": "50",
+          "min_strike": "300.00",
+          "max_strike": "540.00"
+        },
+        {
+          "expiration": "2023-11-24",
+          "calendar_dte": "49",
+          "contracts": "50",
+          "min_strike": "300.00",
+          "max_strike": "540.00"
+        }
+      ]
+    },
+    "sha256": "24e0c6fb8438d8c873976f8b0037ef6feb05f78215d159e4a465698361bf3412"
+  }
+}

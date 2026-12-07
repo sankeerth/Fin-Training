@@ -141,3 +141,11 @@ Availability self-audit led to ledger schema1.1: actual first-public time stays 
 
 
 Two actual2023 BLS release versions now have same-day Memento times and payload digests matched to CDX. The working route was the rolling publication URL, not today's date-specific archive copies. This closes a narrow as-of-input feasibility question and yields a finite development handoff; prices, target/reference conventions, numerical baselines and model exposure remain separate blockers. No market forecasts or training ran.
+
+## Targeted data qualification beyond the review checkpoint
+
+Shiller's current public site supplies a working linked XLS endpoint (HEAD only) after the former Yale URL failed. Monthly-average prices and interpolated earnings/dividends make it an optional long-regime/context source, not daily labels or pre-inception ETF prices. Nasdaq's rendered historical page yielded no rows. Stock Analysis displayed recent data but has an explicit no-AI/ML-training condition; it is excluded from training collection. Exact routes and limitations are in the source index and worker08.
+
+Dolt's repository license is now directly verified at an immutable SQL AS OF revision, closing a declaration gap without establishing original market provenance. A commit in the API URL path failed; SQL AS OF on the ordinary branch endpoint worked. Two small pinned SPY aggregates show roughly two-to-seven-week expiries at the selected2019/2023 dates, leaving long maturities unqualified. A newly reviewed small downloader's all-leg coverage idea is useful, but its stress checker omits absent dates/windows and can falsely signal success. Worker04 now requires an independent opportunity calendar and full entry/holding/exit/lifecycle coverage. Its blanket return-upper-bound claim is rejected. No external repository code, full chain export or strategy ran.
+
+S255 adds a concrete public price/action route: pinned Dolt stocks schemas, two SPY daily bars and two2023 distributions were retrieved through bounded SQL. The absence of price-basis/source/quote-clock and complete action fields prevents immediate adoption. Worker08 now specifies a finite independent cross-check and bounded-window gate. This is stronger access evidence than a download button, but not an accepted market panel.

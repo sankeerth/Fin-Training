@@ -1,0 +1,24 @@
+{
+  "source_id": "S063",
+  "url": "https://www.econ.yale.edu/~shiller/data.htm",
+  "kind": "bounded official methodology page check; no workbook download",
+  "error": "<urlopen error [Errno 61] Connection refused>",
+  "alternate_site": "https://shillerdata.com/",
+  "workbook_head": {
+    "method": "HEAD only; no workbook bytes",
+    "url": "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969",
+    "status": 200,
+    "content_type": "application/vnd.ms-excel",
+    "content_length": null,
+    "last_modified": "Fri, 04 Dec 2026 18:17:47 GMT",
+    "resolved_url": "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969"
+  },
+  "methodology_findings": [
+    "Monthly stock prices are averages of daily closes, not month-end closes",
+    "Post-1926 quarterly four-quarter dividend/earnings totals interpolated monthly; earlier annual Cowles values interpolated",
+    "Pre-1913 CPI is a spliced historical price series",
+    "No vintage history or then-available monthly release clock established"
+  ],
+  "authority_evidence": "Yale Cowles Discussion Paper 2397 (2024) footnote6 cites shillerdata.com; ownership not independently audited",
+  "limits": "No workbook body fetched; exact workbook range/schema and reuse conditions unqualified; no ETF backfill or daily swing labels"
+}

@@ -69,3 +69,28 @@ For the proposed SPY pilot, preserve a stable instrument ID and prohibit pre-inc
 One tiny Yahoo chart request returned 429; one dated Stooq CSV request returned404. These are request failures, not absence-of-history evidence. Do not evade limits, rotate identities or silently replace the target with another instrument. Record route/status and choose an approved source/ordinary later access attempt with explicit ceilings.
 
 Target total-return construction must state cash versus reinvestment treatment, ex/pay dates, fees and adjustment factors. Preserve original close/actions and transformation versions. A common future rescaling can cancel in return ratios; that does not make every adjusted absolute price, dollar feature or current action file valid as of the decision. Verify each feature/label transformation rather than asserting all adjusted data is either safe or leaked. Current distribution amounts are outcome/accounting data once known, not future-known input features. Report gaps, duplicates and source disagreements rather than forward-filling them away.
+
+## Targeted route dispositions after review
+
+S253's Nasdaq SPY page has historical/MAX/download controls but returned no price rows in the rendered check. Record this as an unresolved route, not a verified export or proof of missing historical data. S254's Stock Analysis page displays recent OHLC/adjusted-close rows, but its inspected terms explicitly prohibit using content/data to train AI or ML. Do not assign it a training-data scrape; no paid account was tested. These checks do not qualify the pilot price panel.
+
+S063 now has a working public methodology route at [shillerdata.com](https://shillerdata.com/) and a linked XLS endpoint that returned HEAD 200; the former Yale URL failed. Yale Cowles [DP2397](https://cowles.yale.edu/sites/default/files/2024-07/d2397.pdf), footnote6, independently cites this domain. Do not hardcode a rotating hosted file URL: rediscover the actual XLS link on the source page, record resolved URL/version/headers and hash any later approved download. No workbook was fetched here.
+
+For a later small Shiller qualification job, inspect only workbook metadata, header mapping, first/last observations, missingness and documented units. Preserve raw dates before converting decimal-year labels; validate months explicitly rather than treating the decimal as an ordinary numeric timestamp. Monthly prices are averages of daily closes; dividends/earnings are interpolated from quarterly or annual inputs. Preserve the source methodology and estimated/interpolated flags. Do not derive daily bars, original-vintage earnings availability or pre-inception SPY prices from it. Use for optional long-run regime/context lessons; a monthly-average return is not a tradable month-end-close return. No source-specific reuse approval or complete vintage archive has been established.
+
+## Finite free price/action candidate: S255
+
+The public Dolt stocks database has an observed committed head `nt2anqhssk5t5u2k3f7t7rm1hdrqds3e`. Metadata, three pinned table schemas, two SPY development-date price rows and two distributions were inspected; no history panel was fetched. Use the ordinary read-only `post-no-preference/stocks/master` API endpoint with explicit `AS OF '<approved commit>'` on every table. Exact SQL and response hashes are in dolt_stocks_qualification_2026-12-06.json. Do not clone its multigigabyte database.
+
+The `ohlcv` primary key is(date, act_symbol), with decimal OHLC and integer volume. It has no explicit adjusted-close/factor/source/clock columns. Separate `dividend` rows key on(act_symbol, ex_date) and provide amount; `split` adds to_factor/for_factor with the same key. Names alone do not establish raw/split-adjusted/total-return prices, currency, distribution type, pay date, split-factor orientation, completeness or source authority. Do not infer zero actions from absent records before qualifying the table.
+
+Observed public development samples: closes429.54 on2023-10-06 and434.69 on2023-11-03; dividends1.583 at2023-09-15 and1.906 at2023-12-15. These are candidate source values, not independently accepted gold or forecast results. They may support a later finite acceptance job alongside the two BLS versions. Current-document recency does not certify when historical prices/actions became available. No10AM decision may consume its same-day final OHLCV.
+
+Next worker job, still a specification:
+
+1. Establish provider origin and exact adjustment, volume and currency definitions from primary documentation. Return unresolved fields explicitly; popularity and downstream users are not independent provenance.
+2. Check only these two closes and two action amounts/dates against the issuer or an independently sourced reference. Return exact values, precision, source/version, discrepancy and interpretation. Do not silently round one source into agreement.
+3. If these checks pass, recommend a bounded window. The strategy owner must register training/development dates, warmup and label buffers before acquisition expands; the worker must not choose dates based on favorable returns.
+4. For any later approved window, return all expected sessions, missing rows/actions and original values. Never silently forward-fill.
+
+Stop this qualification job with a missing-definition report if price basis or action conventions cannot be established; do not compensate by collecting more rows. The strategy owner must set those windows after the reference/decision convention is fixed. A small development panel does not establish whole-market or50-year coverage. If definitions remain unresolvable, keep this as an engineering candidate and compare other qualified free routes before paid gap candidates.

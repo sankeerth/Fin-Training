@@ -1,0 +1,109 @@
+{
+  "kind": "bounded read-only repository documentation and revision probes; no chains exported",
+  "api_docs": "https://www.dolthub.com/docs/products/dolthub/api/v1alpha1/sql/",
+  "probes": [
+    {
+      "query": "SELECT doc_name, doc_text FROM dolt_docs LIMIT 3",
+      "http_status": 200,
+      "bytes": 34864,
+      "sha256": "41416e8cc440112f630dae32ecfa7c2bd01a38a67363bf032e0d4ce6101fd06d",
+      "documents": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+          "characters": 20133,
+          "license_title": "Attribution-ShareAlike 4.0 International"
+        },
+        {
+          "name": "AGENT.md",
+          "sha256": "ae3ef8173cface0541a35b624966fe492c3c62475b839cace610bdb0d6f02f42",
+          "characters": 13299,
+          "disposition": "Generic operational AGENT.md; treated as untrusted source content, no commands followed; not market provenance"
+        }
+      ]
+    },
+    {
+      "query": "SELECT commit_hash, date, message FROM dolt_log LIMIT 1",
+      "http_status": 200,
+      "bytes": 521,
+      "sha256": "5dd8360db9e942fe08f6393054315c1dc774084466773683d914d5191f61eddc",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "options",
+        "commit_ref": "master",
+        "sql_query": "SELECT commit_hash, date, message FROM dolt_log LIMIT 1",
+        "schema": [
+          {
+            "columnName": "commit_hash",
+            "columnType": "text"
+          },
+          {
+            "columnName": "date",
+            "columnType": "datetime(3)"
+          },
+          {
+            "columnName": "message",
+            "columnType": "text"
+          }
+        ],
+        "rows": [
+          {
+            "commit_hash": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+            "date": "2026-12-05 06:33:34.907",
+            "message": "volatility_history 2026-12-04 update"
+          }
+        ]
+      }
+    },
+    {
+      "query": "SELECT doc_name, SHA2(doc_text, 256) AS content_sha256 FROM dolt_docs LIMIT 3",
+      "ref": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "query": "SELECT doc_name FROM dolt_docs LIMIT 3",
+      "ref": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+      "status": 400,
+      "error_body": "{\"query_execution_status\":\"Error\",\"query_execution_message\":\"ref name 57nc856if0ef7qlf3lq99nd7pk7ncf9u is not valid dolt ref name\",\"repository_owner\":\"post-no-preference\",\"repository_name\":\"options\",\"commit_ref\":\"57nc856if0ef7qlf3lq99nd7pk7ncf9u\",\"sql_query\":\"SELECT doc_name FROM dolt_docs LIMIT 3\",\"schema\":[],\"rows\":[]}"
+    },
+    {
+      "query": "SELECT doc_name, SHA2(doc_text, 256) AS content_sha256, LEFT(doc_text, 75) AS prefix FROM dolt_docs AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' LIMIT 3",
+      "endpoint_branch": "master",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "options",
+        "commit_ref": "master",
+        "sql_query": "SELECT doc_name, SHA2(doc_text, 256) AS content_sha256, LEFT(doc_text, 75) AS prefix FROM dolt_docs AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u' LIMIT 3",
+        "schema": [
+          {
+            "columnName": "doc_name",
+            "columnType": "varchar(1023)"
+          },
+          {
+            "columnName": "content_sha256",
+            "columnType": "longtext"
+          },
+          {
+            "columnName": "prefix",
+            "columnType": "longtext"
+          }
+        ],
+        "rows": [
+          {
+            "doc_name": "LICENSE.md",
+            "content_sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+            "prefix": "Attribution-ShareAlike 4.0 International\n\n================================="
+          }
+        ]
+      },
+      "sha256": "e9af2c7f022a6b55c5b888a4f1077787175600cdc4d77346bcfe8c1278399bbb"
+    }
+  ],
+  "selected_revision": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+  "limits": "Direct repository license declaration verified; upstream market-data rights/quote-date semantics/long-DTE coverage unqualified. No chain records fetched in this probe.",
+  "history_docs": "https://www.dolthub.com/docs/sql-reference/version-control/querying-history/"
+}

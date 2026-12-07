@@ -29,7 +29,7 @@ Current counts are generated in [PROJECT_STATUS.json](../07_research/PROJECT_STA
 | Worker handoffs | Ten bounded preparation specifications | `03_data/worker_specs/` |
 | Experiment hypotheses | 18 planned or conditional comparisons | `05_experiments/experiment_register.csv` |
 
-These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and 29 regression test methods across ledgers, continuous formulas and development fixtures. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
+These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and 29 regression test methods across ledgers, continuous formulas and development fixtures. Small public access checks have also run, including two actual Dolt option rows, two pinned SPY expiry aggregates, same-day BLS archive payload checks and selected product-page states.
 
 No checkpoint has been downloaded, run through this evaluation suite, fine-tuned or trained. No market backtest or paper-account connection has run. No bulk corpus, full option-history file or large news shard has been acquired. There is no accepted production training corpus or performance-selected final backbone yet. Evaluation fixtures are development assets and must not become training examples.
 
@@ -57,7 +57,7 @@ This separation supports the trading objective: it makes errors attributable and
 
 ## Model choice and comparison plan
 
-[Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) is the provisional reproducible control. It is an existing post-trained checkpoint before our adaptation, not a foundation model trained from scratch. Before the first training run, challenge it with [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) under the same reviewed finance tasks, tools and inference budgets. Freeze one backbone for the first specialization experiment. This prevents source, optimizer and model changes from becoming one uninterpretable result.
+[Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) is the provisional reproducible control. It is an existing post-trained checkpoint before our adaptation, not a foundation model trained from scratch. Before the first training run, compare it with the smaller same-family [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) under the same reviewed finance tasks, tools and inference budgets. [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) is optional when it could change selection. Freeze one backbone for the first specialization experiment. This prevents source, optimizer and model changes from becoming one uninterpretable result.
 
 Later comparisons include Google Gemma 4 E4B IT for an independent family and Qwen3.8-27B for greater capacity. Their cards were inspected, but architecture-specific training support and actual hardware feasibility remain open. Effective parameter counts, total weights and memory requirements are different quantities. The user's separate GPU desktops are not one pooled-memory machine.
 

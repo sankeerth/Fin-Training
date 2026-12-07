@@ -56,3 +56,9 @@ Confirmed engineering changes: independent opportunity/outcome ledgers; coverage
 
 
 Follow-up qualification found classifier-rejected rows in the published ChronoInstruct split and an independent reconstruction that explicitly filters the larger release. It does not establish what the official checkpoint trained on. Preserve strict parser/filter provenance and do not import a nominal train split automatically. The paired-tool self-audit corrected horizon/observation units; long-horizon power is still an empirical prerequisite.
+
+## Further self-review and source qualification
+
+Keep model-selection prose consistent: mandatory initial inference comparison is smaller Qwen3-4B versus provisional Qwen3-8B; the already-indexed9B is optional when decision-relevant. Two older summary passages were corrected in place. No backbone has been selected by measured results.
+
+Accepted source-design refinements: use exact SQL AS OF table snapshots rather than assuming API branch labels pin commits; retain expected option opportunities even when an entire date/window is absent; never infer a mathematical performance bound from unknown omitted outcomes. Shiller's current source route is qualified only through methodology and HEAD; daily ETF labels remain unqualified. These are research judgments, not newly confirmed user choices or a completed market experiment.

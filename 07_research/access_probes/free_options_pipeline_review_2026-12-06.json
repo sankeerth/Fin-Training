@@ -1,0 +1,52 @@
+{
+  "repository": "https://github.com/DuiArte/free-options-data-pipeline",
+  "revision": "120ac87c80720b6ba6c3c8a9a21b09e3d3f511ae",
+  "scope": "selected fetch/cache and structure-coverage code only; no execution, chain request or VIX futures scope adoption",
+  "files": [
+    {
+      "path": "fetch_chains.py",
+      "sha256": "7e70af056bc7f68e1ab824a2a868469dc550a4ba319979f6511b0a4e05ef6803",
+      "bytes": 2265
+    },
+    {
+      "path": "check_crash_coverage.py",
+      "sha256": "970424d616551ba9830719a04a3eb98ec0285e3ed395d2fb19fcae76a43d7fcc",
+      "bytes": 4071
+    }
+  ],
+  "findings": [
+    {
+      "file": "fetch_chains.py",
+      "lines": [
+        10,
+        12,
+        15,
+        29,
+        30,
+        41,
+        49,
+        54
+      ],
+      "finding": "Mutable master endpoint; retry90s; Friday/Saturday/Thursday probes assigned one week; cache skips any already-present week; errors and empty snapshots can collapse to same missing result",
+      "adaptation": "Pin AS OF each source table; preserve observed date separately; fixed expected calendar and distinct HTTP/query/empty/partial states; verify weekly completeness before cache reuse"
+    },
+    {
+      "file": "check_crash_coverage.py",
+      "lines": [
+        64,
+        65,
+        76,
+        77,
+        78,
+        79,
+        81,
+        93,
+        94
+      ],
+      "finding": "Checks only present groups; completely absent stress windows continue without increasing blind count, so final message can report priceable despite no stress data; quote tests are one-sided",
+      "adaptation": "Outer-join expected opportunities; classify missing periods; both leg bid/ask sanity, strike ordering, quote timing and lifecycle; evaluate holds/exits separately"
+    }
+  ],
+  "rejected_claim": "Missing-data selection does not generally yield a mathematical upper bound on performance. Sign can differ with entry/exit rules, surviving trades, omitted gains/losses, marks, costs and terminal handling; no monotonic paid-data conclusion follows.",
+  "limits": "Static selected-file review only; author COVID observations and strategy findings not independently reproduced; no code run or data collection"
+}

@@ -133,3 +133,9 @@ Exact Wayback follow-up strengthens an existing sample rather than adding catalo
 
 
 BLS release-version depth: two exact date-specific archive queries returned no same-day matches. The official-index rolling publication URL then yielded same-day captures; bounded replays matched CDX digests and Memento UTC times. Worker10 defines a two-event public-development qualification task with byte ceilings and no automatic expansion. Further arbitrary dates are not needed before the worker/audit interface and price panel are qualified.
+
+## Targeted long-history and price-route follow-through
+
+S063's failed legacy Yale route now has a public linked XLS route with HEAD 200 at shillerdata.com, independently cited by a Yale Cowles paper. Methodology—not workbook rows—was checked: monthly-average prices, interpolated earnings/dividends and a historical CPI splice limit its role to context/regime work. S253 Nasdaq rendered no historical rows; S254 Stock Analysis displayed recent data but explicitly disallows AI/ML training. Neither closes the accepted daily-price/action-panel gap. Worker08 records the qualified next job and exclusion. No workbook, export or price corpus was fetched.
+
+S255 subsequently returned two SPY daily bars and two distributions with pinned schema/response evidence. Exact adjustment/volume/currency, original vendor, action completeness and independent cross-checks remain unresolved. The finite qualification job is in worker08; do not expand to bulk history or call the proposed pilot ready.

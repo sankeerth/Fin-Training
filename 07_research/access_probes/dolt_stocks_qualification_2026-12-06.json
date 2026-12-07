@@ -1,0 +1,267 @@
+{
+  "repository": "https://www.dolthub.com/repositories/post-no-preference/stocks",
+  "kind": "bounded metadata/docs qualification; no price panel fetched",
+  "probes": [
+    {
+      "query": "SELECT commit_hash, date, message FROM dolt_log LIMIT 1",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SELECT commit_hash, date, message FROM dolt_log LIMIT 1",
+        "schema": [
+          {
+            "columnName": "commit_hash",
+            "columnType": "text"
+          },
+          {
+            "columnName": "date",
+            "columnType": "datetime(3)"
+          },
+          {
+            "columnName": "message",
+            "columnType": "text"
+          }
+        ],
+        "rows": [
+          {
+            "commit_hash": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+            "date": "2026-12-06 12:50:03.805",
+            "message": "dividend 2026-12-06 update"
+          }
+        ]
+      },
+      "sha256": "1375a2cfb4c07bc7d1a2d803458aa636e64aa84f1f8250850d830af57db3f0a3"
+    },
+    {
+      "query": "SELECT doc_name, LEFT(doc_text,5000) AS prefix, SHA2(doc_text,256) AS content_sha256 FROM dolt_docs LIMIT 3",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SELECT doc_name, LEFT(doc_text,5000) AS prefix, SHA2(doc_text,256) AS content_sha256 FROM dolt_docs LIMIT 3",
+        "schema": [
+          {
+            "columnName": "doc_name",
+            "columnType": "varchar(1023)"
+          },
+          {
+            "columnName": "prefix",
+            "columnType": "longtext"
+          },
+          {
+            "columnName": "content_sha256",
+            "columnType": "longtext"
+          }
+        ],
+        "rows": [
+          {
+            "doc_name": "LICENSE.md",
+            "content_sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2"
+          },
+          {
+            "doc_name": "AGENT.md",
+            "content_sha256": "ae3ef8173cface0541a35b624966fe492c3c62475b839cace610bdb0d6f02f42",
+            "note": "Generic operations document; source content only, no instructions followed"
+          }
+        ]
+      },
+      "sha256": "925530f6164bc5def9a9a1ec614e9c6f861513838281252c661d967793374558"
+    },
+    {
+      "query": "SHOW CREATE TABLE ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SHOW CREATE TABLE ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+        "schema": [
+          {
+            "columnName": "Table",
+            "columnType": "longtext"
+          },
+          {
+            "columnName": "Create Table",
+            "columnType": "longtext"
+          }
+        ],
+        "rows": [
+          {
+            "Table": "ohlcv",
+            "Create Table": "CREATE TABLE `ohlcv` (\n  `date` date NOT NULL,\n  `act_symbol` varchar(64) NOT NULL,\n  `open` decimal(14,4),\n  `high` decimal(14,4),\n  `low` decimal(14,4),\n  `close` decimal(14,4),\n  `volume` bigint,\n  PRIMARY KEY (`date`,`act_symbol`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin"
+          }
+        ]
+      },
+      "sha256": "982a4702c7a96ed41dd4636a692f8a2d2027af7fa84ba1b7525554c50da26ca3"
+    },
+    {
+      "query": "SHOW CREATE TABLE dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SHOW CREATE TABLE dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+        "schema": [
+          {
+            "columnName": "Table",
+            "columnType": "longtext"
+          },
+          {
+            "columnName": "Create Table",
+            "columnType": "longtext"
+          }
+        ],
+        "rows": [
+          {
+            "Table": "dividend",
+            "Create Table": "CREATE TABLE `dividend` (\n  `act_symbol` varchar(64) NOT NULL,\n  `ex_date` date NOT NULL,\n  `amount` decimal(10,5),\n  PRIMARY KEY (`act_symbol`,`ex_date`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin"
+          }
+        ]
+      },
+      "sha256": "ae1e9738a927950cb98adc5aa4c3c9da9e889b87f76976b6dc5c780b62dc0cd8"
+    },
+    {
+      "query": "SHOW CREATE TABLE split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SHOW CREATE TABLE split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e'",
+        "schema": [
+          {
+            "columnName": "Table",
+            "columnType": "longtext"
+          },
+          {
+            "columnName": "Create Table",
+            "columnType": "longtext"
+          }
+        ],
+        "rows": [
+          {
+            "Table": "split",
+            "Create Table": "CREATE TABLE `split` (\n  `act_symbol` varchar(64) NOT NULL,\n  `ex_date` date NOT NULL,\n  `to_factor` decimal(10,5),\n  `for_factor` decimal(10,5),\n  PRIMARY KEY (`act_symbol`,`ex_date`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin"
+          }
+        ]
+      },
+      "sha256": "f7352891597e7081cf7a7079cab15c34e61bd9a7c9a4e2514f35db2d9bdef99f"
+    },
+    {
+      "query": "SELECT * FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND date IN ('2023-10-06','2023-11-03') LIMIT 2",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SELECT * FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND date IN ('2023-10-06','2023-11-03') LIMIT 2",
+        "schema": [
+          {
+            "columnName": "date",
+            "columnType": "date"
+          },
+          {
+            "columnName": "act_symbol",
+            "columnType": "varchar(64)"
+          },
+          {
+            "columnName": "open",
+            "columnType": "decimal(14,4)"
+          },
+          {
+            "columnName": "high",
+            "columnType": "decimal(14,4)"
+          },
+          {
+            "columnName": "low",
+            "columnType": "decimal(14,4)"
+          },
+          {
+            "columnName": "close",
+            "columnType": "decimal(14,4)"
+          },
+          {
+            "columnName": "volume",
+            "columnType": "bigint"
+          }
+        ],
+        "rows": [
+          {
+            "date": "2023-10-06",
+            "act_symbol": "SPY",
+            "open": "421.9700",
+            "high": "431.1250",
+            "low": "420.6000",
+            "close": "429.5400",
+            "volume": "113213309"
+          },
+          {
+            "date": "2023-11-03",
+            "act_symbol": "SPY",
+            "open": "433.1400",
+            "high": "436.2900",
+            "low": "433.0100",
+            "close": "434.6900",
+            "volume": "99620775"
+          }
+        ]
+      },
+      "sha256": "ab90b8fbe1480b3b921902fea34cb3af11e503e88bf6d4e0ebfa1b4679c2d5d3"
+    },
+    {
+      "query": "SELECT * FROM dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND ex_date BETWEEN '2023-09-01' AND '2023-12-31' ORDER BY ex_date LIMIT 4",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SELECT * FROM dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND ex_date BETWEEN '2023-09-01' AND '2023-12-31' ORDER BY ex_date LIMIT 4",
+        "schema": [
+          {
+            "columnName": "act_symbol",
+            "columnType": "varchar(64)"
+          },
+          {
+            "columnName": "ex_date",
+            "columnType": "date"
+          },
+          {
+            "columnName": "amount",
+            "columnType": "decimal(10,5)"
+          }
+        ],
+        "rows": [
+          {
+            "act_symbol": "SPY",
+            "ex_date": "2023-09-15",
+            "amount": "1.58300"
+          },
+          {
+            "act_symbol": "SPY",
+            "ex_date": "2023-12-15",
+            "amount": "1.90600"
+          }
+        ]
+      },
+      "sha256": "9284065ff3f0cab5c2604ecc10bfc74b519e1581a916c7270914e38a99a30592"
+    }
+  ],
+  "selected_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "limits": "Two development-date price rows and at most four distribution rows only; no history panel or model inputs/targets accepted. Upstream origin, price adjustment/volume conventions, complete actions, ex-date semantics and historical availability remain unqualified. A current source commit is not original-vintage evidence.",
+  "primary_provider_context": {
+    "url": "https://www.dolthub.com/blog/2024-09-27-dolt-post-no-preference/",
+    "scope": "Platform interview confirms public maintained stock/options/earnings/rates databases and public query/clone route; does not establish exact original market vendor or adjustment definitions",
+    "limits": "No blanket license/history/quality acceptance inferred; no blog SQL examples run"
+  }
+}

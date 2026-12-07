@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T07:28:29.638775+00:00",
+  "generated_at": "2026-12-07T07:37:50.884634+00:00",
   "counts": {
-    "sources": 252,
+    "sources": 255,
     "books": 66,
-    "repositories": 116,
+    "repositories": 117,
     "methods": 83,
     "authors": 25,
     "evaluation_families": 34,

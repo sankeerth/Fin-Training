@@ -1,0 +1,31 @@
+{
+  "ref": "57nc856if0ef7qlf3lq99nd7pk7ncf9u",
+  "query": "SHOW CREATE TABLE option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u'",
+  "kind": "schema only; no chains or rows",
+  "api": "https://www.dolthub.com/api/v1alpha1/post-no-preference/options/master",
+  "response": {
+    "query_execution_status": "Success",
+    "query_execution_message": "",
+    "repository_owner": "post-no-preference",
+    "repository_name": "options",
+    "commit_ref": "master",
+    "sql_query": "SHOW CREATE TABLE option_chain AS OF '57nc856if0ef7qlf3lq99nd7pk7ncf9u'",
+    "schema": [
+      {
+        "columnName": "Table",
+        "columnType": "longtext"
+      },
+      {
+        "columnName": "Create Table",
+        "columnType": "longtext"
+      }
+    ],
+    "rows": [
+      {
+        "Table": "option_chain",
+        "Create Table": "CREATE TABLE `option_chain` (\n  `date` date NOT NULL,\n  `act_symbol` varchar(64) NOT NULL,\n  `expiration` date NOT NULL,\n  `strike` decimal(7,2) NOT NULL,\n  `call_put` varchar(64) NOT NULL,\n  `bid` decimal(7,2),\n  `ask` decimal(7,2),\n  `vol` decimal(5,4),\n  `delta` decimal(5,4),\n  `gamma` decimal(5,4),\n  `theta` decimal(5,4),\n  `vega` decimal(5,4),\n  `rho` decimal(5,4),\n  PRIMARY KEY (`date`,`act_symbol`,`expiration`,`strike`,`call_put`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin"
+      }
+    ]
+  },
+  "sha256": "a045a798c210f3d48bc55c4db1847a3c51343a4abe674a86f30d1ed00a2934fc"
+}
