@@ -1,0 +1,53 @@
+{
+  "source_id": "S255",
+  "ref": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "kind": "one preselected ordinary split case, tiny pinned SQL samples only",
+  "primary_reference": "https://infomemo.theocc.com/infomemos?number=47509",
+  "probes": [
+    {
+      "query": "SELECT * FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='AAPL' AND date IN ('2020-08-28','2020-08-31') LIMIT 2",
+      "error": "The read operation timed out"
+    },
+    {
+      "query": "SELECT * FROM split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='AAPL' AND ex_date='2020-08-31' LIMIT 1",
+      "response": {
+        "query_execution_status": "Success",
+        "query_execution_message": "",
+        "repository_owner": "post-no-preference",
+        "repository_name": "stocks",
+        "commit_ref": "master",
+        "sql_query": "SELECT * FROM split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='AAPL' AND ex_date='2020-08-31' LIMIT 1",
+        "schema": [
+          {
+            "columnName": "act_symbol",
+            "columnType": "varchar(64)"
+          },
+          {
+            "columnName": "ex_date",
+            "columnType": "date"
+          },
+          {
+            "columnName": "to_factor",
+            "columnType": "decimal(10,5)"
+          },
+          {
+            "columnName": "for_factor",
+            "columnType": "decimal(10,5)"
+          }
+        ],
+        "rows": [
+          {
+            "act_symbol": "AAPL",
+            "ex_date": "2020-08-31",
+            "to_factor": "4.00000",
+            "for_factor": "1.00000"
+          }
+        ]
+      },
+      "sha256": "5a75e9091519eaadf56c43733db917c0795aa3a4a8b94ef3c3a8d01c85542615"
+    }
+  ],
+  "limits": "One named ordinary split does not validate broad price basis, raw volume, action completeness, reverse splits, adjusted option deliverables or survivorship. Quotes are not independently confirmed in this probe.",
+  "additional_primary_reference": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000062/aapl-20200627.htm",
+  "interpretation": "The single split-table row matches the documented4-for-1 effective date and supports interpreting this observed to_factor/for_factor pair as4/1. The two-price query timed out, so no price-basis or volume validation was completed; no retry or absence inference."
+}

@@ -1,0 +1,22 @@
+{
+  "source_ids": [
+    "S010",
+    "S257"
+  ],
+  "kind": "official rate-definition/availability qualification, no numeric history download",
+  "treasury_faq": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/interest-rates-frequently-asked-questions",
+  "fed_page": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
+  "fed_schema_page": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628_1.html",
+  "findings": [
+    "Treasury CMT is par/bond-equivalent yield, not zero-coupon discount curve",
+    "Fed staff nominal-curve history is estimated from off-the-run coupon securities since1961, with weekly posting and revision/method-change caveats",
+    "Fed table distinguishes continuously compounded zero yields SVENY, coupon-equivalent par SVENPY, continuous instantaneous forward SVENF and coupon-equivalent one-year forward SVEN1F",
+    "Displayed yield columns span1\u201330years; not automatically a qualified days/months discount input"
+  ],
+  "head": {
+    "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+    "method": "HEAD only",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "limits": "No full CSV, original vintage, short-end extrapolation or options pricing run; original daily quote date is not weekly public-artifact release time"
+}

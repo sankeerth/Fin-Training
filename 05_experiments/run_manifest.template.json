@@ -14,7 +14,12 @@
       "cutoff_evidence_reference": null,
       "post_training_and_teacher_exposure": null,
       "project_frozen_at": null,
-      "evaluation_claim": "unqualified until timeline/source audit; retrospective diagnostics by default"
+      "evaluation_claim": "unqualified until timeline/source audit; retrospective diagnostics by default",
+      "artifact_available_by": null,
+      "artifact_availability_evidence_reference": null,
+      "artifact_identity_manifest_hash": null,
+      "availability_claim_level": null,
+      "events_after_qualified_artifact_bound_only": null
     }
   },
   "data": {

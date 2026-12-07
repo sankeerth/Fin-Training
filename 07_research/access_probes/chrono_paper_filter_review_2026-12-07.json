@@ -1,0 +1,23 @@
+{
+  "method_id": "P083",
+  "url": "https://arxiv.org/html/2510.11677v2",
+  "inspection_scope": "Selected sections2.2.1,2.2.2,3.1 and3.2; no complete training/reproduction audit",
+  "findings": {
+    "filter": "Paper explicitly requires label0 with confidence10 and also English/non-code exclusions",
+    "accepted_stage_counts": [
+      1097,
+      67136,
+      356886
+    ],
+    "accepted_count_sum": 425119,
+    "chronology_checks": "Selected deterministic short completion/presidential and event probes; not a manifest or comprehensive exposure proof",
+    "market_inputs": "Paper states Dow Jones Newswire2007-July2023 plus CRSP next-day returns; not a free released swing/options market corpus"
+  },
+  "project_interpretation": [
+    "Strict label/confidence policy is supported by primary paper, not only replica README",
+    "Raw published split packaging still requires explicit filtering; paper does not establish which exact released checkpoint used which manifest",
+    "Language/code checks and exact record hashes remain separate requirements",
+    "Short missing-fact probes need positive ability controls; poor recall cannot certify absent exposure, and predictable cloze success need not prove future knowledge",
+    "Generic SFT curriculum and next-day equity study do not establish months/options edge; reported market results not reproduced"
+  ]
+}

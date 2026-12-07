@@ -51,3 +51,5 @@ The inspected replication accepts missing confidence, uses unpinned dataset load
 
 
 The pre-2000 acceptance rule belongs to this particular chronological-control recipe. It is not a project-wide limit on the financial specialist's knowledge or final training data. A contemporary deployment candidate may use qualified newer material and all mature history, with a new version and fresh forward evaluation. Do not remove modern ETF/options knowledge from the main curriculum merely to imitate this control.
+
+The selected primary ChronoInstruct paper sections now independently confirm maximum-confidence label0 filtering; they also state English/non-code exclusions. Our label predicate is necessary, not a complete reconstruction of all preparation. Audit those additional conditions and exact retained record hashes before describing a replica as the official training set. The paper's accepted-stage total agrees with425119; a matching count alone does not establish row identity or released-checkpoint lineage. Do not run another corpus scan to replace a missing authoritative manifest.

@@ -141,3 +141,5 @@ S063's failed legacy Yale route now has a public linked XLS route with HEAD 200 
 S255 subsequently returned two SPY daily bars and two distributions with pinned schema/response evidence. Exact adjustment/volume/currency, original vendor, action completeness and independent cross-checks remain unresolved. The finite qualification job is in worker08; do not expand to bulk history or call the proposed pilot ready.
 
 Longer-horizon expectation follow-through now includes S256 Livingston: official documentation, discontinued-series warnings, historical correction records and median/release-date workbook HEAD checks. Qualified potential role is an optional named forecast reference; original release availability and actual workbook rows remain uninspected. Current counts remain centralized in PROJECT_STATUS.json.
+
+S010's formerly unreviewed rate entry now has primary FAQ evidence; S257 adds a distinct revisable fitted-curve reference. Current short-end rates, historical publication versions and actual discount-factor construction remain qualification tasks, not solved inputs. These support requested equity/options analytics only.

@@ -18,6 +18,8 @@ This repository contains research, proposed training/evaluation contracts, sourc
 
 Use the [source index](../03_data/source_index.csv), [research evidence](../07_research/post_training_evidence.csv) and [scoped code findings](../07_research/repository_reviews/code_review_findings.md) to check individual claims. Reverify external artifacts before execution; inspection dates, artifact versions and review depth matter.
 
+The latest model-timeline follow-through also distinguishes an unknown internal cutoff from a separately qualifiable public-artifact bound. Provider metadata and one archived Qwen announcement are evidence toward that route; no complete artifact/system audit or clean historical result has been accepted.
+
 ## Review prompt
 
 You can send the following request with the repository or ZIP to another reviewer or model:

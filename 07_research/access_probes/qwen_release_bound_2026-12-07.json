@@ -1,0 +1,434 @@
+{
+  "kind": "bounded official artifact metadata/publication-bound research; no weights downloaded",
+  "models": [
+    {
+      "model": "Qwen/Qwen3-4B",
+      "selected_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "created_at": "2025-04-27T03:41:29.000Z",
+      "last_modified": "2025-07-26T03:46:39.000Z",
+      "returned_sha": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "metadata_sha256": "01d0d0d722b3ee291fd70103f0bb6185ff452aefbef63c5cd6918aa4024b9877",
+      "weight_objects": [
+        {
+          "path": "model-00001-of-00003.safetensors",
+          "size": 3957900840,
+          "lfs": {
+            "sha256": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+            "size": 3957900840,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00002-of-00003.safetensors",
+          "size": 3987450520,
+          "lfs": {
+            "sha256": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+            "size": 3987450520,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00003-of-00003.safetensors",
+          "size": 99630640,
+          "lfs": {
+            "sha256": "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1",
+            "size": 99630640,
+            "pointerSize": 133
+          }
+        }
+      ],
+      "commit_metadata_sha256": "7b57c4e079fe9c2da60d58246cbeeb069c5b3e4fa6092d440773dff6cfeaeaa4",
+      "commits": [
+        {
+          "id": "1cfa9a7208912126459214e8b04321603b3df60c",
+          "title": "Create LICENSE",
+          "date": "2025-07-26T03:46:39.000Z"
+        },
+        {
+          "id": "531c80e289d6cff3a7cd8c0db8110231d23a6f7a",
+          "title": "Update README.md",
+          "date": "2025-05-21T06:13:55.000Z"
+        },
+        {
+          "id": "8136a03248eac0530d0f630f9a4e21810f9137de",
+          "title": "update tokenizer_config.json",
+          "date": "2025-05-19T07:44:39.000Z"
+        },
+        {
+          "id": "82d62bb073771e7a1ea59435f548908540217d1f",
+          "title": "Update README.md",
+          "date": "2025-04-29T08:54:46.000Z"
+        },
+        {
+          "id": "9e1b55c76f4b5bf0d14d37da8010110060f512e0",
+          "title": "Update README.md",
+          "date": "2025-04-28T19:11:13.000Z"
+        },
+        {
+          "id": "76ae75aaebc6651ff6caca14468abbbacb3e8b74",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:57:41.000Z"
+        },
+        {
+          "id": "05960ad617e5d6ee36dcd413321074b26cb1bc66",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:14:34.000Z"
+        },
+        {
+          "id": "7873580e0237d3341b1e4fea3f17f6879791b73c",
+          "title": "Delete special_tokens_map.json",
+          "date": "2025-04-28T18:14:01.000Z"
+        },
+        {
+          "id": "396eb121d73607e541aed6c01307386ee506a4ad",
+          "title": "Delete added_tokens.json",
+          "date": "2025-04-28T18:13:54.000Z"
+        },
+        {
+          "id": "2863ddf32bc3434b6c25143b11c15c5eaa820d15",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:04:35.000Z"
+        },
+        {
+          "id": "3fb356690bbdae7353c94efb3eecdce276e6ed1c",
+          "title": "Update README.md",
+          "date": "2025-04-28T17:57:30.000Z"
+        },
+        {
+          "id": "ff64285358c2cf673c83ec8c0d20f05fc0b625e0",
+          "title": "Update README.md",
+          "date": "2025-04-28T15:39:16.000Z"
+        },
+        {
+          "id": "a4e9bbae5bed603c96937e674d68d9350acbb8ea",
+          "title": "Update README.md",
+          "date": "2025-04-28T15:34:40.000Z"
+        },
+        {
+          "id": "e619e22b5609bd7c38a835536155c19825f8fa5e",
+          "title": "Update README.md",
+          "date": "2025-04-28T13:40:12.000Z"
+        },
+        {
+          "id": "eb971e9fb1f41c13b5e5a56e56886305c5ad94a0",
+          "title": "Update README.md",
+          "date": "2025-04-28T13:05:34.000Z"
+        },
+        {
+          "id": "7c69a109fc3fa19c860be9dff46fc23299092018",
+          "title": "Update README.md",
+          "date": "2025-04-28T12:32:53.000Z"
+        },
+        {
+          "id": "350135a4de9a3407be836fa238cccc1d61503a85",
+          "title": "Update README.md",
+          "date": "2025-04-28T08:19:42.000Z"
+        },
+        {
+          "id": "3101254bbe4169895668a0e7653c3fd1f313576e",
+          "title": "Upload folder using huggingface_hub",
+          "date": "2025-04-28T06:32:33.000Z"
+        },
+        {
+          "id": "8af16667c48d0bd106e74da8fb706ada4e054ccd",
+          "title": "initial commit",
+          "date": "2025-04-27T03:41:29.000Z"
+        }
+      ],
+      "initial_upload_comparison": {
+        "revision": "3101254bbe4169895668a0e7653c3fd1f313576e",
+        "returned_sha": "3101254bbe4169895668a0e7653c3fd1f313576e",
+        "metadata_sha256": "c7f7299e3fb8c387a346d684d9de942c7ac341d9a5a1eb6a84a2c57db9c807a2",
+        "weight_shard_count": 3,
+        "same_weight_paths_and_declared_lfs_sha256": true,
+        "initial_behavior_files": [
+          {
+            "path": "config.json",
+            "blobId": "e49eccdc32f36da9c09cfa0e737084f9e0105e5e"
+          },
+          {
+            "path": "generation_config.json",
+            "blobId": "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+          },
+          {
+            "path": "tokenizer.json",
+            "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "blobId": "68a67c7361ebd4d3902071af5eedb50db68115fe"
+          }
+        ]
+      },
+      "selected_behavior_files": [
+        {
+          "path": "config.json",
+          "blobId": "e49eccdc32f36da9c09cfa0e737084f9e0105e5e"
+        },
+        {
+          "path": "generation_config.json",
+          "blobId": "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+        },
+        {
+          "path": "tokenizer.json",
+          "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "blobId": "417d038a63fa3de29cfde265caedae14d1a58d92"
+        }
+      ],
+      "changed_behavior_file_blob_ids": [
+        "tokenizer_config.json"
+      ]
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "selected_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "created_at": "2025-04-27T03:42:21.000Z",
+      "last_modified": "2025-07-26T03:49:13.000Z",
+      "returned_sha": "b968826d9c46dd6066d109eabc6255188de91218",
+      "metadata_sha256": "2714afa674b091901304ec1803a943634a43fbcc05b9de5084cd858e4ded7c20",
+      "weight_objects": [
+        {
+          "path": "model-00001-of-00005.safetensors",
+          "size": 3996250744,
+          "lfs": {
+            "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+            "size": 3996250744,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00002-of-00005.safetensors",
+          "size": 3993160032,
+          "lfs": {
+            "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+            "size": 3993160032,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00003-of-00005.safetensors",
+          "size": 3959604768,
+          "lfs": {
+            "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+            "size": 3959604768,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00004-of-00005.safetensors",
+          "size": 3187841392,
+          "lfs": {
+            "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+            "size": 3187841392,
+            "pointerSize": 135
+          }
+        },
+        {
+          "path": "model-00005-of-00005.safetensors",
+          "size": 1244659840,
+          "lfs": {
+            "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+            "size": 1244659840,
+            "pointerSize": 135
+          }
+        }
+      ],
+      "commit_metadata_sha256": "a35373a6478fceb03b15373f015cb09f74a074f1829537b531c91e1db1a77f25",
+      "commits": [
+        {
+          "id": "b968826d9c46dd6066d109eabc6255188de91218",
+          "title": "Create LICENSE",
+          "date": "2025-07-26T03:49:13.000Z"
+        },
+        {
+          "id": "9c925d64d72725edaf899c6cb9c377fd0709d9c5",
+          "title": "Update README.md",
+          "date": "2025-05-21T06:11:51.000Z"
+        },
+        {
+          "id": "895c8d171bc03c30e113cd7a28c02494b5e068b7",
+          "title": "update tokenizer_config.json",
+          "date": "2025-05-19T07:46:12.000Z"
+        },
+        {
+          "id": "2069b3fae1114555f3c020c81410e51fa0f656f2",
+          "title": "Update README.md",
+          "date": "2025-04-29T08:54:04.000Z"
+        },
+        {
+          "id": "a80f5e57cce20e57b65145f4213844dec1a80834",
+          "title": "Update README.md",
+          "date": "2025-04-28T19:10:43.000Z"
+        },
+        {
+          "id": "952491a843edb216f04e22ed87a00d0a50f29771",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:56:35.000Z"
+        },
+        {
+          "id": "a0809d1efaf104a46bbc2acaecd69617e9696312",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:21:05.000Z"
+        },
+        {
+          "id": "e8bbd8252970581ea5b08b6a5b3e668adaf3161a",
+          "title": "Delete special_tokens_map.json",
+          "date": "2025-04-28T18:20:23.000Z"
+        },
+        {
+          "id": "f4b2181bec1955d08e99fb58c6ac34fbea536301",
+          "title": "Delete added_tokens.json",
+          "date": "2025-04-28T18:20:09.000Z"
+        },
+        {
+          "id": "e59adc076be4766c2c201adb61d350e5a07c3c95",
+          "title": "Update README.md",
+          "date": "2025-04-28T18:03:32.000Z"
+        },
+        {
+          "id": "90bb9b8a6d426ebaed1861fda9e5435d2f0984c0",
+          "title": "Update README.md",
+          "date": "2025-04-28T17:57:07.000Z"
+        },
+        {
+          "id": "d117af2f304f02a8647f88fe05b61cfb405a1d9e",
+          "title": "Update README.md",
+          "date": "2025-04-28T15:39:29.000Z"
+        },
+        {
+          "id": "5844a1fe6ee30bfa1edd6ac8f289b3f672e0605d",
+          "title": "Update README.md",
+          "date": "2025-04-28T15:36:32.000Z"
+        },
+        {
+          "id": "3176aa2f8208eef36b75cff032a15b0ef25fae1d",
+          "title": "Update README.md",
+          "date": "2025-04-28T13:41:53.000Z"
+        },
+        {
+          "id": "199bdb8afe34722924b42f2c4890b1d234a12344",
+          "title": "Update README.md",
+          "date": "2025-04-28T13:06:28.000Z"
+        },
+        {
+          "id": "1808139acb3a01b52eb3a2cf54defbc8a163146e",
+          "title": "Update README.md",
+          "date": "2025-04-28T08:18:41.000Z"
+        },
+        {
+          "id": "47719a242beab8f9aecc40ce3928b034dd5dd559",
+          "title": "Upload folder using huggingface_hub",
+          "date": "2025-04-28T06:31:52.000Z"
+        },
+        {
+          "id": "6a51b0c82d5d49ce603b1cc844bd83de580b0f1d",
+          "title": "initial commit",
+          "date": "2025-04-27T03:42:21.000Z"
+        }
+      ],
+      "initial_upload_comparison": {
+        "revision": "47719a242beab8f9aecc40ce3928b034dd5dd559",
+        "returned_sha": "47719a242beab8f9aecc40ce3928b034dd5dd559",
+        "metadata_sha256": "6a8ee1dc21080bbbaadb869303a3868fa04a8f4a2e95ec82721586dd370b6829",
+        "weight_shard_count": 5,
+        "same_weight_paths_and_declared_lfs_sha256": true,
+        "initial_behavior_files": [
+          {
+            "path": "config.json",
+            "blobId": "d46195ac87f837ad233d02b2f80f148bf7c005e0"
+          },
+          {
+            "path": "generation_config.json",
+            "blobId": "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+          },
+          {
+            "path": "tokenizer.json",
+            "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "blobId": "68a67c7361ebd4d3902071af5eedb50db68115fe"
+          }
+        ]
+      },
+      "selected_behavior_files": [
+        {
+          "path": "config.json",
+          "blobId": "d46195ac87f837ad233d02b2f80f148bf7c005e0"
+        },
+        {
+          "path": "generation_config.json",
+          "blobId": "20a8a9156fc8c3f25295ca067f61fdf120d517c5"
+        },
+        {
+          "path": "tokenizer.json",
+          "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "blobId": "417d038a63fa3de29cfde265caedae14d1a58d92"
+        }
+      ],
+      "changed_behavior_file_blob_ids": [
+        "tokenizer_config.json"
+      ]
+    }
+  ],
+  "official_release_announcement": "https://qwenlm.github.io/blog/qwen3/",
+  "announcement_date_claim": "2025-04-29",
+  "limits": "Provider publication/commit metadata is not an independently witnessed byte-availability proof. Exact internal cutoff/teacher exposure unestablished. File object hashes not independently recomputed; no weight download or historical-validity claim.",
+  "interpretation": "Provider metadata links selected weight shard identities to the April2025 upload, while tokenizer configuration changed in May. This motivates a post-public-artifact evaluation interval, subject to publication-bound/source audits; it does not establish an internal knowledge cutoff or certify any historical result.",
+  "announcement_archive_probe": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fqwenlm.github.io%2Fblog%2Fqwen3%2F&from=20250429&to=20250731&output=json&filter=statuscode%3A200&limit=2&collapse=digest",
+    "response": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "io,github,qwenlm)/blog/qwen3",
+        "20250429020635",
+        "https://qwenlm.github.io/blog/qwen3/",
+        "text/html",
+        "200",
+        "YBQELHHBJYX5GV7YKC5VVNBWE6RMF2MW",
+        "13019"
+      ],
+      [
+        "io,github,qwenlm)/blog/qwen3",
+        "20250429140536",
+        "https://qwenlm.github.io/blog/qwen3/",
+        "text/html",
+        "200",
+        "F2TGSITNWMWE73S53BK2R36ZOZDATG2S",
+        "16119"
+      ]
+    ],
+    "sha256": "ce5a3ce3ff6d5db7dbb0731cbf40c848a0f9ddff36f78c570ab4f6d7b33d17c3"
+  },
+  "announcement_archive_replay": {
+    "url": "https://web.archive.org/web/20250429020635id_/https://qwenlm.github.io/blog/qwen3/",
+    "capture_utc": "2025-04-29T02:06:35Z",
+    "expected_cdx_digest": "YBQELHHBJYX5GV7YKC5VVNBWE6RMF2MW",
+    "http_status": 200,
+    "memento_datetime": "Tue, 29 Apr 2025 02:06:35 GMT",
+    "bytes": 69042,
+    "sha256": "630a9287015d4efcbb34941e83ce5564a112a47cd63323ea9ae05636cc93300f",
+    "sha1_base32": "YBQELHHBJYX5GV7YKC5VVNBWE6RMF2MW",
+    "digest_matches": true,
+    "mentions_models": {
+      "Qwen3-4B": true,
+      "Qwen3-8B": true
+    },
+    "body_retained": false,
+    "limits": "Archive witnesses announcement content, not the actual weight/configuration bytes; provider LFS identities and their publication chain remain separate evidence"
+  }
+}
