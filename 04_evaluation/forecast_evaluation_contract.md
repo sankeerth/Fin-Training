@@ -122,3 +122,5 @@ Keep the existing binary/quantile score contracts as the first implemented forec
 ## Availability-bound correction, schema 1.1
 
 An observed capture proves a version existed by that time; it does not establish its first-public clock. Ledger inputs now preserve nullable first_available_at, an independently qualified available_no_later_than bound, declared integer ingestion_delay_seconds and derived usable_from. The code validates the bound/delay arithmetic and compares usable_from with the decision. A capture ten seconds before the decision with thirty seconds of declared ingestion delay fails. The first-public clock stays unknown rather than being fabricated from capture. Archival printed releases can have separately qualified date-level bounds; digitization time, issue date and exact release clock are different. Old 1.0 inputs are deliberately rejected.
+
+A favorable paired interval is provisional while any registered outcome is still immature. Matured unresolved or censored outcomes and failed coverage also prevent a promotion decision. Do not select a favorable resolved subset and treat the registered experiment as complete.

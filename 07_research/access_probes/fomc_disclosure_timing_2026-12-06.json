@@ -1,0 +1,29 @@
+{
+  "checked_on_local": "2026-12-06 US/Pacific",
+  "scope": "Selected official HTML releases/calendar only; not original contemporaneous byte captures",
+  "documents": [
+    {
+      "url": "https://www.federalreserve.gov/fomc/19940204default.htm",
+      "release_date": "1994-02-04",
+      "first_public_clock_established": false,
+      "displayed_last_update": "2007-04-20",
+      "finding": "Short policy-tightening announcement without a printed numerical target or clock; do not infer modern statement schema."
+    },
+    {
+      "url": "https://www.federalreserve.gov/boarddocs/press/general/2000/20000119/default.htm",
+      "release_date": "2000-01-19",
+      "finding": "Formal disclosure-policy change announced for the February meeting; do not infer an unchanged statement schedule for earlier years."
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130313a.htm",
+      "release_date": "2013-03-13",
+      "finding": "Announces scheduled statements at14:00 Eastern and press conferences approximately14:30; scheduled clock is not proof every event actually arrived then."
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm",
+      "meeting": "1994-02-03/1994-02-04",
+      "listed_minutes_release_date": "1994-03-25",
+      "finding": "Meeting date is not public availability of minutes or other archive materials."
+    }
+  ]
+}

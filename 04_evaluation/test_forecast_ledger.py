@@ -189,6 +189,18 @@ class IndependentLedgerTests(unittest.TestCase):
         self.assertEqual(r['block_decision_sessions'],2)
         with self.assertRaises(ValueError):compare(a,b,1,.01,100)
 
+    def test_paired_result_stays_provisional_until_registered_outcomes_mature(self):
+        o,y,p=fixtures(n=8)
+        y['as_of']='2026-01-08T22:00:00Z'
+        y['records'][-1]=dict(forecast_id='case-7',status='not_yet_mature',outcome=None)
+        a=evaluate(o,y,[dict(forecast_id=r['forecast_id'],probability=.5) for r in p])
+        b=evaluate(o,y,[dict(forecast_id=r['forecast_id'],probability=y['records'][i]['outcome']
+                            if y['records'][i]['outcome'] is not None else .5) for i,r in enumerate(p)])
+        result=compare(a,b,2,.01,100)
+        self.assertEqual(result['paired_mean_improvement'],.25)
+        self.assertEqual(result['registered_immature_outcomes'],1)
+        self.assertTrue(result['decision'].startswith('provisional_only'))
+
 
 if __name__=='__main__':
     unittest.main()

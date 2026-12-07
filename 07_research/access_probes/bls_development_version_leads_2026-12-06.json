@@ -1,0 +1,167 @@
+{
+  "purpose": "First bounded official-source version leads for a development ledger; not accepted data or an inference run",
+  "proposed_decision_rule": "10:00 America/New_York on actual release day; verify schedule and availability, no today close in features",
+  "results": [
+    {
+      "requested_at_utc": "2026-12-07T07:18:05.541278+00:00",
+      "release_date_candidate": "2023-10-06",
+      "original": "https://www.bls.gov/news.release/archives/empsit_10062023.htm",
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bls.gov%2Fnews.release%2Farchives%2Fempsit_10062023.htm&matchType=exact&from=20231006&to=20231006&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+      "scope": "At most3 same-day exact captures; metadata only, no body or forecast",
+      "http_status": 200,
+      "records": []
+    },
+    {
+      "requested_at_utc": "2026-12-07T07:18:05.541566+00:00",
+      "release_date_candidate": "2023-11-03",
+      "original": "https://www.bls.gov/news.release/archives/empsit_11032023.htm",
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bls.gov%2Fnews.release%2Farchives%2Fempsit_11032023.htm&matchType=exact&from=20231103&to=20231103&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+      "scope": "At most3 same-day exact captures; metadata only, no body or forecast",
+      "http_status": 200,
+      "records": []
+    }
+  ],
+  "rolling_publication_url_observed_on_official_archive_index": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "rolling_url_followup": [
+    {
+      "requested_at_utc": "2026-12-07T07:19:07.685126+00:00",
+      "release_date_candidate": "2023-10-06",
+      "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bls.gov%2Fnews.release%2Fempsit.nr0.htm&matchType=exact&from=20231006123000&to=20231006140000&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+      "window_utc": "12:30\u201314:00 on candidate release day; proposed10:00EDT decision",
+      "scope": "At most3 exact rolling-publication captures; metadata only",
+      "http_status": 200,
+      "records": [
+        {
+          "timestamp": "20231006125249",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EGAMOPA3AP5PY5Z6RYLYYF4CHWSAAJFI",
+          "length": "15115"
+        },
+        {
+          "timestamp": "20231006125324",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EGAMOPA3AP5PY5Z6RYLYYF4CHWSAAJFI",
+          "length": "15116"
+        },
+        {
+          "timestamp": "20231006132337",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "EGAMOPA3AP5PY5Z6RYLYYF4CHWSAAJFI",
+          "length": "15115"
+        }
+      ]
+    },
+    {
+      "requested_at_utc": "2026-12-07T07:19:07.685408+00:00",
+      "release_date_candidate": "2023-11-03",
+      "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.bls.gov%2Fnews.release%2Fempsit.nr0.htm&matchType=exact&from=20231103123000&to=20231103140000&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+      "window_utc": "12:30\u201314:00 on candidate release day; proposed10:00EDT decision",
+      "scope": "At most3 exact rolling-publication captures; metadata only",
+      "http_status": 200,
+      "records": [
+        {
+          "timestamp": "20231103124010",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZYQPN4ZKML2W57FWI6CDATHYH6MZPHM6",
+          "length": "15271"
+        },
+        {
+          "timestamp": "20231103125055",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZYQPN4ZKML2W57FWI6CDATHYH6MZPHM6",
+          "length": "15273"
+        },
+        {
+          "timestamp": "20231103130658",
+          "original": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "digest": "ZYQPN4ZKML2W57FWI6CDATHYH6MZPHM6",
+          "length": "15272"
+        }
+      ]
+    }
+  ],
+  "bounded_rolling_capture_replays": [
+    {
+      "requested_at_utc": "2026-12-07T07:20:47.424372+00:00",
+      "url": "https://web.archive.org/web/20231006125249id_/https://www.bls.gov/news.release/empsit.nr0.htm",
+      "expected_cdx_digest": "EGAMOPA3AP5PY5Z6RYLYYF4CHWSAAJFI",
+      "scope": "Single exact bounded capture;250KB ceiling; no raw body retained; extracted fields remain development evidence",
+      "http_status": 200,
+      "resolved_url": "https://web.archive.org/web/20231006125249id_/https://www.bls.gov/news.release/empsit.nr0.htm",
+      "memento_datetime": "Fri, 06 Oct 2023 12:52:49 GMT",
+      "bytes_read": 59465,
+      "sha256": "66cde7e99618a14102f7e007b1121b8030f3ce2d6252f6d020605a99074bda0f",
+      "computed_sha1_base32": "EGAMOPA3AP5PY5Z6RYLYYF4CHWSAAJFI",
+      "cdx_payload_matches": true,
+      "html_end_marker": true,
+      "extraction_method": "HTMLParser script/style exclusion plus whitespace collapse; only explicit matched headline fields; offsets refer to normalized text",
+      "candidate_fact_matches": {
+        "headline_payroll_change": {
+          "groups": [
+            "336,000",
+            "September"
+          ],
+          "start": 4502,
+          "end": 4563
+        },
+        "headline_unemployment_rate": {
+          "groups": [
+            "3.8"
+          ],
+          "start": 4573,
+          "end": 4619
+        }
+      },
+      "claimed_0830_ET_header_present": true,
+      "first_public_clock_established": false
+    },
+    {
+      "requested_at_utc": "2026-12-07T07:20:47.424607+00:00",
+      "url": "https://web.archive.org/web/20231103124010id_/https://www.bls.gov/news.release/empsit.nr0.htm",
+      "expected_cdx_digest": "ZYQPN4ZKML2W57FWI6CDATHYH6MZPHM6",
+      "scope": "Single exact bounded capture;250KB ceiling; no raw body retained; extracted fields remain development evidence",
+      "http_status": 200,
+      "resolved_url": "https://web.archive.org/web/20231103124010id_/https://www.bls.gov/news.release/empsit.nr0.htm",
+      "memento_datetime": "Fri, 03 Nov 2023 12:40:10 GMT",
+      "bytes_read": 59791,
+      "sha256": "631e3a4e3c919a499a82c5c1658ab6fffb4a82d51aa4deb15920305fdf31e0e5",
+      "computed_sha1_base32": "ZYQPN4ZKML2W57FWI6CDATHYH6MZPHM6",
+      "cdx_payload_matches": true,
+      "html_end_marker": true,
+      "extraction_method": "HTMLParser script/style exclusion plus whitespace collapse; only explicit matched headline fields; offsets refer to normalized text",
+      "candidate_fact_matches": {
+        "headline_payroll_change": {
+          "groups": [
+            "150,000",
+            "October"
+          ],
+          "start": 4530,
+          "end": 4594
+        },
+        "headline_unemployment_rate": {
+          "groups": [
+            "3.9"
+          ],
+          "start": 4604,
+          "end": 4651
+        }
+      },
+      "claimed_0830_ET_header_present": true,
+      "first_public_clock_established": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "requested_at_utc": "2026-12-07T07:12:45.332387+00:00",
+  "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises.zip?2026-12-04=",
+  "scope": "Public73KB advertised bundle;200KB ceiling; manifest and selected R source only; no numeric data extracted or code run",
+  "http_status": 200,
+  "content_type": "application/zip",
+  "bytes_read": 78948,
+  "sha256": "ee9f98bc6a2b49e43078dde0028413c6ca008df39fa57104ca1bf1174c27af0d",
+  "members": [
+    {
+      "name": "mps.R",
+      "uncompressed_bytes": 3667
+    },
+    {
+      "name": "gss.R",
+      "uncompressed_bytes": 5398
+    },
+    {
+      "name": "README.md",
+      "uncompressed_bytes": 2270
+    },
+    {
+      "name": "mps.csv",
+      "uncompressed_bytes": 17480
+    },
+    {
+      "name": "mps_minutes.csv",
+      "uncompressed_bytes": 5702
+    },
+    {
+      "name": "y1.csv",
+      "uncompressed_bytes": 194590
+    }
+  ],
+  "r_sources_inspected": [
+    {
+      "path": "mps.R",
+      "source_sha256": "f7e0a44931ed7ca1bc50671c6b72b54d0de2364577a798305ad5e9525cdf0e81",
+      "lines": 118
+    },
+    {
+      "path": "gss.R",
+      "source_sha256": "b74553bac9e7b5752ae8182793b1de592e11cb3748ba0c3d7497a06cdcd5e64c",
+      "lines": 154
+    }
+  ],
+  "selected_findings": [
+    {
+      "file": "mps.R",
+      "lines": [
+        15,
+        16,
+        49,
+        51,
+        61,
+        63,
+        64,
+        80,
+        82
+      ],
+      "finding": "END_DATE defaultsNULL; complete-case PCA with scaling and yield-change normalization regression uses the selected sample. Retrospective factor output is not a frozen past-only feature."
+    },
+    {
+      "file": "gss.R",
+      "lines": [
+        16,
+        27,
+        59,
+        71,
+        81,
+        85,
+        90,
+        102,
+        106
+      ],
+      "finding": "Full selected-sample standardization/PCA/rotation/normalization; dates replace full event timestamps for joins. Qualify rolling/frozen parameters and event identity before forecast reuse."
+    }
+  ]
+}

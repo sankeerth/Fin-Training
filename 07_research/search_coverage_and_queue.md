@@ -130,3 +130,6 @@ S044 depth now includes one complete leading record from a pinned 2017 compresse
 
 
 Exact Wayback follow-up strengthens an existing sample rather than adding catalog breadth: the 2000 Business Wire/Yahoo replay matches the archive CDX payload digest. This supports a capture-bounded version, with original first-public clock still unknown and no semantic extraction/full-archive claim. Schema 1.1 can represent that honestly as a nullable first-public clock plus a proven later bound and explicit ingestion delay.
+
+
+BLS release-version depth: two exact date-specific archive queries returned no same-day matches. The official-index rolling publication URL then yielded same-day captures; bounded replays matched CDX digests and Memento UTC times. Worker10 defines a two-event public-development qualification task with byte ceilings and no automatic expansion. Further arbitrary dates are not needed before the worker/audit interface and price panel are qualified.

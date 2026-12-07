@@ -63,7 +63,10 @@ def compare(reference, candidate, block_decision_sessions, minimum_effect, repet
     gates = reference['coverage_gate_passed'] and candidate['coverage_gate_passed']
     unresolved = sum(reference['outcome_status_counts'].get(s, 0)
                      for s in ('matured_unresolved', 'unresolvable'))
-    if not gates or unresolved:
+    pending = reference['outcome_status_counts'].get('not_yet_mature', 0)
+    if pending:
+        decision = 'provisional_only: registered outcomes are still immature'
+    elif not gates or unresolved:
         decision = 'not_eligible: coverage gate failed or mature outcomes unresolved/censored'
     elif interval[0] > minimum_effect:
         decision = 'evidence_of_minimum_effect_under_declared_design'
@@ -73,6 +76,8 @@ def compare(reference, candidate, block_decision_sessions, minimum_effect, repet
             'paired_mean_improvement': sum(differences)/n, 'percentile_interval_95': interval,
             'minimum_worthwhile_effect': minimum_effect, 'decision': decision,
             'resolved_sessions': n, 'block_decision_sessions': block_decision_sessions,
+            'registered_immature_outcomes': pending,
+            'registered_mature_unresolved_or_censored': unresolved,
             'max_observed_label_window_span_decision_sessions': span,
             'repetitions': repetitions, 'seed': seed,
             'opportunity_sha256': reference['opportunity_sha256'],

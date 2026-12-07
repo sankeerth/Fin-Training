@@ -87,3 +87,18 @@ The existing R006/S1402010 consensus URL had no returned CDX capture in one exac
 
 
 Use the [official household/payroll comparison](https://www.bls.gov/web/empsit/ces_cps_trends.htm) when normalizing employment concepts. Persons, jobs, reference periods and coverage differ. Do not force the two reported changes to match or infer that rising employment forbids a higher unemployment rate. Population controls and benchmarks can also change comparability. Preserve original survey/definition/vintage IDs and distinguish an arithmetic identity from a statistically significant or causal labor-market conclusion. Current methodology documentation is a concept reference, not proof that every historical definition was identical.
+
+## FOMC disclosure and clock regime qualification
+
+Use the [1994 statement](https://www.federalreserve.gov/fomc/19940204default.htm), [January2000 disclosure-policy announcement](https://www.federalreserve.gov/boarddocs/press/general/2000/20000119/default.htm), [March2013 timing change](https://www.federalreserve.gov/newsevents/pressreleases/monetary20130313a.htm) and actual event inventory. They do not support copying modern statement fields/times into every older meeting. The1994 statement has no explicit numerical target or clock in the inspected text; its displayed last-update date does not prove original byte identity. The [1994 calendar](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm) explicitly dates the February3–4 meeting's minutes release March25. Keep event date, document date, public release, exact/assumed clock and version proof separate.
+
+Scheduled statements and later conferences/SEP/minutes are different information packets. A scheduled clock does not prove actual arrival at precisely that time. Historical all-meeting coverage and exceptional announcements require an issue inventory, not a generated calendar. Do not replace unknown old-policy numerics by recollection from today's target history inside an allegedly source-only extraction task.
+
+## USMPD source-code qualification before numerical reuse
+
+The code findings now inspect the public S145 R bundle at an exact SHA256. This is a useful derived event-measure reference, not a raw quote archive or a ready forecasting feature table. Follow the pinned code review for full-sample fitting, daily normalization and date-only joins. For future worker execution, inspect a tiny event/field slice, preserve original event/window times and parameter-fit dates, and state whether the task is retrospective measurement or a reconstructible contemporaneous forecast. Do not run a full latest-sample PCA once and inject its historical factors into earlier decisions. No numerical file inspection or run occurred here.
+
+
+## Actual same-day BLS version leads
+
+The official archive index identifies `empsit.nr0.htm` as the rolling current-publication URL. Two bounded exact release-window queries/replays now validate October6 and November3,2023 captures with matching CDX payload digests and Memento GMT times. Date-specific archive paths alone returned no same-day records. Worker10 records exact versions/hashes and a finite two-event development handoff. No price outcomes, forecasts, training labels or full monthly archive were acquired.

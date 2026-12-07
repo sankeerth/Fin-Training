@@ -59,3 +59,19 @@ Schema 1.1 explicitly separates first-public clock, demonstrated bound and opera
 
 
 Source status fields are evidence to verify, not final truth: a vendor can keep a stale past close while still marking an event open. Preserve the registered target/maturity rule, source corrections, observation and resolution times, and adjudication reason. Do not silently nullify an already registered losing opportunity. Resolution corrections create a new outcome snapshot/hash and an explicit changed-record report; compare systems on the same snapshot.
+
+
+## First finite source-version qualification handoff
+
+These two events are public development inputs, excluded from training and sealed promotion for this experiment. They are not a completed forecast ledger. SourceS007's rolling publication URL is `https://www.bls.gov/news.release/empsit.nr0.htm`; exact queries of today's date-specific archive paths returned no same-day captures, while this observed rolling URL returned matching captures. This illustrates why empty modern/archive-path queries do not establish absence.
+
+| Release date | Exact capture | Verified capture bound (UTC) | SHA256 of replayed body | Usable time with a proposed60-second ingestion delay |
+|---|---|---|---|---|
+| 2023-10-06 | `20231006125249` | `2023-10-06T12:52:49Z` | `66cde7e99618a14102f7e007b1121b8030f3ce2d6252f6d020605a99074bda0f` | `2023-10-06T12:53:49Z` |
+| 2023-11-03 | `20231103124010` | `2023-11-03T12:40:10Z` | `631e3a4e3c919a499a82c5c1658ab6fffb4a82d51aa4deb15920305fdf31e0e5` | `2023-11-03T12:41:10Z` |
+
+The exact replay URLs, Memento GMT headers, CDX digests and matched headline-field spans are in bls_development_version_leads_2026-12-06.json. Both body digests match the archive index. Source headers claim8:30ET, but independently established first-public time stays null; the proven later bounds are sufficient for the candidate10:00ET development decision. The delay is a proposed operational assumption, not measured feed/model latency. Do not shift the decision after looking at outcomes.
+
+A later authorized smaller worker can execute this bounded assignment without choosing a new strategy: re-fetch only these two exact captures (250KB ceiling each), reject redirects to another capture or digest mismatches, preserve raw hashes/version IDs, extract the requested payroll/unemployment/period fields, and return a separate availability/field-audit report. If any check fails, return a gap record rather than a fabricated field. Do not expand to more months or call a teacher automatically. The current research inspected59,465 and59,791 bytes but retained no raw bodies.
+
+Before fitting anything, the strategy owner must still lock decision/reference/target/calendar conventions and supply an independently qualified SPY price/action panel and numerical baseline. A10AM decision cannot use that day's final close/range/volume. If contemporaneous intraday market features are omitted for this daily-data prototype, disclose that information restriction and do not claim superiority over a trader using those quotes. All arms must receive the same registered market information. Reference close means an explicitly selected regular close after decision; it is an outcome/statistical reference, never a known input before it occurs or a guaranteed executable fill.

@@ -138,3 +138,6 @@ A bounded S044 compressed-prefix inspection confirms that the Yahoo-derived reco
 
 
 Availability self-audit led to ledger schema1.1: actual first-public time stays nullable, a demonstrated later bound is separate, and operational usable_from includes the declared ingestion delay. The scorer checks that arithmetic against decision time. This represents a verified archive capture honestly without treating capture as original publication; qualified printed issue records can support their own date-level bounds. Statistical self-audit likewise maps actual label intervals into observed decision origins, avoiding the mistaken equivalence between twenty trading sessions and twenty monthly releases. These are engineering improvements; power, semantic source validation and economic evidence remain unexecuted.
+
+
+Two actual2023 BLS release versions now have same-day Memento times and payload digests matched to CDX. The working route was the rolling publication URL, not today's date-specific archive copies. This closes a narrow as-of-input feasibility question and yields a finite development handoff; prices, target/reference conventions, numerical baselines and model exposure remain separate blockers. No market forecasts or training ran.
