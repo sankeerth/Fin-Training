@@ -8,7 +8,7 @@ Use evaluator-owned opportunity and outcome ledgers, separate from candidate pre
 
 The public development starter is a debugging set, not a safety, reasoning or promotion benchmark. Structured fields, explanation review and forecast quality are separate. Original applied questions and positive/negative counterexamples are needed; copying book exercises is not independent evaluation. No fixed five-per-family or 170-case quota applies.
 
-## 2. Freeze a bounded untuned forecasting pilot — specification ready, data not acquired
+## 2. Qualify a bounded untuned forecasting comparison — proposed design, registration incomplete
 
 Proposed first design: one liquid US ETF, one source family of scheduled official macro releases, one 20-session horizon, and a fixed after-release decision schedule. SPY and BLS employment releases are provisional execution defaults, not permanent scope restrictions. Verify coverage and instrument inception before fixing dates. Longer horizons, individual stocks, indexes and options stay registered for later stages. Use all scheduled eligible events, including uneventful releases; eligibility must not depend on subsequent returns or text-extraction success.
 
@@ -21,10 +21,12 @@ Three nested arms use the same training/validation/test events, numerical estima
 | Arm | Features | Question |
 |---|---|---|
 | A | Fixed past-only return/volatility/calendar features | What does a simple numerical model accomplish? |
-| B | A plus cheap deterministic text features and reliably parsed release values | Does text help without an LLM? |
+| B | A plus one development-selected cheap text representation/change features and reliably parsed release values | Does text help without an LLM? |
 | C | B plus schema-constrained fields extracted from the same text by a frozen untouched instruction checkpoint | Does LLM interpretation add information beyond B? |
 
 Fit the common numerical estimator on training origins only; keep feature dimension/regularization and tuning effort controlled. A ridge-type point/quantile estimator or regularized classifier is a proposal to select on development, not a chosen implementation. Main target/metric must be selected before the final test; suggested continuous primary is WIS with a fixed seven-quantile grid. A binary positive-return Brier comparison is a separate secondary target, not an interchangeable winner. No universal 50% baseline.
+
+On development, choose a bounded cheap text representation for B: a predeclared dictionary/change encoding or a regularized train-fitted word/ngram TF-IDF representation, alongside parsed release values. Do not make C compete only with a token count when ordinary lexical features would answer the question. Cap vocabulary/dimension and selection attempts for the sparse event sample; this is a choice within B, not a new primary experiment. Fit vocabulary, IDF and every selector on the training portion of each temporal split, never the final test.
 
 Primary comparator is C versus B. Include readily available source numbers in B through a qualified cheap parser; do not manufacture an LLM advantage by withholding them. Worker 10 fixes the feature schema and failure accounting. A versus B diagnoses cheap text value. Directly prompted LLM probabilities are secondary diagnostics; do not tune them into another primary arm. Use the same allowable evidence. For historical episodes before a qualified model-artifact bound, memory exposure keeps results diagnostic; a later interval needs the separate timeline audit in step3.
 
@@ -78,8 +80,22 @@ Keep stocks/ETFs/indexes, days-to-months horizons and common options strategies 
 
 ## Two gates and present blockers
 
-**Ready for an untuned pilot:** an accepted small source/version sample; locked eligibility/outcome/maturity rules and custodians; scorer regression tests; declared primary comparator, effect/uncertainty/stop rules; and filled timelines for all models actually used. Engineering code exists, but qualified inputs, timeline evidence and development-derived statistical settings remain unfilled. No pilot-readiness claim.
+**Ready for a registered untuned comparison:** an accepted small source/version sample; locked eligibility/outcome/maturity rules and custodians; scorer regression tests; declared primary comparator, effect/uncertainty/stop rules; and filled timelines for all models actually used. Engineering code exists, but qualified inputs, timeline evidence and development-derived statistical settings remain unfilled. No pilot-readiness claim.
 
 **Ready for training:** a measured correctable failure; accepted corrective examples; a candidate fitting measured resources; and an independently held-out comparison. Teacher selection and discretionary judgment labels can remain deferred while numerical/source-backed diagnostic work proceeds.
 
 Active experiment scope: E001 (untuned capability), the untuned portion of E009 (forecast pilot), and E002 only after its training gate. The other experiments are parked, not abandoned. Targeted source research may continue when it closes an explicit pilot, diagnostic or later high-priority data gap; more catalog rows alone are not progress.
+
+## Keep dependencies local to the decision they affect
+
+A small source/engineering development run is distinct from a registered final comparison. It may establish extraction feasibility, numerical behavior and attainable variance before effect/power settings are frozen. It cannot produce a promotion or trading-edge claim. The two readiness gates above concern the registered comparison and actual training.
+
+| Unresolved issue | What may still proceed | What it blocks |
+|---|---|---|
+| Complete Yahoo history or every book/source not qualified | Untouched mechanics/source-entailment diagnostic from original checked packets | A claim of archive completeness or training on unqualified material |
+| Historical option chains/assignment paths incomplete | Defined synthetic payoffs, units, supplied-chain interpretation and tool checks | Historical executable option-return claims |
+| SEC timestamp corrections/dissemination unresolved | BLS source qualification and nonhistorical financial calculations | Dated company-filing tasks relying on those clocks |
+| Exact internal model cutoff unknown | Artifact-lineage research and genuinely prospective frozen tests | Clean pre-bound historical claims without a separate qualified control |
+| Paired effect/power settings not yet measurable | Source QA and clearly labeled training/development-only untuned runs | A registered promotion comparison selected after its results |
+
+Separate critical ambiguity from finite source precision. A wrong timezone, unknown price basis or missing contract deliverable can change the task. A small rounding difference may instead be bounded and tested for materiality under a predeclared tolerance. Report the original values, units and discrepancy; do not invent universal tolerances or require a perfect global warehouse before checking a bounded skill. Numerical/source-backed SFT can be justified by its own repeatable failure and held-out improvement even while market-edge research remains inconclusive.

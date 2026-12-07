@@ -50,6 +50,8 @@ Shiller's current linked workbook route now returns HEAD 200; monthly averages a
 
 Dolt's license declaration is directly verified at a selected commit using SQL AS OF; putting the hash in the API URL path failed. Two pinned SPY date/symbol aggregates show only approximately two-to-seven-week expiries at those dates. Long maturities, quote clocks and lifecycle fields remain unqualified. A small related repository contributes all-leg coverage design, but its checker skips absent stress windows; worker04 now requires an independent expected-date denominator and full path coverage. No downloader or options strategy ran.
 
+S258 now adds a pinned corrected SEC metadata/reference manifest and tiny audit-sample preview. Its author reports mixed clock encodings; original SEC guidance separately confirms acceptance/dissemination differences. No full corrected table or correction runtime was used, and two direct index checks were inaccessible. Worker01 preserves evidence classes and prevents inferred acceptance from becoming invented first-public availability.
+
 ## Immediate continuation
 
 Follow the runbook's two gates. Engineering corrections are implemented, but no accepted market ledger, development-derived effect/sample settings, independently adjudicated promotion set or training-readiness evidence exists. Worker 10 specifies dated input versions and outcome custody. The 24-task preparation menu is deferred and separate from the 28-case public starter. Research should now close specific pilot/source/measurement gaps rather than expand lists for their own sake. Retain unknowns and do not silently promote metadata, copied exercises or model agreement to verified supervision.

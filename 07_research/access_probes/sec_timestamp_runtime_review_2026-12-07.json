@@ -1,0 +1,153 @@
+{
+  "repository": "https://github.com/iangow/sec_submissions",
+  "revision": "6427ef72f722eee736fd38f1717cc62792cb5e47",
+  "kind": "selected clock-evidence/inference code and tests, static only",
+  "files": [
+    {
+      "path": "src/sec_submissions/_infer.py",
+      "sha256": "5df057ff874a492d6a6c9688118b4395f70ab219c302e7dc89bec76ca1f8c05f",
+      "bytes": 3263,
+      "functions": [
+        {
+          "name": "infer",
+          "line": 4,
+          "end_line": 53
+        }
+      ]
+    },
+    {
+      "path": "src/sec_submissions/sgml.py",
+      "sha256": "26595f57072b2b8dec6ac9f709356ffdad463747bf64198b3a19f60eb13f8faa",
+      "bytes": 12594,
+      "functions": [
+        {
+          "name": "_digest",
+          "line": 22,
+          "end_line": 24
+        },
+        {
+          "name": "_save",
+          "line": 27,
+          "end_line": 31
+        },
+        {
+          "name": "_collect_indexes",
+          "line": 34,
+          "end_line": 95
+        },
+        {
+          "name": "collect_sgml",
+          "line": 98,
+          "end_line": 207
+        },
+        {
+          "name": "main",
+          "line": 210,
+          "end_line": 226
+        },
+        {
+          "name": "fetch",
+          "line": 61,
+          "end_line": 63
+        },
+        {
+          "name": "fetch",
+          "line": 175,
+          "end_line": 177
+        }
+      ]
+    },
+    {
+      "path": "tests/test_process_evidence.py",
+      "sha256": "edb35376bf8a2eb3d331f1df847215b4f57b1562e2d538132f57eac845fbc55c",
+      "bytes": 9058,
+      "functions": [
+        {
+          "name": "fixture",
+          "line": 13,
+          "end_line": 49
+        },
+        {
+          "name": "test_trusted_reference_does_not_promote_midnight",
+          "line": 51,
+          "end_line": 65
+        },
+        {
+          "name": "test_candidate_is_the_carry_forward_record",
+          "line": 67,
+          "end_line": 80
+        },
+        {
+          "name": "test_parquet_cache_extends_file_inference",
+          "line": 82,
+          "end_line": 99
+        },
+        {
+          "name": "test_changed_live_file_convention_is_separate_by_response_version",
+          "line": 101,
+          "end_line": 125
+        },
+        {
+          "name": "test_conflicting_extra_sgml_is_not_silently_accepted",
+          "line": 127,
+          "end_line": 143
+        }
+      ]
+    }
+  ],
+  "selected_findings": [
+    {
+      "file": "src/sec_submissions/_infer.py",
+      "lines": [
+        4,
+        5,
+        7,
+        20,
+        22,
+        30,
+        32,
+        34,
+        35,
+        42,
+        43,
+        48
+      ],
+      "finding": "Inference uses uncontradicted accession anchors, source-file rules and validation conflicts; observation-version grouping is controlled by the versioned flag; no minimum anchor count beyond available consistent evidence",
+      "project_rule": "Provisional file inference remains provisional; do not infer uniformity for unobserved rows or silently omit response-version identity"
+    },
+    {
+      "file": "src/sec_submissions/sgml.py",
+      "lines": [
+        98,
+        99,
+        125,
+        132,
+        133,
+        145,
+        148,
+        205,
+        206
+      ],
+      "finding": "Bounded collector defaults and optional index fallback; resume verifies exact queue hash and settings",
+      "project_rule": "Reuse queue/version logging design only with a tiny approved basket, independent request/byte ceilings and fair-access configuration"
+    },
+    {
+      "file": "tests/test_process_evidence.py",
+      "lines": [
+        51,
+        64,
+        82,
+        99,
+        101,
+        123,
+        125,
+        127,
+        140,
+        143
+      ],
+      "finding": "Static tests distinguish midnight unknowns, provisional inference, response-version convention changes and conflicting evidence",
+      "project_rule": "Useful adversarial acceptance scenarios; tests were read, not executed or independently reproduced"
+    }
+  ],
+  "limits": "Only named code/test sections inspected; caller/default wiring, full correction logic, package license, network collectors and audit suite remain unverified. No dependencies or datasets downloaded, no external code run; a provisional label is not a bug or a verified timestamp."
+}
