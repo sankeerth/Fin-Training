@@ -1,6 +1,6 @@
 # Resume this project here
 
-Updated December 6, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
+Updated December 7, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
 
 ## Goal and working agreement
 

@@ -1,6 +1,6 @@
 {
   "template_only": true,
-  "schema_version": "proposal_v1",
+  "schema_version": "proposal_v2",
   "task_id": null,
   "capability_id": null,
   "task_family": null,
@@ -18,7 +18,9 @@
     "evidence_version_ids": [],
     "decision_at": null,
     "availability_audit": null,
-    "transformation_version": null
+    "transformation_version": null,
+    "evidence_manifest_hash": null,
+    "availability_contract_reference": "worker_specs/10_opportunity_ledger.md"
   },
   "student_input": {
     "messages": [],
@@ -32,7 +34,10 @@
     "teacher_prompt_hash": null,
     "generation_settings": null,
     "future_outcomes_visible": false,
-    "target_kind": null
+    "target_kind": null,
+    "generation_input_manifest_hash": null,
+    "tool_trace_hash": null,
+    "future_outcomes_visible_scope": "Visibility to demonstration generation for an as-of task; outcome supervision remains in external_labels"
   },
   "verification": {
     "checker_versions": [],
@@ -56,5 +61,6 @@
     "outcome_table_ref": null,
     "reward_reference_ref": null,
     "preference_pair_ref": null
-  }
+  },
+  "task_time_mode": null
 }

@@ -17,7 +17,7 @@ Not every source supplies every timestamp. Unknown availability is a quality fla
 
 ## Episode schema
 
-Include episode ID, split ID, security ID, decision_at, horizon, then-available market snapshot, indicator values and definitions, release or news references, options snapshot when relevant, portfolio context when used, allowed actions, evidence-based demonstration, uncertainty, tool calls and a separate outcome label. No outcome text in the input or rationale.
+Include episode ID, split ID, security ID, decision_at, horizon, then-available market snapshot, indicator values and definitions, release or news references, options snapshot when relevant, portfolio context when used, allowed actions, evidence-based demonstration, uncertainty, tool calls and a separate outcome label. No future outcome text in the as-of input or purported ex-ante rationale. Mature outcomes can be separate supervised targets; explicitly retrospective educational tasks have a distinct time mode and cannot be counted as historical forecasting evidence.
 
 Forecast labels can include forward excess returns at prespecified horizons, realized volatility, barrier outcomes, adverse excursion and drawdowns. Labels must reflect executable timing and any assumed entry/exit rules. Options labels require contract-level prices, spread assumptions, expiry, corporate adjustments and exercise/assignment treatment.
 

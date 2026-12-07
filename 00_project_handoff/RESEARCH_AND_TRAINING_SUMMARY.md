@@ -1,6 +1,6 @@
 # Financial model research and training handoff
 
-Updated December 6, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
+Updated December 7, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
 
 ## Goal and current recommendation
 

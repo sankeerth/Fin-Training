@@ -1,0 +1,32 @@
+{
+  "kind": "Two public issuer filing cross-references for sampled SPY closes; selected paragraphs read, no filing corpus downloaded",
+  "source_ids": [
+    "S004",
+    "S255"
+  ],
+  "checks": [
+    {
+      "date": "2023-10-06",
+      "dolt_close": "429.5400",
+      "filing_close": "429.54",
+      "filing_issuer": "JPMorgan Chase Financial Company LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1665650/000101376223003078/ea163296_424b2.htm",
+      "accession": "0001013762-23-003078",
+      "location": "Historical Information paragraph PS-7",
+      "price_basis_note": "Document identifies a closing price; Bloomberg source values may have corporate-action adjustments",
+      "matches_at_displayed_precision": true
+    },
+    {
+      "date": "2023-11-03",
+      "dolt_close": "434.6900",
+      "filing_close": "434.69",
+      "filing_issuer": "BofA Finance LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682472/000148105723009226/form424b2.htm",
+      "accession": "0001481057-23-009226",
+      "location": "Information as of market close / SPY Shares daily closing prices, pages12-13",
+      "matches_at_displayed_precision": true
+    }
+  ],
+  "upstream_note": "Both filing narratives attribute these prices to Bloomberg without independent verification; two documents are not two independent market feeds. Dolt upstream remains unresolved. SEC hosting does not certify quoted accuracy.",
+  "limits": "No OHLC/volume/dividend/action completeness or full history validation; filing acceptance-time/snapshot hash not captured; these after-close references cannot supply a10AM feature; no notes strategy or return analysis performed"
+}

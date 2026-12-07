@@ -8,7 +8,7 @@ Execute bounded data preparation selected by the strategy owner. No unrestricted
 
 Receive approved source IDs, immutable evidence records, task families, split ownership, requested pilot size, output schema and verifier versions. Evaluation answer keys are not worker inputs. Data collection workers may not generate training examples from sealed evaluation documents or paraphrase evaluation questions.
 
-Each evidence record has source/document/version IDs, original URL, available_at and its confidence/basis, content type, date precision, permitted use, captured_at, content/extract hashes and correction status. A worker must return unknown rather than invent missing consensus, quote time, open interest or publication time.
+Each evidence record has source/document/version IDs, original URL, content type, date precision, permitted use, captured_at, content/extract hashes and correction status. Its version manifest follows worker10: nullable actual first-public clock, demonstrated availability bound, ingestion delay and usable_from. A single available_at field must not conflate those clocks. A worker must return unknown rather than invent missing consensus, quote time, open interest or publication time.
 
 ## Candidate task construction
 
@@ -78,3 +78,11 @@ Draft at most one answer per task initially; allow one repair only after a recor
 Deliver six small artifacts: source/task manifest; candidate records; independent check results; reviewed acceptance/rejection manifest; representative loss-mask/truncation audit; and a one-page error/coverage/cost report. Do not set a target acceptance rate or silently regenerate until every row passes. The denominator includes failed drafts and unresolvable source gaps. The pilot tests data preparation, not model proficiency or a final training mixture.
 
 Acceptance for scaling: no unresolved critical chronology, source, numerical or contract error in accepted records; every required claim/check traceable; split exclusions verified; all templates and judgment ambiguities adjudicated; and serialization checked on both simple and multi-turn/tool records. Add two decontaminated general-skill conversations for serialization/regression controls separately from the 24 finance tasks. Training quantities and optimizer settings follow the baseline failure report, not this convenience allocation.
+
+## Time mode and legitimate outcome supervision
+
+The unfilled record template is now proposal_v2 (separate from forecast-ledger schema1.1). Assign task_time_mode before generation: `timeless_grounded`, `historical_asof` or `retrospective_explanation`. An original payoff calculation or current mechanics lesson need not pretend to be a historical trade. An explicitly retrospective case may discuss later facts, but cannot be relabeled as an ex-ante demonstration or used to certify a clean historical forecast. This is a routing rule, not a new active corpus branch.
+
+For historical_asof records, keep actual first-public time nullable and use worker10's demonstrated bound plus ingestion delay. Pin the evidence-manifest hash and the exact demonstration-generator input/tool-trace hashes; a self-reported future_outcomes_visible=false is not proof. A recent capture or revised book can be legitimate knowledge material while failing an earlier decision's admissibility test. The eventual specialist is not restricted to an old knowledge cutoff merely because chronological controls exist.
+
+The no-hindsight rule applies to student evidence and the generation of purported ex-ante rationales. It does not prohibit future outcomes from serving as supervised training targets after maturity. Outcome builders can create a short checked numerical target in the separate label store, joined by ID inside the approved training procedure. Do not give the demonstration teacher the realized return and ask it to invent a prescient explanation. Keep teacher estimates, realized outcomes, deterministic keys and discretionary preferences typed separately. An actual0/1 outcome is not the true probability of that event. All labels still obey the training version's maturity/time cap and split exclusions.
