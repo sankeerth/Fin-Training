@@ -88,3 +88,32 @@ Proposed paired cases: explicitly supplied flat-history convention; same data wi
 Use separately attributed policy, growth/cash-flow, discount-rate and risk-premium channels. The [Fed stock-market research overview](https://www.federalreserve.gov/econres/feds/the-effect-of-the-federal-reserve-on-the-stock-market-magnitudes-channels-and-shocks.htm) is a primary conceptual reference distinguishing policy shocks, reaction-function news and information about the economy. It is not a mapping from a headline number to a certain stock return.
 
 Proposed original paired tasks: the same inflation print with different properly dated expectations/components; a policy change fully anticipated versus unexpected; a statement followed by materially new conference information; and a research-estimated supply/demand category with ambiguity. Score extraction, assumptions, alternative channels, update behavior and the explicit horizon forecast separately. Do not reward post-event rationalization or treat a fitted empirical sign as a timeless law. Event-window returns, swing returns and option profits are distinct outcomes.
+
+## Book-based foundations and evidence transfer
+
+The [66-title/edition catalog](../03_data/book_index.csv) and [book curriculum decisions](../03_data/books_and_curriculum.md) add coherent foundations to the source mix. Prioritize free OpenStax finance, probability, FPP3 forecasting, selected statistical learning and Palomar portfolio chapters. Options use current official mechanics first, with Hull/Natenberg/McMillan/Sinclair as separately qualified reference candidates. Murphy/Kaufman/Kirkpatrick-Dahlquist and practitioner books can organize C02 vocabulary; their strategy claims remain hypotheses.
+
+Translate selected concepts into original checked tasks only after identifying a measured gap. Keep definitions, identities, model assumptions, empirical findings and heuristics distinct. Published exercises diagnose familiarity but cannot demonstrate sealed generalization. Validate unseen compositions with independent arithmetic, current contract evidence and chronological outcome scoring. Whole-book adaptation is an optional controlled branch, not a new default.
+
+## C02 implementation and chart-time contract
+
+Technical-analysis books introduce vocabulary; the model also needs exact implementation and availability semantics. S226–S228 add official TradingView temporal documentation, a selected StockCharts lesson and TA-Lib's function index. These are candidate references, not a full indicator corpus or proven strategy library.
+
+| Registry family | Representative coverage to qualify | Required distinctions |
+|---|---|---|
+| Trend/smoothing | SMA, EMA, Wilder smoothing, WMA, MACD, DMI/ADX, Aroon | Seed/warmup, periods, adjusted input, non-equivalent smoothing and redundant signals |
+| Momentum/oscillators | RSI, stochastic, stochastic RSI, ROC, CCI, Williams %R | Flat/zero-loss inputs, denominators, scale, signal line and oscillator versus forecast |
+| Volatility/range | True range, ATR, Bollinger bands, Keltner channels, historical volatility | Gap treatment, degrees of freedom, annualization and realized versus implied |
+| Volume/flow | OBV, accumulation/distribution, money-flow indicators, VWAP and anchored VWAP | Actual versus imputed volume, session/anchor, trade-weighted versus bar approximation |
+| Levels/channels | Rolling highs/lows, Donchian, pivots, support/resistance rules | Prior-window versus including current bar; centered windows and confirmation lag |
+| Relative strength/breadth | Stock/benchmark ratios, sector ranks, advance/decline, new highs/lows | Relative strength is not RSI; as-of comparison universe and unavailable cross-sectional inputs |
+| Chart constructions | Candlestick features, Heikin-Ashi, Renko, ZigZag, Ichimoku | Synthetic versus tradable prices, developing/final bars, pivot confirmation and plot displacement |
+| Options-derived context | IV level/rank/percentile, skew and term structure | Rank versus percentile, rolling lookback, exact contract/surface inputs and price versus physical probability |
+
+This is a family-level preparation map, not a claim every named function is present in a selected package release. Preserve `computed_at`, `inputs_available_through`, `first_available_at`, `displayed_at` and final/provisional status where applicable. Formula parameters and display defaults belong in versioned metadata. Let numerical tools compute values; train the analyst to choose valid inputs, recognize limitations and interpret conditionally.
+
+[TradingView's documentation](https://www.tradingview.com/pine-script-docs/concepts/repainting/) distinguishes historical/realtime behavior and confirmed higher-timeframe values. Its safe higher-timeframe pattern depends on both a historical expression offset and the appropriate lookahead setting; copying a flag alone is unsafe. Our broader rule is to use only information available at the decision, including whether a weekly/monthly bar has closed. A partial bar can be used when explicitly supported, but cannot be replaced later with its final high/low/close in a past input.
+
+[StockCharts' Ichimoku lesson](https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/ichimoku-cloud) describes displaced chart lines. A cloud drawn forward is calculated from existing observations; it is not an observed future price. A current close drawn backward as a lagging span cannot be read at that earlier chart coordinate as though it was then known. Similar care applies to retrospectively confirmed pivots and ZigZag turns. Chart position and first availability are separate clocks.
+
+Preparation checks: calculate on a truncated input history and compare with the same prefix after adding future observations; investigate any change to a supposedly finalized causal output. Retrospective indicators are allowed only with explicit confirmation delay and must not rewrite earlier decisions. Test missing data, flat sequences, a split under matched bases, incomplete higher-timeframe bars, anchor selection and future perturbation. Independently validate computed values before using them as rewards. A screenshot with successful hindsight annotations is educational material until its construction and availability are qualified.

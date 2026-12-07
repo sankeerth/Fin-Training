@@ -1,0 +1,56 @@
+{
+  "purpose": "Bounded archive feasibility evidence; no broad article collection",
+  "checked_at_utc": "2026-12-06T06:55:04Z",
+  "time_precision_note": "Checkpoint time; individual requests span the surrounding research interval",
+  "collection_list": {
+    "url": "https://index.commoncrawl.org/collinfo.json",
+    "http_status": 200,
+    "observed_collection_count": 130,
+    "latest_observed": "CC-MAIN-2026-47",
+    "earliest_observed": "CC-MAIN-2008-2009"
+  },
+  "index_queries": [
+    {"collection": "CC-MAIN-2026-47", "url_pattern": "finance.yahoo.com/news/*", "output": "json", "limit": 3, "filters": ["status:200", "mime:text/html"], "http_status": 404, "error_body_checked": false},
+    {"collection": "CC-MAIN-2026-47", "url_pattern": "finance.yahoo.com/news/*", "output": "json", "limit": 3, "http_status": 404, "message": "No Captures found for: finance.yahoo.com/news/"},
+    {"collection": "CC-MAIN-2025-47", "url_pattern": "finance.yahoo.com/news/*", "output": "json", "limit": 3, "http_status": 404, "message": "No Captures found for: finance.yahoo.com/news/"},
+    {"collection": "CC-MAIN-2013-48", "url_pattern": "finance.yahoo.com/*", "output": "json", "pageSize": 1, "limit": 2, "http_status": 200, "returned_rows": 2, "observed_urls": ["http://finance.yahoo.com/", "http://finance.yahoo.com/"], "capture_timestamps": ["20131204164823", "20131204173541"]},
+    {"collection": "CC-MAIN-2013-48", "url_pattern": "finance.yahoo.com/news/*", "output": "json", "pageSize": 1, "limit": 2, "http_status": 504, "message": "Gateway Time-out"},
+    {"collection": "CC-MAIN-2013-48", "url_pattern": "finance.yahoo.com/blogs/*", "output": "json", "pageSize": 1, "limit": 2, "http_status": 200, "returned_rows": 2, "sample_relevance": "One Apple/ABC News technology article candidate and one unrelated parenting article; host/path alone not a financial relevance filter"}
+  ],
+  "selected_index_record": {
+    "url": "http://finance.yahoo.com/blogs/abc-blogs/apple-testing-watch-works-phone-says-nyt-wsj-110023448--abc-news-tech.html",
+    "timestamp": "20131210210248",
+    "mime": "text/html",
+    "status": "200",
+    "digest": "A5EUFAKIHVH7ULUH22CDJ5KIUCI52HMJ",
+    "length": "68843",
+    "offset": "87874350",
+    "filename": "crawl-data/CC-MAIN-2013-48/segments/1386164025146/warc/CC-MAIN-20131204133345-00067-ip-10-33-133-15.ec2.internal.warc.gz"
+  },
+  "bounded_range_check": {
+    "archive_url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2013-48/segments/1386164025146/warc/CC-MAIN-20131204133345-00067-ip-10-33-133-15.ec2.internal.warc.gz",
+    "request_range": "bytes=87874350-87943192",
+    "http_status": 206,
+    "response_content_range": "bytes 87874350-87943192/862661727",
+    "compressed_bytes_read": 68843,
+    "decompressed_bytes": 280229,
+    "gzip_eof": true,
+    "warc_type": "response",
+    "warc_date": "2013-12-10T21:02:48Z",
+    "warc_record_id": "urn:uuid:cb556edd-7006-43a3-81cb-68a616f29c30",
+    "warc_target_matches_index_url": true,
+    "warc_payload_digest_matches_index_label": true,
+    "payload_digest_independently_recomputed": false,
+    "warc_truncated": "length",
+    "archived_http_status": 200,
+    "html_title": "Apple Testing a Watch That Works With Your Phone, Reports Say | ABC News - Yahoo Finance",
+    "html_itemprop_datePublished": "2013-02-11T11:00:23Z",
+    "full_article_extraction_or_completeness_validated": false,
+    "raw_record_or_article_body_persisted": false
+  },
+  "interpretation": {
+    "established": "Live CDX lookup and bounded WARC retrieval work for a selected legacy Yahoo capture; target identity and metadata are present",
+    "not_established": "Complete free Yahoo archive; per-year coverage; original text integrity; permitted training use; contemporaneous February 2013 availability of this captured version",
+    "next_step": "Qualified metadata-first legacy/current path pilot with explicit truncation and capture-lag diagnostics; do not bulk scan or download entire WARC"
+  }
+}

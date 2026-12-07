@@ -60,3 +60,9 @@ S125/S126 are evaluation references, not automatic training inputs. Choose train
 ## Immediate preparation decision
 
 Use the [24-task quality-pilot handoff](worker_specs/07_post_training_data.md) before the proposed 250/1000/4000 learning curves. Its purpose is to qualify evidence, keys, review and serialization, not maximize row count. The catalog now includes S137 as a metadata-first Yahoo/transcript candidate and S135 as an optional Reuters research-request route. Neither blocks the official-source pilot. The baseline, independent eval ownership and accepted data determine the first actual training batch.
+
+## Books added to the reference pool
+
+See [books and curriculum](books_and_curriculum.md) and [book index](book_index.csv). Use a chapter-level free-first reference pool for durable concepts and original verified demonstrations. Keep the proposed seed allocation and 24-task pilot bounded; adding a bibliography does not create an acquisition mandate or accepted training corpus. Worker 09 specifies a three-unit/six-draft maximum chapter pilot, separate from any already proposed pilot execution; neither has run. It can supply candidate references to an assigned pilot without silently increasing its task budget.
+
+Choose finance, forecast validation and official options units first. Retain exact edition, errata, formula/figure dependencies and provenance. Book exercises and close variants are development/training material only. Narrative strategies require falsifiable definitions and empirical tests; sample datasets and companion code need separate source/split reviews. Full-window complete-case panels are not automatically survivorship-safe because they accompany a reputable book. No paid book is required before the free-core capability audit.

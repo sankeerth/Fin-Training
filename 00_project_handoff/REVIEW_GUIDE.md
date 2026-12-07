@@ -1,5 +1,7 @@
 # Preliminary review of the financial specialist training plan
 
+Latest review package: [December 6 project ZIP](../Fin-Training-research-review-2026-12-06.zip). Read [START_HERE](../07_research/START_HERE.md) for current counts, findings and remaining work.
+
 ## Goal and current stage
 
 Develop an open-weight specialist for US stock, ETF, index and common options analysis, forecasting and swing/position trading over days to months or longer. Favor credible free sources and verified supervision, then test incremental value with rigorous evaluation, realistic replay and eventual paper trading.

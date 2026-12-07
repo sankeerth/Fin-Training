@@ -1,0 +1,62 @@
+{
+  "source_id": "S137",
+  "checked_date": "2026-12-06 Pacific",
+  "purpose": "Pinned metadata and bounded footer qualification only; no article or transcript data rows acquired",
+  "repository": "defeatbeta/yahoo-finance-data",
+  "revision": "9e98361720843930674ae88f12f226c332862c31",
+  "repository_last_modified": "2026-12-06T04:52:23.000Z",
+  "private": false,
+  "gated": false,
+  "spec_url": "https://huggingface.co/datasets/defeatbeta/yahoo-finance-data/resolve/9e98361720843930674ae88f12f226c332862c31/spec.json",
+  "spec_bytes_read": 6115,
+  "spec_update_time": "2026-12-06T04:45:19Z",
+  "readme_url": "https://huggingface.co/datasets/defeatbeta/yahoo-finance-data/resolve/9e98361720843930674ae88f12f226c332862c31/README.md",
+  "readme_bytes_read": 26113,
+  "viewer_enabled": false,
+  "metadata_tag_license": "odc-by; underlying publisher terms remain separate",
+  "observed_file_metadata": [
+    {
+      "path": "data/US/stock_news.parquet",
+      "size": 1611081503,
+      "spec_file_time": "2026-12-06T04:43:38Z",
+      "advertised_full_file_sha256": "3bf9120ca9988a3488a9b4075b42b66a8ee59b1b1686738435ac77bf7b0d1516",
+      "full_file_hash_independently_checked": false,
+      "parquet_metadata_length_excluding_eight_byte_trailer": 645883,
+      "advertised_metadata_sha256": "72b579a661fd97b47f9cfc8b97308fad9d8fe3d2241e85a87e032e5bf12c7073"
+    },
+    {
+      "path": "data/US/stock_earning_call_transcripts.parquet",
+      "size": 2314937718,
+      "spec_file_time": "2026-12-05T04:55:38Z",
+      "advertised_full_file_sha256": "bac86ef830a2266570e78ef4698ba44b627313e8d4118fdb661f98b364c18250",
+      "full_file_hash_independently_checked": false,
+      "advertised_metadata_length": 1527621,
+      "advertised_metadata_sha256": "062e5223a2cc2de9f390ef2e5a7bd359fcfb43c30d578ccdea46c86dc9a1b8f9",
+      "footer_or_rows_fetched": false
+    }
+  ],
+  "news_footer_probe": {
+    "url": "https://huggingface.co/datasets/defeatbeta/yahoo-finance-data/resolve/9e98361720843930674ae88f12f226c332862c31/data/US/stock_news.parquet",
+    "tail_request": "bytes=1611081495-1611081502",
+    "tail_http_status": 206,
+    "tail_magic": "PAR1",
+    "declared_metadata_length_little_endian": 645883,
+    "metadata_plus_trailer_request": "bytes=1610435612-1611081502",
+    "http_status": 206,
+    "content_range": "bytes 1610435612-1611081502/1611081503",
+    "bytes_read": 645891,
+    "computed_metadata_only_sha256": "72b579a661fd97b47f9cfc8b97308fad9d8fe3d2241e85a87e032e5bf12c7073",
+    "matches_spec": true,
+    "footer_size_semantics": "The advertised footer_size is serialized metadata length, excluding the trailing 4-byte length and 4-byte PAR1 magic. Hash the metadata only, not metadata plus trailer.",
+    "thrift_metadata_parsed": false,
+    "row_groups_or_news_bodies_fetched": false,
+    "raw_footer_persisted": false
+  },
+  "remaining": [
+    "Parse footer with a qualified existing Parquet reader under a byte budget",
+    "Inspect actual row-group column/statistics layout before predicate queries",
+    "Qualify bounded news/transcript rows and their original sources",
+    "Measure coverage and capture/publication timing without global scans",
+    "ODC-BY tag and public APIs do not independently clear every underlying publisher"
+  ]
+}

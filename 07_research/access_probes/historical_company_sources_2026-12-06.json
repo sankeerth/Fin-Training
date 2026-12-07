@@ -1,0 +1,62 @@
+{
+  "checked_date": "2026-12-06 Pacific",
+  "scope": "Public source descriptions and selected metadata/download-link qualification; no scans or OCR corpora acquired",
+  "annualreports": {
+    "source_id": "S234",
+    "company_page": "https://www.annualreports.com/Company/apple-inc",
+    "observed_report_year_listing": "1994 through 2025; payload continuity unverified",
+    "selected_pdf": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AAPL_1994.pdf",
+    "research_tool_pdf_pages": 73,
+    "pdf_body_saved": false,
+    "exact_original_release_clock": "Not qualified"
+  },
+  "nara": {
+    "source_id": "S235",
+    "official_description": "https://www.archives.gov/research/electronic-records/sec.html",
+    "series": [
+      {"name": "Corporation Index System (CIN)", "nara_identifier": "634590", "description": "Corporations/companies required to file annual reports; oldest effective disposition dates ca1966 through ca1994"},
+      {"name": "Proposed Sale of Securities (PSS)", "nara_identifier": "567822", "description": "Form144 proposed sales; 1972–1993 history file has few1983/1985 and no1986/1987 records; other overlapping date files separately described"},
+      {"name": "EDGAR electronic files 1992–1996", "nara_identifier": "12082151", "description": "Catalog series lists381755 electronic files plus documentation; actual online payload access and universe completeness not verified"}
+    ],
+    "not_established": "A complete free pre-1994 full-text filing warehouse; CIN and PSS are not annual-report prose or executed trades"
+  },
+  "columbia": {
+    "source_id": "S236",
+    "official_collection_page": "https://library.columbia.edu/libraries/business/corpreports.html",
+    "institution_describes": "Approximately36 companies and770 individual reports from1850s through early1960s; selected NYC-area corporations",
+    "archive_collection": "https://archive.org/details/culcorporatereports",
+    "bounded_search": "https://archive.org/advancedsearch.php?q=collection%3Aculcorporatereports&output=json&rows=2&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "observed_item_matches": 55,
+    "count_unit_note": "55 IA items must not be equated with770 individual annual reports; item grouping/year spans need inspection",
+    "sample_item_metadata": "https://archive.org/metadata/ldpd_6285009_000",
+    "sample_item_id": "ldpd_6285009_000",
+    "sample_title": "Report of the board of directors to the stockholders",
+    "sample_creator": "New York Central and Hudson River Railroad Company.",
+    "sample_metadata_date": "1913",
+    "sample_description_scope": "Serial description starts1913; individual scanned report periods unverified",
+    "sample_access_metadata": "Unrestricted online access; no private file flag in selected listing; underlying content conditions separate",
+    "pdf_url": "https://archive.org/download/ldpd_6285009_000/ldpd_6285009_000.pdf",
+    "pdf_listed_bytes": 39577843,
+    "ocr_url": "https://archive.org/download/ldpd_6285009_000/ldpd_6285009_000_djvu.txt",
+    "ocr_listed_bytes": 270479,
+    "pdf_or_ocr_body_acquired": false
+  },
+  "oaktree": {
+    "source_id": "S237",
+    "official_index": "https://www.oaktreecapital.com/insights/memos",
+    "advertised_compilation": "https://www.oaktreecapital.com/docs/default-source/memos/the-complete-collection.pdf",
+    "direct_compilation_head_status": 403,
+    "interpretation": "Public index/individual text route works; compilation payload and complete chronology not independently qualified"
+  },
+  "berkshire": {
+    "source_id": "S238",
+    "official_index": "https://www.berkshirehathaway.com/letters/letters.html",
+    "observed_index_years": "1977–2024",
+    "separate_book_advertisement": "1965–2024 compilation for sale; not proof all earlier letters freely downloadable",
+    "selected_letter": "https://www.berkshirehathaway.com/letters/1977.html",
+    "report_year": 1977,
+    "letter_signature_date": "1978-03-14",
+    "exact_first_public_release_time": "Not qualified; signature date not itself release evidence",
+    "scope_note": "Durable reporting/risk concepts only; long-term philosophy not imposed as swing strategy"
+  }
+}

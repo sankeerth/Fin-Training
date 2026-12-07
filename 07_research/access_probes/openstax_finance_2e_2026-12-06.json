@@ -1,0 +1,23 @@
+{
+  "source_id": "S072",
+  "book_id": "B002",
+  "checked_date": "2026-12-06 Pacific",
+  "official_html": "https://openstax.org/books/principles-finance-2e/pages/preface",
+  "discovery": "Official HTML exposed the OpenStax Wagtail API namespace; a bounded public book query returned the exact second-edition download field",
+  "catalog_query": "https://openstax.org/apps/cms/api/v2/pages/?type=books.Book&slug=principles-finance-2e&fields=%2A&limit=1",
+  "catalog_http_status": 200,
+  "catalog_matching_books": 1,
+  "catalog_pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Principles_of_Finance_2e_-_WEB_.pdf",
+  "high_resolution_pdf_url_same": true,
+  "catalog_last_updated_pdf": null,
+  "html_embedded_publication_date": "2026-06-24",
+  "bounded_head_check": {
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "content_length": 30902513,
+    "pdf_body_acquired": false,
+    "full_file_hash_computed": false
+  },
+  "license_evidence": "Official second-edition preface states CC BY-NC-SA 4.0 and discusses image attribution",
+  "limitations": "Endpoint/header qualification only; exact file contents, equations, errata state and full checksum not independently verified. Preserve edition and capture before preparation. Earlier first-edition URL returned HEAD 403, and web research tool could not open this second-edition PDF despite the successful direct HEAD check."
+}

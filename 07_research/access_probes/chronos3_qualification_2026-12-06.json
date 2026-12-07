@@ -1,0 +1,33 @@
+{
+  "checked_date": "2026-12-06 Pacific",
+  "scope": "Official repository/model-card metadata and selected source-list documentation; no weights, packages, inference or paid translator calls",
+  "repository": "https://github.com/amazon-science/chronos-forecasting",
+  "repository_revision": "e92ce1f306e69c4a2f734057178dc33b7d11e218",
+  "announcement_date_in_readme": "2026-12-06",
+  "model_cards": [
+    {"id": "amazon/chronos-3-base", "revision": "82143e8cca0640097599f53020829e66423e1f20", "api_last_modified": "2026-12-04T23:14:02.000Z", "gated": false, "private": false, "license_tag": "apache-2.0"},
+    {"id": "amazon/chronos-3-small", "revision": "807c03969daac1d7048aa2af2b7dadcee11d4747", "api_last_modified": "2026-12-04T23:14:02.000Z", "gated": false, "private": false, "license_tag": "apache-2.0"}
+  ],
+  "base_card_url": "https://huggingface.co/amazon/chronos-3-base/blob/82143e8cca0640097599f53020829e66423e1f20/README.md",
+  "training_data_document": "https://huggingface.co/amazon/chronos-3-base/blob/82143e8cca0640097599f53020829e66423e1f20/TRAINING_DATA.md",
+  "training_data_document_bytes_read": 15437,
+  "provider_claims": {
+    "training_cutoff": "2025-01-15",
+    "base_parameters": "473M",
+    "small_parameters": "156M",
+    "max_context_steps": 32768,
+    "quantile_levels": "103 from 0.001 to 0.999",
+    "architecture": "Encoder-only patch transformer; non-crossing quantiles by construction; aggregate sum/max/min forecast head",
+    "text_steering": "An external LLM translator produces statements, then the forecast pipeline conditions on them",
+    "example_translator_dependency": "Amazon Bedrock credentials and additional package support; not invoked",
+    "benchmark_claim_scope": "General fev-bench/GIFT-Eval/TIME results; finance edge not established here"
+  },
+  "qualification_limits": [
+    "Published cutoff/decontamination are provider claims, not a complete independent training-data audit",
+    "Underlying financial-series overlap not resolved from source-list inspection",
+    "A max of daily-close targets is not an intraday-high or first-passage forecast",
+    "Aggregation outputs do not provide an arbitrary joint path distribution",
+    "Translator outputs need original evidence timestamps, versioning and no future-outcome access",
+    "No model selection or forecasting result exists in this project"
+  ]
+}

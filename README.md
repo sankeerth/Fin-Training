@@ -19,6 +19,7 @@ For a fresh session or another model, read the [research handoff](07_research/ST
 - [Research synthesis](07_research/research_synthesis.md) gives the current recommendation.
 - [Repository inventory](07_research/repository_inventory.csv) records reuse choices and inspection depth.
 - [Free historical archive plan](03_data/free_archive_access_plan.md) covers Yahoo and archive alternatives.
+- [Books and curriculum](03_data/books_and_curriculum.md) and [66-title/edition index](03_data/book_index.csv) add author-hosted downloads, publisher excerpts and teaching priorities.
 - [Author roster](03_data/individual_sources.csv) tracks bloggers and research writers.
 - [Coverage and remaining queue](07_research/search_coverage_and_queue.md) makes the research resumable.
 - [Detailed post-training program](01_strategy/post_training_program.md) turns public lab recipes into staged experiments and promotion gates.
@@ -43,4 +44,4 @@ For a fresh session or another model, read the [research handoff](07_research/ST
 
 Use the assistant as a research and strategy partner. Prefer concise decision memos, source metadata, reusable rubrics, and experiment designs. Do not download corpora, mass-label examples, generate large synthetic datasets, install training stacks, run training, or connect brokerage accounts unless requested. Broad research, actual repository code inspection, and small permitted feasibility samples are appropriate. Bulk preparation remains deferred.
 
-Status: ongoing research with 166 source entries, 110 repositories, 75 training/evaluation research records, 21 author candidates, 33 evaluation families, 23 runnable development cases and eight worker specifications. Seven small source fact extracts have been curated. No model has been evaluated or trained, no bulk corpus acquired, no market backtest run and no trading account connected. Source index is an initial catalog, not exhaustive; entries distinguish reviewed documentation from candidates needing verification. Recommendations remain provisional until evaluated.
+Status: ongoing research with 246 source entries, 114 repositories, 78 training/evaluation research records, 25 author candidates, 34 evaluation families, 24 runnable development cases and nine worker specifications. Seven small source fact extracts have been curated. No model has been evaluated or trained, no bulk corpus acquired, no market backtest run and no trading account connected. Source index is an initial catalog, not exhaustive; entries distinguish reviewed documentation from candidates needing verification. Recommendations remain provisional until evaluated.

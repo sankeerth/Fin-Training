@@ -1,6 +1,6 @@
 {
   "kind": "engineering verification only",
-  "development_cases": 23,
+  "development_cases": 24,
   "model_evaluated": false,
   "market_backtest_run": false,
   "checks_passed": [
@@ -31,6 +31,14 @@
     "22-case known-answer positive control; no model inference",
     "R006 monthly/annual conflation and invented predictive-range/version-availability claims fail",
     "23-case known-answer positive control; no model inference",
-    "D017 exact-fraction merger ledger; missing successor, cash-only equity, percent/ratio confusion and invented total-loss claims rejected"
-  ]
+    "D017 exact-fraction merger ledger; missing successor, cash-only equity, percent/ratio confusion and invented total-loss claims rejected",
+    "24-case known-answer positive control; no model inference",
+    "D018 six single-field temporal/plot-alignment negative controls rejected"
+  ],
+  "development_suite_version": "0.2",
+  "fixture_file_sha256": {
+    "answer_keys.jsonl": "a8596fb431f094ac2b00eee31ac2662bb70f25344c7a7a800a00d9ffea748764",
+    "evidence_packets.jsonl": "b772aa4be8d661235be18e4df9cd351d200a5b3f0dcdcf7261cbd6ed0b61dc3e",
+    "prompts.jsonl": "69e15247386d652826c1ce03aed4ca1d907259ce88f5bc27900dbe59074516c1"
+  }
 }

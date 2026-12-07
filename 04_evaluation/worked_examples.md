@@ -55,3 +55,16 @@ The [OIC exercise FAQ](https://www.optionseducation.org/referencelibrary/faq/opt
 Original hypothetical task D017: ten Target shares purchased at 40 each are cancelled for 5 cash plus 1.5 Successor shares per Target share. Successor is contemporaneously valued at 30; no costs, taxes or other cash flows. The resulting ledger has 50 cash and 15 Successor shares worth 450, total value 500. Against the original 400 investment, P&L is 100 and simple return is 25%. Counting only cash destroys the successor value; treating disappearance of the old ticker as a full loss is wrong. Actual settlement timing, restrictions and fractional consideration would need separate evidence in a real replay.
 
 A separate compliance-delisting notice without subsequent prices/recovery does not establish a total-loss label. Preserve the unresolved status. This does not imply no loss occurred; it means the supplied evidence cannot identify its amount. The starter checks the structured arithmetic and missing-evidence field; explanation quality still requires review.
+
+## Net Greeks require a state, not a strategy slogan
+
+Original development example, not an independently adjudicated promotion case. Under Black–Scholes with zero rates/dividends, volatility 0.25, time 30/365 years and European calls, buy strike 100 and sell strike 105. One contract spread has multiplier 100. All sensitivities below are per share; vega is per +0.01 absolute volatility and theta per calendar day at fixed other inputs.
+
+| Underlying | Spread model value | Net vega | Net theta |
+|---|---:|---:|---:|
+| 90 | 0.17408145 | +0.02580863 | -0.01075359 |
+| 110 | 4.12274385 | -0.04999141 | +0.02082976 |
+
+Analytic vega uses each leg's `S * phi(d1) * sqrt(T) / 100`; theta uses `-S * phi(d1) * sigma / (2 * sqrt(T) * 365)`, subtracting the short leg. A central volatility bump of ±0.0001 gives net vegas 0.02580862 and -0.04999141. An exact one-calendar-day reduction in T changes model spread values by -0.01074065 and +0.02116765. Finite one-day changes need not equal instantaneous theta.
+
+Expected reasoning: opposing legs can offset exposure without cancelling it. Sign and size are state-dependent. Multiply per-share Greeks by 100 for one stipulated contract spread; do not confuse vega per 1.00 volatility with per percentage point. These model values cannot establish executable prices or pricing accuracy for American options. This is an original arithmetic/interpretation design for V17/V29; it has not been added to the runnable starter or scored on a model.

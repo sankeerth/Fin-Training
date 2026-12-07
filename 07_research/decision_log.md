@@ -41,3 +41,9 @@ Confirmed: noncommercial research does not narrow the desired forecasting capabi
 Proposed: retain SFT-first and compare preference/verified-reward/forecasting stages separately. A time-series foundation model may be a numerical tool or comparison, not automatically the assistant's replacement. No inference or model-performance conclusions exist. Seven tiny source fact extracts and local scoring tools are the only acquired evaluation material, alongside original hypothetical fixtures.
 
 Further design decisions: qualify public benchmark graders before adopting their scores; retain original sealed cases; use dated evidence at every tool boundary, including direct fetches. Distinguish offline demonstration SFT, retention distillation, on-policy teacher feedback and privileged correction supervision. Teacher routing and task batching remain conditional comparisons. The latest source/repository/research counts and outstanding checks are centralized in START_HERE.md and the tracker.
+
+## Books added after user resumed research
+
+Confirmed: broaden research to reputable finance/trading books and catalog free download routes using the established free-first policy. Added 66 edition-specific records, a curriculum/access plan and bounded worker 09. Free complete author books and partial commercial previews are recorded separately; no paid purchase recommended. Added Shannon/Minervini as candidate author-origin teaching sources, with claims requiring inspection.
+
+Proposed: use selected chapters for targeted original verified SFT and reference retrieval, preserving the existing baseline-first experiment order. Do not default to whole-book CPT, copied exercise evaluation or book-example trading returns. Companion market panels and validation code must be qualified independently. Existing GitHub ZIP is a frozen earlier checkpoint, not automatically updated as research resumes.

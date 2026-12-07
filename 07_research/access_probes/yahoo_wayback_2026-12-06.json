@@ -1,0 +1,82 @@
+{
+  "source_id": "S078",
+  "checked_date": "2026-12-06 Pacific",
+  "scope": "Bounded metadata/navigation/article feasibility; no archive enumeration or persisted article corpus",
+  "homepage_cdx": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=finance.yahoo.com%2F&matchType=exact&from=2000&to=2001&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=2",
+    "http_status": 200,
+    "records": [
+      {"timestamp": "20000229035611", "original": "http://finance.yahoo.com:80/", "statuscode": "200", "mimetype": "text/html", "digest": "WCNI62LOV4443KZBQATOKYJJADSKO25C", "length": "4577"},
+      {"timestamp": "20000229065902", "original": "http://finance.yahoo.com:80/?", "statuscode": "200", "mimetype": "text/html", "digest": "F3XZLMS5LUPCTCXYJA2PNPB2UVD6AG5Q", "length": "4574"}
+    ]
+  },
+  "homepage_replay": {
+    "url": "https://web.archive.org/web/20000229035611id_/http://finance.yahoo.com:80/",
+    "http_status": 200,
+    "bounded_decoded_characters": 16378,
+    "title": "Yahoo! Finance",
+    "selected_observed_legacy_links": [
+      "http://biz.yahoo.com/x/r/h.html",
+      "http://biz.yahoo.com/c/e.html",
+      "http://biz.yahoo.com/c/s.html",
+      "http://fnews.yahoo.com/fool/",
+      "http://fnews.yahoo.com/street/",
+      "http://dailynews.yahoo.com/headlines/business/",
+      "http://biz.yahoo.com/apf/",
+      "http://biz.yahoo.com/bw/",
+      "http://biz.yahoo.com/prnews/"
+    ],
+    "body_persisted": false
+  },
+  "prefix_probe": {
+    "url_pattern": "biz.yahoo.com/bw/",
+    "matchType": "prefix",
+    "capture_from": "2000",
+    "capture_to": "2001",
+    "filters": ["statuscode:200", "mimetype:text/html"],
+    "collapse": "urlkey",
+    "limit": 3,
+    "result": "Read operation timed out under 20-second request timeout",
+    "interpretation": "Not evidence of absent archive; small response limit does not guarantee small server search cost"
+  },
+  "section_exact_cdx": {
+    "original": "http://biz.yahoo.com:80/bw/",
+    "capture_timestamp": "20000815052741",
+    "http_status": 200,
+    "archived_statuscode": "200",
+    "mimetype": "text/html"
+  },
+  "section_replay": {
+    "url": "https://web.archive.org/web/20000815052741id_/http://biz.yahoo.com:80/bw/",
+    "http_status": 200,
+    "bounded_decoded_characters": 2810,
+    "title": "Business Wire - Tuesday August 15, 2000",
+    "observed_relative_article_links": ["/bw/000815/ny_fonar_e_2.html", "/bw/000815/ca_travelm.html"],
+    "body_persisted": false
+  },
+  "article_exact_cdx": {
+    "original": "http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+    "capture_timestamp": "20000815054733",
+    "http_status": 200,
+    "archived_statuscode": "200",
+    "mimetype": "text/html"
+  },
+  "article_replay": {
+    "url": "https://web.archive.org/web/20000815054733id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+    "resolved_url_same": true,
+    "http_status": 200,
+    "bytes_read": 7704,
+    "maximum_body_read_budget": 50000,
+    "title": "Yahoo - China Opens Door to FONAR",
+    "business_wire_marker_present": true,
+    "replay_response_sha256": "037855ea806ff6a547ed96f6a38f9b1b96ecf8f16a76b4d49800281b59c9e821",
+    "original_warc_digest_or_complete_article_independently_validated": false,
+    "exact_original_publication_clock": "Not qualified",
+    "body_persisted": false
+  },
+  "interpretation": {
+    "established": "A real pre-2008 Yahoo Finance navigation chain leads through a legacy host to one contemporaneously archived Business Wire article with a working bounded replay",
+    "not_established": "Complete Yahoo archive; all publisher/year coverage; exact first-release wording/time; rights for training; independence from other mirrored corpora",
+    "next_step": "Stratified small metadata inventory of observed legacy hosts/path families; original provider attribution; no broad prefix retry loop or bulk replay"
+  }
+}

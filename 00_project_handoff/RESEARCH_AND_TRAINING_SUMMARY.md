@@ -1,6 +1,6 @@
 # Financial model research and training handoff
 
-Updated December 5, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
+Updated December 6, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
 
 ## Goal and current recommendation
 
@@ -14,16 +14,17 @@ The complete user requirements are in [GOALS_AND_REQUIREMENTS.md](GOALS_AND_REQU
 
 | Asset | Current state | Authoritative local path |
 |---|---|---|
-| Data-source catalog | 166 entries with provenance, access, timing, inspection depth and disposition | `03_data/source_index.csv` |
-| Repository catalog | 110 entries with scoped reuse decisions | `07_research/repository_inventory.csv` |
-| Research-method evidence | 75 records, ranging from abstracts to selected implementation reviews | `07_research/post_training_evidence.csv` |
-| Individual and institutional authors | 21 candidates with access and quality notes | `03_data/individual_sources.csv` |
+| Data-source catalog | 246 entries with provenance, access, timing, inspection depth and disposition | `03_data/source_index.csv` |
+| Book/edition catalog | 66 records with exact free/partial access distinctions | `03_data/book_index.csv` |
+| Repository catalog | 114 entries with scoped reuse decisions | `07_research/repository_inventory.csv` |
+| Research-method evidence | 78 records, ranging from abstracts to selected implementation reviews | `07_research/post_training_evidence.csv` |
+| Individual and institutional authors | 25 candidates with access and quality notes | `03_data/individual_sources.csv` |
 | Capability curriculum | 12 areas | `01_strategy/capability_curriculum.md` |
-| Evaluation families | 33 designs | `04_evaluation/evaluation_case_index.csv` |
-| Runnable development tasks | 23 cases: 17 original hypothetical tasks and six original source-based questions | `04_evaluation/starter/fixtures/` |
+| Evaluation families | 34 designs | `04_evaluation/evaluation_case_index.csv` |
+| Runnable development tasks | 24 cases: 18 original hypothetical tasks and six original source-based questions | `04_evaluation/starter/fixtures/` |
 | Small source extracts | Seven manually checked BLS, Cboe, Apple and Econoday records | `04_evaluation/starter/fixtures/evidence_packets.jsonl` |
-| Advanced task designs | Eight expert blueprints, eight worked explanations, four proposed task environments | `04_evaluation/` |
-| Worker handoffs | Eight bounded preparation specifications | `03_data/worker_specs/` |
+| Advanced task designs | Eight expert blueprints, nine worked explanations, four proposed task environments | `04_evaluation/` |
+| Worker handoffs | Nine bounded preparation specifications | `03_data/worker_specs/` |
 | Experiment hypotheses | 18 planned or conditional comparisons | `05_experiments/experiment_register.csv` |
 
 These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and eight continuous-forecast test methods. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
@@ -217,13 +218,13 @@ Workers must preserve missing values, rejected records and unresolved cases rath
 
 ## Evaluation and backtesting plan
 
-The 23 development cases cover defined indicators, stock splits, option payoffs, Greek units, macro surprises, release vintages, missing chains, pricing-probability distinctions, adjusted deliverables, index settlement, pre-expiry spread P&L, issuer fiscal-period extraction and cash/successor-share accounting. Source cases use small curated extracts with explicit limitations. Their hashes identify the project's extracted records, not preserved original web pages.
+The 24 development cases cover defined indicators, stock splits, option payoffs, Greek units, macro surprises, release vintages, missing chains, pricing-probability distinctions, adjusted deliverables, index settlement, pre-expiry spread P&L, issuer fiscal-period extraction and cash/successor-share accounting. Source cases use small curated extracts with explicit limitations. Their hashes identify the project's extracted records, not preserved original web pages.
 
 The eight expert blueprints cover correct direction with losing options; macro disinflation versus growth risk; assignment/dividends; index settlement/tradability; adjusted deliverables; surface/horizon/strategy comparisons; multi-position exposure; and belief updates versus user pressure. Four proposed environments extend these into release interpretation, options construction, position management and forecast reporting. The stateful environments are designs, not implemented simulators.
 
 The runnable structured scorer is `04_evaluation/starter/score.py`; inputs are `fixtures/prompts.jsonl`, with answers stored separately in `fixtures/answer_keys.jsonl`. `forecast_metrics.py` provides binary diagnostics. `continuous_forecast_metrics.py` provides quantile/pinball/WIS diagnostics, with tests in `test_continuous_forecast_metrics.py`. Known-answer engineering passes are not model scores.
 
-Next evaluation work is independent expert adjudication, valid alternatives and severity rules, protected promotion ownership, more original cases and a registered baseline. The proposed five-per-family rubric pilot now corresponds to 165 cases; this is a debugging proposal, not a proficiency sample-size guarantee. Forecast intervals need dependence-aware uncertainty and an external reference cross-check. Market replay needs independently validated fills and lifecycle ledgers.
+Next evaluation work is independent expert adjudication, valid alternatives and severity rules, protected promotion ownership, more original cases and a registered baseline. The proposed five-per-family rubric pilot now corresponds to 170 cases; this is a debugging proposal, not a proficiency sample-size guarantee. Forecast intervals need dependence-aware uncertainty and an external reference cross-check. Market replay needs independently validated fills and lifecycle ledgers.
 
 Economic comparisons must retain every attempted variant and the full eligible opportunity set, not only large moves or winning forecasts. Include costs, delayed decisions, missing/stale quotes, corporate actions, delistings, contracts and portfolio exposures. DSR/PBO/SPA are qualified later statistical diagnostics with assumptions, not executed proof of edge. Prospective testing remains necessary because historical events can be present in foundation-model training.
 
@@ -278,3 +279,23 @@ These do not prevent curriculum, source indexing, original evaluation design or 
 The user wants the main assistant to remain the strategy brain and conserve effort on bulk tasks. Continue independent authorized research across checkpoints, send concise updates and save findings. Do not promise hidden background work, exhaustive internet coverage or uninterrupted runtime. Do not ask again for account balance or hardware details during the current strategy phase.
 
 When updating this handoff, refresh counts from actual CSV/JSONL files, distinguish proposals from executed results, preserve the user requirements and link new evidence. Do not overwrite historical queue entries merely to make old counts look current. Update [START_HERE.md](../07_research/START_HERE.md), [research_tracker.csv](../07_research/research_tracker.csv) and the relevant canonical topic file so a new session can resume without reconstructing the conversation.
+
+## Resumed research: books, archive access and evaluation
+
+The user resumed broad research and added reputable finance/trading books with free access routes. The [66-title/edition catalog](../03_data/book_index.csv), [curriculum/access plan](../03_data/books_and_curriculum.md) and [worker 09](../03_data/worker_specs/09_books_and_reference_texts.md) separate complete author/official texts, HTML, companion code, publisher excerpts and unresolved access. Core free references include finance, probability, statistical learning, forecasting, portfolio theory and official options/Fed material. Danielsson adds a substantial risk-forecasting companion. Paid classics remain reference candidates; no purchase is recommended. OpenStax 2e's exact PDF endpoint now returns 200 after discovery through its official public catalog API; it is distinct from the older failed first-edition route. No book PDF was downloaded.
+
+Books strengthen durable concepts and original verified SFT, while the existing baseline-first strategy and seed budget remain. Published exercises/variants cannot demonstrate sealed generalization. A conditional net-Greeks worked example shows state-dependent vega/theta. C02 now has explicit formula/parameter and computation/availability/plot-time requirements. D018/V34 tests delayed chart information; development suite version 0.2 has 24 cases and the design index 34 families. All 24 known-answer controls and six deliberately wrong D018 fields behaved as expected; no model inference ran. Adjudication now specifies author, verifier, blinded review, valid alternatives and protected promotion ownership. P078 is an optional joint VaR/ES scoring lead, not an implemented reward; binary/quantile scoring remains first.
+
+Archive access has advanced beyond the earlier failure-only state:
+
+- [Common Crawl evidence](../07_research/access_probes/yahoo_common_crawl_2026-12-05.json): real legacy 2013 CDX rows and one 68,843-byte HTTP 206 WARC retrieval. The record is explicitly truncated and captured about ten months after claimed publication; no accepted article or broad coverage established.
+- [Defeat Beta evidence](../07_research/access_probes/defeatbeta_metadata_2026-12-06.json): pinned README/spec/file listing and independently matched news-footer metadata hash at `9e98361720843930674ae88f12f226c332862c31`. No data rows were fetched. News is about 1.61 GB and calls 2.31 GB; row-group inspection and byte ceilings precede any selective row pilot.
+- [Wayback evidence](../07_research/access_probes/yahoo_wayback_2026-12-06.json): exact 2000 Yahoo Finance homepage, legacy Business Wire section and one company-article replay. Observed older hosts include biz.yahoo.com and fnews.yahoo.com. A broad prefix timed out, while exact requests worked. No complete year/publisher archive, original release clock or accepted training corpus established.
+
+Selected companion code received real immutable scoped review. Palomar's example stock builder selects on full-period missingness and has an unresolved upstream-source mismatch. Jansen main is third-edition code; the second edition has its own branch. A public equity sample is distinct from licensed option inputs. Selected HTM implementation assumes prior-quote buybacks, cash-intrinsic expiry and premium-normalized cohort returns. Those disclosed research conventions cannot silently become actual fills, complete physical delivery or funded account ROI. A news KG derivative has a visible geographic-dateline-to-bank linking error; generated entities/themes remain claims to verify, not expert gold. An older FinBERT Yahoo corpus claim has no established reusable full-corpus route.
+
+Live counts are 246 sources, 114 repositories, 78 methods records, 25 author candidates and 66 book/edition records, with nine worker specifications. Source/example data remain candidates; no inference, training or economic replay has run. Resume from START_HERE and the capability-readiness table. The December 5 GitHub ZIP is a frozen earlier snapshot and was not regenerated or pushed during this continuation.
+
+The later historical-company pass adds public annual-report PDFs, a small Columbia/Internet Archive scan/OCR collection, separate NARA record systems and library guides (S234–S239). These have source-specific access and count units, not complete market coverage. Berkshire/Oaktree remain selected financial-concept references; the 1977 Berkshire letter is signed in 1978. The latest book set also includes broader statement-analysis/efficiency classics as secondary references, preserving the swing/options focus.
+
+Chronos-3 (S233) now has pinned public official cards and metadata. It is an optional numerical challenger under E006/E009, with a published January 2025 cutoff claim and separate text-steering/aggregate-output qualification. No service, weights or inference were executed. General time-series benchmark claims do not establish financial accuracy or trading value.

@@ -1,6 +1,6 @@
-# Evaluation starter, version 0.1
+# Evaluation starter, version 0.2
 
-Twenty-three development cases run without downloading a corpus: seventeen original hypothetical fixtures and six original questions over seven small manually checked source fact extracts. They cover arithmetic, options payoffs and units, macro expectations, historical availability and missing contracts. They are a scorer/calibration starter, not a complete benchmark or proof of forecasting ability. No model has been evaluated yet.
+Twenty-four development cases run without downloading a corpus: eighteen original hypothetical fixtures and six original questions over seven small manually checked source fact extracts. They cover arithmetic, options payoffs and units, macro expectations, historical availability and missing contracts. They are a scorer/calibration starter, not a complete benchmark or proof of forecasting ability. No model has been evaluated yet.
 
 Use [prompts.jsonl](fixtures/prompts.jsonl) as model inputs. Each response must be one JSONL record with case_id, answer (an object of requested fields), and optionally explanation. The prompt asks for the answer object; the runner or operator attaches the case_id. Never send [answer_keys.jsonl](fixtures/answer_keys.jsonl) to a candidate model. Preserve raw output separately; record parse failures rather than silently repairing a wrong answer with a stronger model.
 
@@ -23,3 +23,5 @@ For each run save checkpoint revision, adapter hash if applicable, prompt/case v
 These visible development fixtures and their variants must be excluded from training. They are not a sealed final test. Create independently authored, held-back documents/events and numerical variants for model promotion, with reviewer ownership separate from training-example generation. The source facts and limitations are in [evidence_packets.jsonl](fixtures/evidence_packets.jsonl). These are curated extracts, not original archived-page captures. The full [evaluation implementation plan](../evaluation_implementation_plan.md) covers the additional stages.
 
 Extract hashing convention: remove `extracted_record_sha256`, serialize the remaining object as UTF-8 JSON with sorted keys, separators `(',', ':')`, and `ensure_ascii=False`, then SHA-256 those bytes. This standardizes two earlier JSON-spacing conventions without changing the selected facts. Hashes identify our extracted records; they do not prove original publication time or original webpage bytes. Embedded prompt packets must match these records exactly.
+
+Version 0.2 adds D018/V34 chart-time alignment to the earlier development collection. Existing case versions and source extracts are unchanged. Record both suite version and exact prompt/key manifest hashes when running a comparison; never merge scores from different case collections as though they were identical.

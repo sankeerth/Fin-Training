@@ -89,3 +89,9 @@ Institution-hosted publisher interviews provide another route. The [St Louis Fed
 
 S153's annotated earnings-call text can precede audio work. S157 is a correction/context lead with separate source conditions. S154/S155 add optional broadcast-caption routes; GDELT's [business-channel note](https://blog.gdeltproject.org/compiling-a-list-of-all-non-news-broadcasts-in-the-tv-news-archive-from-business-channels-over-the-past-decade/) also warns that human keyword filters can classify useful business shows as non-news. Do not infer absence from a news-only filter. See the archive and video-worker instructions for the bounded qualification path.
 
+
+## Further credible free written/long-history routes
+
+S237/S238 add or deepen official Oaktree/Berkshire written archives. Oaktree supplies dated public memos and an advertised compilation whose direct HEAD check failed; Berkshire supplies selected original HTML/PDF letters, with report year distinct from publication. These can teach financial reporting, uncertainty and source criticism without processing video or buying a book. Their long-term/credit emphasis remains secondary to the US swing/options goal; famous successful commentary is not a forecast ledger.
+
+S234–S236/S239 extend historical company discovery: public issuer-report PDFs, distinct NARA metadata systems, a small university-digitized report collection and a library guide distinguishing free indexes from licensed bodies. Exact routes, scope and small check results are in [historical source evidence](../07_research/access_probes/historical_company_sources_2026-12-06.json). They do not establish a complete market history or original public-release clock for every old document.
