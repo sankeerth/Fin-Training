@@ -1,0 +1,37 @@
+{
+  "source_id": "S133",
+  "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+  "kind": "bounded first2048-byte CSV schema preview; no complete history download",
+  "status": 200,
+  "resolved_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+  "content_type": "text/csv",
+  "content_range": null,
+  "content_length": null,
+  "bytes_read": 2048,
+  "prefix_sha256": "0b381a6b0c5a5d8342c6bd178772bcdc885c997a1e7bd45bac276681df56ea34",
+  "header": "DATE,OPEN,HIGH,LOW,CLOSE",
+  "first_three_rows": [
+    {
+      "DATE": "01/02/1990",
+      "OPEN": "17.240000",
+      "HIGH": "17.240000",
+      "LOW": "17.240000",
+      "CLOSE": "17.240000"
+    },
+    {
+      "DATE": "01/03/1990",
+      "OPEN": "18.190000",
+      "HIGH": "18.190000",
+      "LOW": "18.190000",
+      "CLOSE": "18.190000"
+    },
+    {
+      "DATE": "01/04/1990",
+      "OPEN": "19.220000",
+      "HIGH": "19.220000",
+      "LOW": "19.220000",
+      "CLOSE": "19.220000"
+    }
+  ],
+  "limits": "Only prefix inspected; first rows not coverage/completeness proof; last date, revisions, intraday live availability and training-use conditions not established. Index levels not tradable fills; pre-live backcalculation differs from disseminated history."
+}

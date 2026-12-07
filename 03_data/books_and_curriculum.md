@@ -22,7 +22,7 @@ The proposed first adaptation remains verified SFT after an untouched baseline. 
 | Financial econometrics | B011 Zivot online computational-finance text | Free HTML; exact PDF not established | Returns, covariance, regression and portfolio examples, subject to independent calculation |
 | Current options foundations | Existing S014 OIC and product-specific OCC/Cboe materials | See source index and author audits | Contract mechanics and strategy taxonomy before paid books; preserve current product distinctions |
 
-These are proposed starting references, not accepted training documents. Do not generate one training item for every page. The first 24-task preparation pilot remains unchanged in size and ownership; its finance references can be selected from these sources only after qualification. Use failure analysis to justify later expansion.
+These are proposed starting references, not accepted training documents. Do not generate one training item for every page. The earlier 24-task preparation menu is deferred under the ordered roadmap; select only failure-relevant references after baseline diagnosis and source qualification. Use failure analysis to justify later expansion.
 
 B005 ISLR/R and B006 *Elements of Statistical Learning* are useful alternatives/deeper references, but importing both plus ISLP would repeat many concepts. B009 Boyd/Vandenberghe and B010 *Mathematics for Machine Learning* address advanced or prerequisite gaps; neither belongs wholesale in a swing-trading seed corpus.
 

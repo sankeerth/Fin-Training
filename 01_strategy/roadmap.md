@@ -28,6 +28,18 @@ Primary comparator is C versus B. Include readily available source numbers in B 
 
 Required controls: no text; wrong-event text matched for length/style; ticker/date-masked copies; shuffled training outcomes only; synthetic future-input injection; selective missing-prediction attack. Masking is a contamination diagnostic, not a cure. Never shuffle the final test labels and call the resulting score a training result. Keep extraction failure counts and an explicit missing-feature policy, with no event deletion.
 
+### Development task choice: test a useful language contribution
+
+The first macro/ETF slice is a pipeline and information-value diagnostic. Most headline BLS numbers are cheaply parseable; a correct extraction alone need not add forecasting value. Do not turn this narrow task into the only definition of a financial expert. If development shows no plausible extra information for C, use this bounded alternative shortlist before final registration:
+
+| Candidate evidence task | Plausible language contribution beyond B | Additional qualification needed |
+|---|---|---|
+| BLS release and its admissible prior version | Correctly attribute cross-survey explanations, revisions and stated composition changes | Version pairs; strong deterministic number/diff parser; no inferred causal story as factual gold |
+| Issuer earnings release plus prior issuer guidance | Identify changes in conditional guidance, stated business drivers and conflicting qualifications | Original issuer/accession versions and release clocks; company identities/actions and matched stock labels; prior issuer guidance is not analyst consensus |
+| FOMC statement plus admissible previous statement | Distinguish conditional policy-language changes and attributed risks | Era-specific statement/calendar timing and completed market windows; no retrospectively normalized USMPD factor as a then-known feature |
+
+These are alternatives, not three new active experiments or an acquisition mandate. Record the development task choices and reasons, including negative results. Select for a defensible information question and source feasibility; do not search sealed return scores for a winning task. Each newly selected task gets its own target contract, eligibility, budget and final-test registration. A dense daily reuse of one release does not create independent events.
+
 ## 3. Freeze inference and model timelines — mandatory before a run
 
 Fill the [model timeline and memory table](../02_models/model_selection.md). Untouched means no project-specific finance adaptation, not an untrained foundation model. Include one smaller same-family checkpoint and the provisional approximately 8B checkpoint if they can be compared fairly. Add one larger or different-family inference control only if it could change the deployment/training decision. This is not permission to train several models.
@@ -60,7 +72,7 @@ Books and courses support original checked lessons for these failures. Dated new
 
 A forecasting improvement is not trading edge. Options require separately qualified chains, contract lifecycle, settlement/exercise and fills. Compare physical variance forecasts with trailing/EWMA estimates and current implied variance only under matched target units/horizons. Implied minus subsequent realized variance is an ex-post diagnostic, never a contemporaneous feature. Costs, exposure, funded capital and corporate actions must be validated before account-return claims.
 
-Keep stocks/ETFs/indexes, days-to-months horizons and common options strategies in scope. Start prospective logging only after a whole-system freeze; no brokerage setup is needed in this planning phase.
+Keep stocks/ETFs/indexes, days-to-months horizons and common options strategies in scope. Start prospective logging only after a whole-system freeze; no brokerage setup is needed in this planning phase. The [forward plan](../06_paper_trading/paper_trading_plan.md) distinguishes a broker-free forecast log, runner deadlines and independently witnessed receipts from later simulated orders/fills.
 
 ## Two gates and present blockers
 

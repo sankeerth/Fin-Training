@@ -24,7 +24,7 @@ The source catalog is a discovery inventory, not a request to import every feed.
 
 1. **Evidence records:** permitted source extracts/snapshots with availability, version, units and provenance. Raw originals are immutable when acquired; normalized records retain their lineage.
 2. **Demonstrations:** original prompts and accepted answers/tool trajectories grounded in those evidence records. Correctness checks and reviewer decisions travel with each example.
-3. **Outcomes:** mechanically generated future-return/volatility/event/option labels with executable entry/exit rules. These never enter contemporaneous evidence or teacher justifications.
+3. **Outcomes:** mechanically constructed statistical future-return/volatility/event labels with exact reference and maturity conventions; executable trade labels additionally require qualified entry/exit and lifecycle rules. These never enter contemporaneous evidence or teacher justifications.
 4. **Evaluation packets:** independently authored tasks and protected source/event groups, separate from synthesis/labeling inputs. Visible starter examples are development material only.
 
 ## Worker order
@@ -61,10 +61,10 @@ S125/S126 are evaluation references, not automatic training inputs. Choose train
 
 ## Immediate preparation decision
 
-Use the [24-task quality-pilot handoff](worker_specs/07_post_training_data.md) before the proposed 250/1000/4000 learning curves. Its purpose is to qualify evidence, keys, review and serialization, not maximize row count. The catalog now includes S137 as a metadata-first Yahoo/transcript candidate and S135 as an optional Reuters research-request route. Neither blocks the official-source pilot. The baseline, independent eval ownership and accepted data determine the first actual training batch.
+The [24-task preparation menu](worker_specs/07_post_training_data.md) is deferred. The ordered roadmap first qualifies the untouched capability diagnostic and untuned forecast pilot. After a repeatable correctable failure is measured, select only the needed checkable preparation tasks; there is no mandatory 24-item batch or training-size quota. The catalog now includes S137 as a metadata-first Yahoo/transcript candidate and S135 as an optional Reuters research-request route. Neither blocks the official-source pilot. The baseline, independent eval ownership and accepted data determine the first actual training batch.
 
 ## Books added to the reference pool
 
-See [books and curriculum](books_and_curriculum.md) and [book index](book_index.csv). Use a chapter-level free-first reference pool for durable concepts and original verified demonstrations. Keep the proposed seed allocation and 24-task pilot bounded; adding a bibliography does not create an acquisition mandate or accepted training corpus. Worker 09 specifies a three-unit/six-draft maximum chapter pilot, separate from any already proposed pilot execution; neither has run. It can supply candidate references to an assigned pilot without silently increasing its task budget.
+See [books and curriculum](books_and_curriculum.md) and [book index](book_index.csv). Use a chapter-level free-first reference pool for durable concepts and original verified demonstrations. Keep the deferred seed allocation and preparation menu subordinate to measured failures; adding a bibliography does not create an acquisition mandate or accepted training corpus. Worker 09 specifies a three-unit/six-draft maximum chapter pilot, separate from any already proposed pilot execution; neither has run. It can supply candidate references to an assigned pilot without silently increasing its task budget.
 
 Choose finance, forecast validation and official options units first. Retain exact edition, errata, formula/figure dependencies and provenance. Book exercises and close variants are development/training material only. Narrative strategies require falsifiable definitions and empirical tests; sample datasets and companion code need separate source/split reviews. Full-window complete-case panels are not automatically survivorship-safe because they accompany a reputable book. No paid book is required before the free-core capability audit.

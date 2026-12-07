@@ -14,7 +14,7 @@ This repository contains research, proposed training/evaluation contracts, sourc
 2. [Research and training summary](RESEARCH_AND_TRAINING_SUMMARY.md).
 3. [Detailed post-training program](../01_strategy/post_training_program.md).
 4. [Evaluation blueprint](../04_evaluation/evaluation_blueprint.md), [forecast contract](../04_evaluation/forecast_evaluation_contract.md) and [development starter](../04_evaluation/starter/README.md).
-5. [First corpus plan](../03_data/first_training_corpus_plan.md), [24-task worker pilot](../03_data/worker_specs/07_post_training_data.md) and [experiment register](../05_experiments/experiment_register.csv).
+5. [First corpus plan](../03_data/first_training_corpus_plan.md), [deferred preparation menu](../03_data/worker_specs/07_post_training_data.md) and [experiment register](../05_experiments/experiment_register.csv).
 
 Use the [source index](../03_data/source_index.csv), [research evidence](../07_research/post_training_evidence.csv) and [scoped code findings](../07_research/repository_reviews/code_review_findings.md) to check individual claims. Reverify external artifacts before execution; inspection dates, artifact versions and review depth matter.
 

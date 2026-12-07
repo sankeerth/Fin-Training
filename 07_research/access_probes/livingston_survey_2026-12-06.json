@@ -1,0 +1,30 @@
+{
+  "source_id": "S256",
+  "kind": "official documentation and HEAD-only artifact qualification; no workbooks or respondent data downloaded",
+  "landing": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/livingston-survey",
+  "data_page": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/livingston-historical-data",
+  "documentation": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/livingston-survey/livingston-documentation.pdf",
+  "selected_findings": [
+    "Survey starts1946; current SPIF stock-index forecast series startsDecember1990",
+    "Stock-price forecasts target period-end levels; earlier1952-June1990 series is discontinued with changing index definitions/bases",
+    "Public historical mean/median/individual and dispersion files are different objects; June2000 newsletter switched mean to median",
+    "Official errata changes individual and aggregate historical values; current files not original publication versions"
+  ],
+  "heads": {
+    "medians": {
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/livingston-survey/historical-data/medians.xlsx?hash=CD0870EE8D175A251D5321627B6040C7&sc_lang=en",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "content_length": "162457",
+      "last_modified": null
+    },
+    "release_dates": {
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/livingston-survey/livingston-release-dates.xlsx?hash=F1B872596626611C6F8C973747D3DA37&la=en&sc_lang=en",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "content_length": "22357",
+      "last_modified": null
+    }
+  },
+  "limits": "Selected documentation sections only; full workbook schema/coverage/release-calendar rows not inspected; no pre-release market-consensus substitute or true-probability labels"
+}

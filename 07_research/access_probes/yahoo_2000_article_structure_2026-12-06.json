@@ -1,0 +1,92 @@
+{
+  "kind": "single legacy Yahoo article semantic/structure qualification; no body retained",
+  "replay_url": "https://web.archive.org/web/20000815054733id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+  "payload_sha256": "037855ea806ff6a547ed96f6a38f9b1b96ecf8f16a76b4d49800281b59c9e821",
+  "headline": "China Opens Door to FONAR",
+  "source_type": "BW HealthWire issuer press release syndicated on Yahoo; not independent editorial reporting",
+  "issuer": "FONAR Corporation",
+  "historical_ticker_in_article": "NASDAQ-FONR",
+  "byline_claim": "Tuesday August15,1:10am Eastern Time; datelineAugust15,2000",
+  "capture_bound_utc": "2000-08-15T05:47:33Z",
+  "independently_verified_first_public_clock": null,
+  "observations": [
+    "Substantial release body and Contact terminator visible before Yahoo navigation/footer",
+    "Page has supersession link; exact replacement retrieved at later capture; observed marked article-body HTML and normalized text hashes match across versions",
+    "Sidebar delayed stock quote is separate from release text",
+    "Announcement concerns exclusive distribution/marketing agreement; not proof of realized sales or forecast return",
+    "US-listed issuer with China business exposure: geographic mention is not an out-of-scope ticker judgment"
+  ],
+  "candidate_use": "Source-backed attribution/extraction teaching only after source-use qualification; no accepted supervision or market-replay row",
+  "limits": "No original wire archive, later-version capture, original-time proof, rights clearance or independent agreement verification; visible body completeness is not semantic accuracy",
+  "superseding_original_url": "http://biz.yahoo.com/bw/000815/ny_fonar_e_3.html",
+  "observed_body_start_marker": "<!-- TextStart -->",
+  "byline_epoch_comment": 966316200,
+  "replacement_cdx_probe": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fbiz.yahoo.com%2Fbw%2F000815%2Fny_fonar_e_3.html&from=20000815&to=20000816&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&limit=3",
+    "kind": "one exact replacement URL/date-window query only",
+    "status": 200,
+    "response": [
+      [
+        "urlkey",
+        "timestamp",
+        "original",
+        "mimetype",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      [
+        "com,yahoo,biz)/bw/000815/ny_fonar_e_3.html",
+        "20000815203823",
+        "http://biz.yahoo.com:80/bw/000815/ny_fonar_e_3.html",
+        "text/html",
+        "200",
+        "RSE2BQRET76ZJKX6HBM3UUXVEN337AXY",
+        "3440"
+      ]
+    ],
+    "sha256": "9f877f380ef5c77b67263b63a2725f74a17abec96d0fc0982580c7bf9307a61e"
+  },
+  "replacement_replay_probe": {
+    "replay_url": "https://web.archive.org/web/20000815203823id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_3.html",
+    "capture_bound_utc": "2000-08-15T20:38:23Z",
+    "expected_cdx_digest": "RSE2BQRET76ZJKX6HBM3UUXVEN337AXY",
+    "http_status": 200,
+    "memento": "Tue, 15 Aug 2000 20:38:23 GMT",
+    "bytes": 7538,
+    "sha256": "1d8c167bddb3fb6c7829a53ea9ad9ede8067ee130ac6723fb6f4f86be6d65564",
+    "computed_sha1_base32": "RSE2BQRET76ZJKX6HBM3UUXVEN337AXY",
+    "digest_matches": true,
+    "title": "Yahoo - China Opens Door to FONAR",
+    "byline_epoch_comments": [
+      "966316440"
+    ],
+    "has_text_start": true,
+    "has_text_end": true,
+    "superseded_notice_present": false,
+    "limits": "Replacement bytes only shown public by later capture, not by earlier supersession notice; no first-public clock or definitive latest-version status established"
+  },
+  "body_comparison": {
+    "version_extractions": [
+      {
+        "url": "https://web.archive.org/web/20000815054733id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+        "payload_sha256": "037855ea806ff6a547ed96f6a38f9b1b96ecf8f16a76b4d49800281b59c9e821",
+        "body_html_sha256": "5cc6658a5f137e51dcdbd24a6d04ab23cd680201b16ec077742e552e49cc93f2",
+        "normalized_body_sha256": "716d4aa745a73f60c9236f32d5d2142137409bce32565bbe7d9224e4cb6ddbed",
+        "normalized_body_characters": 3023
+      },
+      {
+        "url": "https://web.archive.org/web/20000815203823id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_3.html",
+        "payload_sha256": "1d8c167bddb3fb6c7829a53ea9ad9ede8067ee130ac6723fb6f4f86be6d65564",
+        "body_html_sha256": "5cc6658a5f137e51dcdbd24a6d04ab23cd680201b16ec077742e552e49cc93f2",
+        "normalized_body_sha256": "716d4aa745a73f60c9236f32d5d2142137409bce32565bbe7d9224e4cb6ddbed",
+        "normalized_body_characters": 3023
+      }
+    ],
+    "normalization": "HTMLParser handle_data in TextStart/TextEnd segment; join and collapse whitespace; no semantic rewrite",
+    "normalized_bodies_equal": true,
+    "body_html_equal": true,
+    "limits": "Hash comparison of observed versions only; not a general extractor or proof of independent reporting/latest authoritative release. No body text retained."
+  },
+  "interpretation_after_comparison": "Use the earlier preserved body as evidence by its own05:47:33Z capture bound plus ingestion delay; matching later body does not backdate the later full-page wrapper or establish original first publication. Different full-page hashes/metadata remain separate versions, with one duplicate content body."
+}

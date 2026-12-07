@@ -1,6 +1,6 @@
 # Source catalog and qualification
 
-The main index has 246 source candidates, categories and access tools. The separate individual_sources.csv contains 25 author/institutional research candidates. These are discovery and selection records, not acquired corpora or an exhaustive inventory. Inspection status and access/rights status are separate fields. Paid sources remain gap candidates; credible free and openly licensed sources have priority.
+The main index catalogs sources, categories and access routes. The separate individual_sources.csv records author/institutional candidates. Current counts are generated in [PROJECT_STATUS.json](../07_research/PROJECT_STATUS.json). These are discovery and selection records, not acquired corpora or an exhaustive inventory. Inspection status and access/rights status are separate fields. Paid sources remain gap candidates; credible free and openly licensed sources have priority.
 
 Read free_first_source_policy.md, free_archive_access_plan.md and news_and_social_sources.md for access decisions. Read data_design.md for schemas and point-in-time rules; worker_specs contains source-family instructions for later smaller-model execution. No bulk data has been acquired.
 

@@ -102,3 +102,13 @@ The code findings now inspect the public S145 R bundle at an exact SHA256. This 
 ## Actual same-day BLS version leads
 
 The official archive index identifies `empsit.nr0.htm` as the rolling current-publication URL. Two bounded exact release-window queries/replays now validate October6 and November3,2023 captures with matching CDX payload digests and Memento GMT times. Date-specific archive paths alone returned no same-day records. Worker10 records exact versions/hashes and a finite two-event development handoff. No price outcomes, forecasts, training labels or full monthly archive were acquired.
+
+## Optional longer-horizon forecast reference: Livingston (S256)
+
+The official [landing page](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/livingston-survey) links documentation, release-date and historical data files plus errata. Median/release-date workbook HEAD checks succeeded; no workbook body was downloaded. Use saved routes in livingston_survey_2026-12-06.json, rediscover current links and pin the actual downloaded bytes in any later assigned job. This is an optional longer-horizon reference, not another active pilot or a substitute for pre-payroll consensus.
+
+Preserve survey date, public release date/clock, questionnaire base, target endpoint, respondent/aggregate type, index identity/base and file correction version. Current SPIF begins December1990; do not splice the separately discontinued1952-June1990 series into it without reconciling changing index definitions and scale. Period-end price-index forecasts are not SPY total-return forecasts. Quarantine sentinel/blank values using the exact file documentation. Inspect only the required variable/horizons and a few chosen original release comparisons before any full-history transformation.
+
+Keep mean, median, individual forecasts, growth-of-summary and dispersion distinct. The newsletter changed from mean to median in June2000; errata document later changes to individuals and aggregates. Resolve original-publication versus corrected-current versions before dated replay. A month/year survey label does not imply public availability on its first day.
+
+Research interpretation: forecaster disagreement is not a calibrated distribution of the future outcome, a true probability label, or an options-implied distribution. Use it as a separately named benchmark/feature only after timing qualification. Do not turn each respondent into an independent market outcome, carry a survey into earlier dates, fabricate missing forecasts, infer trading edge or generate buy/sell gold from consensus. Report the much smaller number of release occasions and horizon overlap.
