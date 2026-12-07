@@ -47,7 +47,11 @@
       "availability_version_manifest_hash": null,
       "feature_schema_hash_by_arm": {},
       "cheap_parser_revision": null,
-      "all_input_and_outcome_exclusions_manifest": null
+      "all_input_and_outcome_exclusions_manifest": null,
+      "numerical_fit_manifests_by_arm": {},
+      "reference_baseline_fit_manifest_hash": null,
+      "feature_transformation_manifest_hash": null,
+      "numerical_prediction_transform_policy_hash": null
     },
     "data_role": "Assign concept supervision, dated evidence, past-only features or outcome labels explicitly; never concatenate stores"
   },

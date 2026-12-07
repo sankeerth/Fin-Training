@@ -52,7 +52,7 @@ For reliability planning, zero observed failures is not zero true error. Under a
 
 Implement the [four financial environment contracts](environment_contracts.md) as small frozen state/observation tests before historical engine integration. Initial success is correct terminal mechanics and recovery, not a profitable policy. Use independently authored versions for training versus promotion. Prevent policy tools from reading the answer store, outcome table or evaluator source.
 
-The continuous-score contract now has a [runnable quantile diagnostic](continuous_forecast_metrics.py) with an eight-method continuous test class and shared ledger/fixture regression tests. It pins symmetric quantile levels, median weighting, invalid/missing fallback and single-stratum units. Independently review the schema and cross-check an external reference package before operational use. A separate exploratory paired comparison now exists; its statistical qualification and economic replay remain pending.
+The continuous-score contract now has a [runnable quantile diagnostic](continuous_forecast_metrics.py) with continuous arithmetic tests and shared ledger/fixture regressions; current test count is in engineering_verification.json. It pins symmetric quantile levels, median weighting, invalid/missing fallback and single-stratum units. A pinned external scoringutils test fixture now agrees on three median-once WIS values. This is independently authored fixture/formula agreement, not an executed R-package comparison. Independently review the schema and cross-check the external runtime before operational use. A separate exploratory paired comparison now exists; its statistical qualification and economic replay remain pending.
 
 ## Concrete adjudication and sealing workflow
 

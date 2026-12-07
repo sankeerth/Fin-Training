@@ -18,6 +18,18 @@ class ContinuousDiagnostics(unittest.TestCase):
         centered = score_distribution({0.1: -0.1, 0.5: 0, 0.9: 0.1}, 0, (0.1, 0.5, 0.9))
         self.assertAlmostEqual(centered['wis'], float(Fraction(1, 75)))
 
+    def test_pinned_scoringutils_external_fixture(self):
+        # Independently authored abstract units, not financial-return outcomes.
+        # EpiForecasts/scoringutils ef0293c965bb05a0c263695b2e6c179b3a5929e3,
+        # tests/testthat/test-metrics-quantile.R lines 407-482, median counted once.
+        levels = (.1, .25, .5, .75, .9)
+        values = [(-1, 0, 1, 2, 3), (-2, 1, 2, 2, 4), (-2, 0, 3, 3, 4)]
+        expected = (Fraction(9, 25), Fraction(767, 50), Fraction(957, 50))
+        for observed, quantiles, target in zip((1, -15, 22), values, expected):
+            actual = score_distribution(dict(zip(levels, quantiles)), observed, levels)
+            self.assertAlmostEqual(actual['wis'], float(target))
+        # The upstream optional double-median convention differs: 0.3 vs 0.36.
+
     def test_wis_pinball_identity_affine_units_and_reflection(self):
         rng = random.Random(1947)
         levels = (0.05, 0.1, 0.5, 0.9, 0.95)

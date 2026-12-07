@@ -5,7 +5,7 @@
   "model_evaluated": false,
   "market_backtest_run": false,
   "unittest_command": "python3 -m unittest discover -s 04_evaluation -p 'test_*.py' -v",
-  "unittest_methods_passed": 29,
+  "unittest_methods_passed": 30,
   "known_answer_structured_control": {
     "passed": 28,
     "cases": 28,
@@ -45,7 +45,7 @@
     "04_evaluation/forecast_metrics.py": "90949fa80d48e5dc7a1dea4f9215c99be8caf07d4d6f362d45559f13571f9ac2",
     "04_evaluation/forecast_ledger.py": "4186b0c08f4510ba2ccce0a7ed3587456fb1f1095245f8a92ea24a03d5df9568",
     "04_evaluation/continuous_forecast_metrics.py": "e67e331065490abe337bcb84d182bc3177da9dd460e65f5aa282104de1267a4f",
-    "04_evaluation/test_continuous_forecast_metrics.py": "633f36b70634b68dbf1a9f8fa8d1850a806ca3c9464a47ef57a22ff5825db897",
+    "04_evaluation/test_continuous_forecast_metrics.py": "07eefe619bd74ec9851fccab60ca9c235fa1e12ee74d526db150b5ccbc6d40bd",
     "04_evaluation/test_forecast_ledger.py": "c5799a3d20a24dbefad1b4cce2284733b076d4af79e514fdf4d5feee3c5c23d1",
     "04_evaluation/test_starter.py": "de9759f00b7415aacf6cebab002711835d28a06b29b893d4c4d5a37d3c94f9d0",
     "04_evaluation/starter/score.py": "2d7949239a327ac384f5f02a55a69befacc3120a59ecd521e46fa2fd7a7472cb"
@@ -73,5 +73,18 @@
       "coverage_gate_passed": false
     },
     "interpretation": "A missing forecast still receives the registered fallback system score, but cannot erase an opportunity or pass the default standalone coverage gate. Candidate outcome/status overrides are rejected."
+  },
+  "external_reference_fixture": {
+    "source": "https://github.com/epiforecasts/scoringutils/blob/ef0293c965bb05a0c263695b2e6c179b3a5929e3/tests/testthat/test-metrics-quantile.R",
+    "source_file_sha256": "4053a841c83639eb9dc9a3b45cca5a72db258ecb6598e2a3379b0ee2b31ebb92",
+    "source_lines": "407-482; expected formula469-479",
+    "convention": "count_median_twice=false; two central intervals plus one median",
+    "expected_and_observed_wis": [
+      0.36,
+      15.34,
+      19.14
+    ],
+    "result": "all three abstract-unit fixtures agree to unittest floating tolerance",
+    "limits": "Upstream fixtures/formula manually transcribed; R package not executed. No financial target, model, statistical interval-coverage or trading validation."
   }
 }

@@ -1,0 +1,64 @@
+{
+  "repository": "https://github.com/AI4Finance-Foundation/FinGPT",
+  "revision": "791bac14167d301e9489d8ea4270c7452e5ff3ab",
+  "kind": "selected teacher/split/mask/collator static recheck only; no API/model/code execution",
+  "files": [
+    {
+      "path": "fingpt/FinGPT_Forecaster/prompt.py",
+      "sha256": "5e0c36d43a09969b78f059ff552b830f93fc23c603771a893211c23485a1cadc",
+      "bytes": 7788
+    },
+    {
+      "path": "fingpt/FinGPT_Forecaster/utils.py",
+      "sha256": "a65e549300653a8637002dc30c0dd00805ef8e11dffbd25c92087544c3ec72ae",
+      "bytes": 5685
+    },
+    {
+      "path": "fingpt/FinGPT_Forecaster/train_lora.py",
+      "sha256": "255b04f13063b7ecca6dfae99fcb8da3728fb80b3693fc79f1bc9e5e8f985563",
+      "bytes": 8174
+    }
+  ],
+  "findings": [
+    {
+      "file": "prompt.py",
+      "lines": [
+        17,
+        19,
+        20,
+        103,
+        104,
+        173,
+        180,
+        183
+      ],
+      "finding": "Live profile fields and generic leadership claims; observed outcome category is inserted into a request to construct its supporting analysis",
+      "project_decision": "Keep current profile out of historical inputs; accept only source-supported profile facts; do not present outcome-conditioned explanations as verified ex-ante reasoning"
+    },
+    {
+      "file": "utils.py",
+      "lines": [
+        38,
+        69,
+        70
+      ],
+      "finding": "Prompt label positions use pad token ID; no-test fallback shuffles an80/20split",
+      "project_decision": "Native assistant/tool-observation mask audit; source/event/time splits and no fallback from missing registration"
+    },
+    {
+      "file": "train_lora.py",
+      "lines": [
+        87,
+        90,
+        95,
+        96,
+        113,
+        175,
+        176
+      ],
+      "finding": "pad_token equals EOS; standard Seq2Seq collator is configured;50 raw evaluation examples selected; trust_remote_code enabled",
+      "project_decision": "Do not assume padding IDs are ignored; inspect actual causal-model labels/loss and raw evaluation subset versus full score; pin/review runtime code and disable unapproved external logging"
+    }
+  ],
+  "limits": "Selected static code paths only; no dependencies installed, data/API call, tokenizer/model execution, empirical training failure or published-return reproduction. Existing published experiments may use other conditions."
+}

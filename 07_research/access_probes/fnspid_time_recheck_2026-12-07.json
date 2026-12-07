@@ -1,0 +1,29 @@
+{
+  "source_id": "S046",
+  "repository": "https://github.com/Zdong104/FNSPID_Financial_News_Dataset",
+  "revision": "4054842ec476953b30ee874d4b7e8eea786a21fa",
+  "path": "data_processor/preprocess.py",
+  "sha256": "135c42e7c68bb7e46f1ac40a5dfe1e1383d449370c7a7120025ebb450b82df78",
+  "bytes": 2883,
+  "kind": "selected timestamp-conversion static recheck; no dataset or external code run",
+  "original_acceptance_controls": [
+    {
+      "original_example": "September 12, 2023 \u2014 06:15 pm EDT",
+      "expected_utc": "2023-09-12T22:15:00+00:00",
+      "observed_code_arithmetic_if_applied": "2023-09-12T14:15:00+00:00",
+      "early_by_hours": 8.0
+    },
+    {
+      "original_example": "Nov 14, 2023 7:35AM EST",
+      "expected_utc": "2023-11-14T12:35:00+00:00",
+      "observed_code_arithmetic_if_applied": "2023-11-14T02:35:00+00:00",
+      "early_by_hours": 10.0
+    }
+  ],
+  "findings": {
+    "lines8_42": "Explicit EDT/EST offsets are added with negative sign to naive local wall time and then labeled UTC; this moves in the wrong direction",
+    "lines35_42": "Date-only path assigns a midnight UTC-looking string instead of retaining date precision/unknown clock",
+    "lines60_65": "Inspected processing path applies converter then parses values utc=True"
+  },
+  "limits": "Only selected code and independent two-case arithmetic; no release records or external converter executed. Does not prove distributed rows were produced by this path or that all dataset clocks are wrong. Current GitHub/HF terms conflict not re-audited here."
+}
