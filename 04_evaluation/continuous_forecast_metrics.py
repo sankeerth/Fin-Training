@@ -106,7 +106,7 @@ def evaluate(opportunities, outcomes, predictions, levels=DEFAULT_LEVELS, min_co
         y = row['outcome']
         base_score = score_distribution(baseline, y, levels)
         model_score = score_distribution(prediction, y, levels) if error is None else None
-        item = {k: row[k] for k in ('forecast_id', 'event_id', 'session_key', 'prediction_present')}
+        item = {k: row[k] for k in ('forecast_id', 'event_id', 'session_key', 'forecast_at', 'target_at', 'prediction_present')}
         item.update(valid=error is None, invalid_reason=error,
                     baseline_loss=base_score['wis'], model_loss=model_score['wis'] if model_score else None,
                     system_with_fallback_loss=model_score['wis'] if model_score else base_score['wis'],

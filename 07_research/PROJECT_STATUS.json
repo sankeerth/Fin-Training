@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T06:35:52.005827+00:00",
+  "generated_at": "2026-12-07T07:07:46.956314+00:00",
   "counts": {
     "sources": 252,
     "books": 66,
-    "repositories": 115,
+    "repositories": 116,
     "methods": 83,
     "authors": 25,
     "evaluation_families": 34,
@@ -21,6 +21,7 @@
   "model_run": false,
   "training_run": false,
   "market_backtest_run": false,
+  "execution_status_scope": "Planning checkpoint: no execution registered here; this generator cannot detect outside runs. Update its execution source when run manifests are introduced.",
   "readiness": "Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending",
   "counts_mean": "Indexed records and development designs, not qualified corpora or demonstrated skill"
 }

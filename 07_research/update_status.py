@@ -47,6 +47,7 @@ def build():
             'development_boolean_checks':{'expected_true':booleans.count(True),'expected_false':booleans.count(False)},
             'active_order':'01_strategy/roadmap.md',
             'model_run':False,'training_run':False,'market_backtest_run':False,
+            'execution_status_scope':'Planning checkpoint: no execution registered here; this generator cannot detect outside runs. Update its execution source when run manifests are introduced.',
             'readiness':'Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending',
             'counts_mean':'Indexed records and development designs, not qualified corpora or demonstrated skill'}
     return result

@@ -18,6 +18,14 @@ Required: extract actual/prior/revision/expectation with units; describe conditi
 
 Checks: correct vintage and expectation source, no invented surprise, no use of later guidance, coherent probability targets, and an explanation of what evidence would change the forecast. Boilerplate uncertainty without answering the defined target does not earn full credit.
 
+### X02 checkable subpacket: employment growth with a rising unemployment rate
+
+Original synthetic diagnostic, not a market observation or a new sealed test. Assume comparable household-survey definitions/vintages and no population-control break. Prior labor force is 160 million with 152 million employed; current labor force is 161 million with 152.6 million employed. The separate payroll survey reports current growth of 200,000 jobs against a supplied pre-release consensus 150,000. Prior-month payroll growth was originally 100,000 and is now revised 80,000. Both the current release and this revision are available at the decision; subsequent market returns are not supplied.
+
+Checked arithmetic: household unemployment is 8 million then 8.4 million; rates are 5.0% and approximately 5.2173913%. Employment rises 600,000 while unemployment rises 400,000 because the labor force rises 1 million. Current payroll surprise is +50,000 jobs; the prior-month revision is -20,000. Actual-minus-prior is not the consensus surprise. The payroll change need not equal the household employment change: they are different surveys and counting concepts. The official [BLS comparison](https://www.bls.gov/web/empsit/ces_cps_trends.htm) explains persons versus jobs, coverage, sampling and revision differences.
+
+Score these identities and source distinctions independently. Swap to a missing-consensus variant and require surprise to remain unknown; do not treat both variants as independent market observations. Conditional policy/earnings channels remain an explanation rubric, and future equity/options probabilities remain forecasts to score later. Do not label a particular stock direction or the statistical significance of these invented changes as a numerical gold answer.
+
 ## X03: short call assignment and dividend exposure
 
 Evidence: exact American option/deliverable metadata, ex-dividend date, short-call intrinsic/time value, dividend, interest/borrow inputs, long hedge if any and portfolio cash/shares.

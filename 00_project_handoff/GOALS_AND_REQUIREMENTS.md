@@ -1,6 +1,6 @@
 # Goals and requirements for the financial specialist model
 
-Updated December 5, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
+Updated December 6, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
 
 ## The intended result
 
@@ -74,3 +74,10 @@ Hardware optimization, execution debugging, account size, drawdown budgets, fina
 The work is aligned when it advances a measured financial specialist toward useful US swing/options analysis, forecasting and decisions, while preserving an affordable path to implementation. It is misaligned if it becomes an endless list of datasets without adoption decisions, generic financial QA without the trading objective, historical profit claims without valid execution, or bulk processing that consumes the main assistant's effort without improving the strategy.
 
 The current staged approach is: credible evidence and eval contracts, a fair existing-model baseline, verified specialist training, measured refinements, realistic replay, then frozen forward paper testing. The [detailed handoff](RESEARCH_AND_TRAINING_SUMMARY.md) records its current state and remaining work.
+
+
+## Review-driven planning agreement
+
+The user authorized implementing the critique, self-checking the corrections and continuing useful source research. The ordered roadmap now prioritizes a bounded untuned forecasting comparison and an original applied-finance diagnostic before failure-targeted SFT. This changes the order of experiments, not the ambition to train a highly capable contemporary financial specialist. Chronological model controls are optional evaluation tools, not a requirement to restrict the final model to old knowledge. Broad source coverage remains indexed; targeted qualification now takes priority over more undirected catalog entries.
+
+No independent expert panel, accepted historical market ledger, measured training fit or final statistical threshold is assumed to exist. Discretionary labels and advanced training branches remain gated. Keep only the latest project ZIP and refresh it at coherent committed checkpoints.

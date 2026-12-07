@@ -1,0 +1,102 @@
+{
+  "requested_at_utc": "2026-12-07T06:49:16.192400+00:00",
+  "repository_revision": "3d87f0a8140d6517619d56ad9014f7f6c68abdcb",
+  "url": "https://raw.githubusercontent.com/FelixDrinkall/financial-news-dataset/3d87f0a8140d6517619d56ad9014f7f6c68abdcb/data/2017_processed.json.xz",
+  "scope": "At most64KiB compressed prefix and300KB decoded prefix; at most one complete record schema; no full corpus or article text retained",
+  "http_status": 206,
+  "content_range": "bytes 0-65535/640040",
+  "compressed_prefix_bytes": 65536,
+  "compressed_prefix_sha256": "14cd21541a8f0e56e35c597298e809438a3dd27f31519ce25f924ff8a08ba5aa",
+  "decoded_prefix_chars": 300000,
+  "container_prefix_type": "[",
+  "record_keys": [
+    "authors",
+    "date_download",
+    "date_modify",
+    "date_publish",
+    "description",
+    "filename",
+    "image_url",
+    "language",
+    "localpath",
+    "maintext",
+    "source_domain",
+    "title",
+    "title_page",
+    "title_rss",
+    "url",
+    "mentioned_companies",
+    "related_companies",
+    "industries",
+    "named_entities",
+    "prev_day_price_AAPL",
+    "next_day_price_AAPL",
+    "curr_day_price_AAPL",
+    "sentiment",
+    "emotion",
+    "news_outlet"
+  ],
+  "field_types": {
+    "authors": "list",
+    "date_download": "str",
+    "date_modify": "NoneType",
+    "date_publish": "str",
+    "description": "str",
+    "filename": "str",
+    "image_url": "str",
+    "language": "str",
+    "localpath": "NoneType",
+    "maintext": "str",
+    "source_domain": "str",
+    "title": "str",
+    "title_page": "NoneType",
+    "title_rss": "NoneType",
+    "url": "str",
+    "mentioned_companies": "list",
+    "related_companies": "list",
+    "industries": "list",
+    "named_entities": "list",
+    "prev_day_price_AAPL": "float",
+    "next_day_price_AAPL": "float",
+    "curr_day_price_AAPL": "float",
+    "sentiment": "dict",
+    "emotion": "dict",
+    "news_outlet": "str"
+  },
+  "time_and_identity_fields": {
+    "date_download": "2017-05-12 10:05:07+00:00",
+    "date_modify": null,
+    "date_publish": "2017-05-01 14:04:36",
+    "image_url": "https://s.yimg.com/uu/api/res/1.2/AFKOwpsy8LfKezdupWg97w--/aD05NjM7dz0xMzY4O3NtPTE7YXBwaWQ9eXRhY2h5b24-/http://media.zenfs.com/en/homerun/feed_manager_auto_publish_494/aa54c562f9cff0a693e980e048c7a891",
+    "url": "https://finance.yahoo.com/news/leaked-photos-fitbits-new-headphones-troubled-smartwatch-140436483.html"
+  },
+  "nested_field_keys": {
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "emotion": [
+      "neutral",
+      "surprise",
+      "disgust",
+      "anger",
+      "sadness",
+      "joy",
+      "fear"
+    ]
+  },
+  "qualification_limits": [
+    "Only a compressed prefix was read; no full-file hash or completed XZ integrity check",
+    "One complete leading record is not representative coverage or a license audit",
+    "Publication timestamp lacks timezone; download field has UTC but is a dataset claim, not independent capture proof",
+    "Capture and publication claims are eleven calendar dates apart; do not infer exact elapsed time or original-version identity",
+    "Price enrichments and generated affect labels are not model-visible evidence or verified trade labels"
+  ],
+  "expected_complete_git_blob": {
+    "path": "data/2017_processed.json.xz",
+    "sha1_git_blob": "2933007e6c9e4583580e98625537b654a2360dc1",
+    "size": 640040,
+    "verified_against_complete_download": false
+  }
+}

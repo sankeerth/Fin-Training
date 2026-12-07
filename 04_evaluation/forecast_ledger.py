@@ -1,6 +1,6 @@
 """Evaluator-owned opportunity/outcome join. No market data or model calls."""
 from collections import Counter
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 import hashlib
 import json
 import math
@@ -83,8 +83,8 @@ def join(opportunities, outcomes, predictions, kind):
     Custodian labels/hashes document declared ownership; they cannot prove actual
     independence, provenance, complete input capture or absence of model memory.
     """
-    if opportunities.get('schema_version') != '1.0' or outcomes.get('schema_version') != '1.0':
-        raise ValueError('Ledger schema_version must be 1.0')
+    if opportunities.get('schema_version') != '1.1' or outcomes.get('schema_version') != '1.1':
+        raise ValueError('Ledger schema_version must be 1.1')
     ledger_id = opportunities.get('ledger_id')
     if not isinstance(ledger_id, str) or not ledger_id or outcomes.get('ledger_id') != ledger_id:
         raise ValueError('Opportunity and outcome ledger IDs must match')
@@ -132,7 +132,17 @@ def join(opportunities, outcomes, predictions, kind):
         if not isinstance(inputs, list) or not inputs:
             raise ValueError('Declare at least one input provenance record')
         for evidence in inputs:
-            if timestamp(evidence['first_available_at']) > decision:
+            bound = timestamp(evidence['available_no_later_than'])
+            first = evidence['first_available_at']
+            if first is not None and timestamp(first) > bound:
+                raise ValueError('First-availability clock cannot exceed the established availability bound')
+            delay = evidence['ingestion_delay_seconds']
+            if type(delay) is not int or delay < 0:
+                raise ValueError('Ingestion delay requires a nonnegative integer number of seconds')
+            usable = timestamp(evidence['usable_from'])
+            if usable != bound + timedelta(seconds=delay):
+                raise ValueError('usable_from must equal the evidence bound plus declared ingestion delay')
+            if usable > decision:
                 raise ValueError(f'{identifier}: input postdates decision')
             if not evidence.get('input_id') or not evidence.get('availability_basis'):
                 raise ValueError('Input requires ID and availability basis')

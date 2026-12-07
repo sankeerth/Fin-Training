@@ -1,4 +1,4 @@
-"""Binary proper-score diagnostics using independently owned ledgers (schema 1.0)."""
+"""Binary proper-score diagnostics using independently owned ledgers (schema 1.1)."""
 import argparse
 import json
 import math
@@ -22,7 +22,7 @@ def evaluate(opportunities, outcomes, predictions, min_coverage=1.0):
         y, p = row['outcome'], row.get('probability')
         valid = probability(p)
         base_loss = (baseline - y) ** 2
-        item = {k: row[k] for k in ('forecast_id', 'event_id', 'session_key', 'prediction_present')}
+        item = {k: row[k] for k in ('forecast_id', 'event_id', 'session_key', 'forecast_at', 'target_at', 'prediction_present')}
         item.update(valid=valid, invalid_reason=None if valid else
                     ('missing_prediction' if not row['prediction_present'] else 'invalid_probability'),
                     baseline_loss=base_loss, model_loss=(p-y)**2 if valid else None,

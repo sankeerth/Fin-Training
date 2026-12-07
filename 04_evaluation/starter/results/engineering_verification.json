@@ -5,7 +5,7 @@
   "model_evaluated": false,
   "market_backtest_run": false,
   "unittest_command": "python3 -m unittest discover -s 04_evaluation -p 'test_*.py' -v",
-  "unittest_methods_passed": 26,
+  "unittest_methods_passed": 28,
   "known_answer_structured_control": {
     "passed": 28,
     "cases": 28,
@@ -30,7 +30,9 @@
     "mature_outcome_marked_immature": "rejected",
     "equivalent_timezone_instant": "accepted",
     "timestamp_without_timezone": "rejected",
-    "curator_verdicts": "removed from reduced model packets; provenance store retained"
+    "curator_verdicts": "removed from reduced model packets; provenance store retained",
+    "sparse_monthly_block_units": "Actual label-window span checked in observed decision sessions; not a trading-session-horizon count",
+    "capture_plus_ingestion_delay": "Later usable_from is enforced; actual first-public clock can remain null"
   },
   "fixture_file_sha256": {
     "prompts.jsonl": "a2e2b09503f068508b9683a773029ee0c9b98d18bf63f6b8928efa4cab96e2a0",
@@ -38,13 +40,37 @@
     "answer_keys.jsonl": "d9ca0699c0deeb981b864987387f08424bc2e09e7a8a5cc7fa942c6af99248bd"
   },
   "code_file_sha256": {
-    "04_evaluation/compare_forecasts.py": "c0d2bdce77c224468316a985a6b0057a59c9e26ebed8ed8eaf69cd2995fc0910",
-    "04_evaluation/forecast_metrics.py": "51b3aa7acf02ba62c5ff9920cf0b034a93a5fe150b5abaeeeb6a736472254390",
-    "04_evaluation/forecast_ledger.py": "75bbd9c15b891a7aaf30b615d0f4bcc103b7597933a9030c716de8f4b2851f15",
-    "04_evaluation/continuous_forecast_metrics.py": "19b5a2edf66b1672f6cb72103d228945bf66b12d63af556d1a291f4e05e9684b",
+    "04_evaluation/compare_forecasts.py": "9d9ce08352f2d96f91eaf573106085c50aa589dc502200344799906849033cfa",
+    "04_evaluation/forecast_metrics.py": "90949fa80d48e5dc7a1dea4f9215c99be8caf07d4d6f362d45559f13571f9ac2",
+    "04_evaluation/forecast_ledger.py": "4186b0c08f4510ba2ccce0a7ed3587456fb1f1095245f8a92ea24a03d5df9568",
+    "04_evaluation/continuous_forecast_metrics.py": "e67e331065490abe337bcb84d182bc3177da9dd460e65f5aa282104de1267a4f",
     "04_evaluation/test_continuous_forecast_metrics.py": "633f36b70634b68dbf1a9f8fa8d1850a806ca3c9464a47ef57a22ff5825db897",
-    "04_evaluation/test_forecast_ledger.py": "03f4da7fec476a67c017ec5074c227b5602111a63bf235e53c15a440597ca20f",
+    "04_evaluation/test_forecast_ledger.py": "66c3e1babe35494a6f169c3fdecf1dd48b40ac44b70ae96c0e720e6f046af9ef",
     "04_evaluation/test_starter.py": "de9759f00b7415aacf6cebab002711835d28a06b29b893d4c4d5a37d3c94f9d0",
     "04_evaluation/starter/score.py": "2d7949239a327ac384f5f02a55a69befacc3120a59ecd521e46fa2fd7a7472cb"
+  },
+  "forecast_ledger_schema_version": "1.1",
+  "omission_control": {
+    "kind": "two invented binary outcomes; no model inference",
+    "legacy_observation": {
+      "source_commit": "fe5602e",
+      "full_skill": -1.0,
+      "loser_omitted_skill": 1.0,
+      "loser_marked_pending_skill": 1.0,
+      "reported_resolved_coverage_after_attack": 1.0,
+      "basis": "Independently reproduced at the beginning of this review turn; reviewer script was not supplied"
+    },
+    "current_full": {
+      "resolved_rows": 2,
+      "coverage": 1.0,
+      "fallback_system_skill": -1.0
+    },
+    "current_loser_omitted": {
+      "resolved_rows": 2,
+      "coverage": 0.5,
+      "fallback_system_skill": 0.5,
+      "coverage_gate_passed": false
+    },
+    "interpretation": "A missing forecast still receives the registered fallback system score, but cannot erase an opportunity or pass the default standalone coverage gate. Candidate outcome/status overrides are rejected."
   }
 }

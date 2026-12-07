@@ -5,6 +5,7 @@ import unittest
 import subprocess
 import sys
 import tempfile
+from datetime import datetime, timedelta
 from pathlib import Path
 from forecast_ledger import join, unique_object
 from forecast_metrics import evaluate
@@ -16,9 +17,9 @@ def fixtures(kind='binary', n=2):
     contract = dict(kind=kind, target_definition_id='invented_one_session_v1', units='binary' if kind=='binary' else 'simple_return',
                     horizon_sessions=1, price_basis='synthetic_close_no_actions', calendar_id='invented_sessions',
                     lower_bound=0 if kind=='binary' else -1, upper_bound=1 if kind=='binary' else None)
-    opportunities = dict(schema_version='1.0', ledger_id='synthetic-only', custodian='opportunity-role',
+    opportunities = dict(schema_version='1.1', ledger_id='synthetic-only', custodian='opportunity-role',
                          frozen_at='2025-12-01T00:00:00Z', evaluation_mode='prospective', target_contract=contract, records=[])
-    outcomes = dict(schema_version='1.0', ledger_id='synthetic-only', custodian='outcome-role',
+    outcomes = dict(schema_version='1.1', ledger_id='synthetic-only', custodian='outcome-role',
                     as_of='2026-03-01T00:00:00Z', records=[])
     predictions = []
     for i in range(n):
@@ -28,6 +29,8 @@ def fixtures(kind='binary', n=2):
             session_key=f'2026-01-{day:02}', forecast_at=f'2026-01-{day:02}T20:00:00Z',
             target_at=f'2026-01-{day+1:02}T20:00:00Z', mature_at=f'2026-01-{day+1:02}T21:00:00Z',
             inputs=[dict(input_id='synthetic-input', first_available_at='2025-12-01T00:00:00Z',
+                         available_no_later_than='2025-12-01T00:00:00Z',
+                         ingestion_delay_seconds=0, usable_from='2025-12-01T00:00:00Z',
                          content_sha256='0'*64, availability_basis='invented test assertion')],
             **({'baseline_probability':.5} if kind=='binary' else {'baseline_quantiles':{'0.1':-.2,'0.5':0,'0.9':.2}})))
         outcomes['records'].append(dict(forecast_id=identifier, status='resolved', outcome=1 if i%2==0 else 0,
@@ -83,6 +86,18 @@ class IndependentLedgerTests(unittest.TestCase):
         o,y,p=fixtures();o['records'][0]['inputs'][0]['first_available_at']='2026-02-01T00:00:00Z'
         with self.assertRaises(ValueError):evaluate(o,y,p)
         o,y,p=fixtures();o['frozen_at']='2026-02-01T00:00:00Z'
+        with self.assertRaises(ValueError):evaluate(o,y,p)
+
+    def test_capture_bound_and_ingestion_delay_are_not_invented_first_publication(self):
+        o,y,p=fixtures()
+        evidence=o['records'][0]['inputs'][0]
+        evidence.update(first_available_at=None,available_no_later_than='2026-01-01T19:59:45Z',
+                        ingestion_delay_seconds=30,usable_from='2026-01-01T20:00:15Z',
+                        availability_basis='invented capture-only bound')
+        with self.assertRaises(ValueError):evaluate(o,y,p)
+        evidence.update(ingestion_delay_seconds=10,usable_from='2026-01-01T19:59:55Z')
+        self.assertTrue(evaluate(o,y,p)['coverage_gate_passed'])
+        evidence['usable_from']='2026-01-01T19:59:40Z'
         with self.assertRaises(ValueError):evaluate(o,y,p)
 
     def test_invalid_probability_and_fallback_label(self):
@@ -152,6 +167,27 @@ class IndependentLedgerTests(unittest.TestCase):
                 report=json.loads(result.stdout)
                 self.assertEqual(report['resolved_rows'],2)
                 self.assertTrue(report['coverage_gate_passed'])
+
+    def test_sparse_monthly_decisions_do_not_require_twenty_observation_blocks(self):
+        o,y,p=fixtures(n=6)
+        o['target_contract']['horizon_sessions']=20
+        o['target_contract']['calendar_id']='synthetic_weekdays_not_US_exchange'
+        y['as_of']='2026-08-01T00:00:00Z'
+        for i,row in enumerate(o['records']):
+            decision=datetime(2026,i+1,1,20)
+            while decision.weekday()>4:decision+=timedelta(days=1)
+            target=decision
+            for _ in range(20):
+                target+=timedelta(days=1)
+                while target.weekday()>4:target+=timedelta(days=1)
+            row.update(session_key=decision.date().isoformat(),forecast_at=decision.isoformat()+'Z',
+                       target_at=target.isoformat()+'Z',mature_at=(target+timedelta(hours=1)).isoformat()+'Z')
+            y['records'][i]['resolved_at']=row['mature_at']
+        a=evaluate(o,y,p);b=evaluate(o,y,p)
+        r=compare(a,b,2,.01,100)
+        self.assertLessEqual(r['max_observed_label_window_span_decision_sessions'],2)
+        self.assertEqual(r['block_decision_sessions'],2)
+        with self.assertRaises(ValueError):compare(a,b,1,.01,100)
 
 
 if __name__=='__main__':

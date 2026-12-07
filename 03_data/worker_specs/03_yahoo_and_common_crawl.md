@@ -80,3 +80,28 @@ Once archive identity/content are qualified, an older preserved version can cons
 Use worker 10's article-version schema, not a single published_at column. Preserve exact body/headline hashes, claimed publish/modify clocks and precision, capture, earliest demonstrated public availability, proof reference, syndication parent and declared ingestion delay. A capture only proves its own version no earlier than capture. A wire original and a Yahoo copy are separate versions. Neither a headline-only fallback nor a next-day delay repairs unknown silent edits.
 
 Return counts by source/year/horizon at every qualification stage, including timestamp failures and decision-ineligible records. Material that fails dated replay can remain concept/reference text under its conditions, with that route explicitly recorded. Do not equate a large corpus row count with historically usable forecast inputs.
+
+
+## S044 actual-prefix qualification and safe field routing
+
+Pinned repository revision `3d87f0a8140d6517619d56ad9014f7f6c68abdcb` lists `data/2017_processed.json.xz` (640,040 bytes). A single HTTP 206 request inspected only its first 65,536 compressed bytes with a 300 KB decompression cap and parsed one complete leading record. No yearly corpus or article text was retained; the prefix hash is not a full-file/XZ integrity check. See felix_yahoo_prefix_2026-12-06.json.
+
+The inspected record contains article metadata/body, company/entity enrichments, current/previous/next-day AAPL prices, and generated sentiment/emotion dictionaries. Use an explicit input allowlist, not merely a next_day blacklist. Candidate article evidence fields are authors, title, description, maintext, source_domain, news_outlet and original URL, with provenance timestamps preserved separately. Exclude every precomputed price/return/outcome enrichment from model-visible text; obtain admissible prices from the independently qualified market store. Keep generated sentiment/emotion/entity fields as producer-tagged optional annotations, not expert financial labels or true future direction. Audit the original publisher and entity relevance rather than assuming every Yahoo-hosted item is a relevant issuer event.
+
+The first record's claimed publication is2017-05-01 14:04:36 without a timezone; its claimed download is2017-05-12 10:05:07+00:00, with modification unknown. Do not default the naive clock to UTC or infer the downloaded body equals the original release. The download field is itself a dataset assertion, not independent archived-byte evidence. Seek an original/capture/version corroboration; otherwise route the material to concept/extraction development with limitations, not a clean May1 historical forecast. An independently verified later capture may support a later availability bound for that version, without backdating it.
+
+A future approved small pilot must report topic/entity quality, text completeness, timestamp precision, version corroboration and allowed-use status separately. Restore neither missing dates nor original bodies with a language model. Cleaning cannot manufacture provenance.
+
+
+## Wayback integrity follow-through: one actual capture-bound example
+
+The exact 2000 FONAR/Business Wire Yahoo replay now has a computed SHA1-base32 matching the CDX payload digest `HKTOEGP4J4MDJZHX3XTWJGPBGIBQCN4Z`. Replay is7,704 bytes with the previously recorded SHA256; the HTML end marker is present. This verifies replay payload identity against the archive index, not original first-public timing, full editorial extraction or a retrieved original WARC record. The CDX length3,510 is not the uncompressed HTML-body length; do not reject the record solely because those sizes differ.
+
+For a later version packet, keep first_available_at null unless independently known, available_no_later_than at the verified capture bound `2000-08-15T05:47:33Z`, and usable_from derived by the declared ingestion delay. A decision before that bound cannot use this version on this evidence alone. Keep publisher attribution and capture IDs. Do not backdate the Yahoo copy to a guessed Business Wire original clock. No article body was persisted or accepted into training by this research check.
+
+
+### Later S044 pilot fetch contract, not a job executed here
+
+After source/usage approval, fetch only the pinned2017 object first: its recorded complete size is640,040bytes and Git blob SHA1 is `2933007e6c9e4583580e98625537b654a2360dc1`. Set a1MiB compressed ceiling and a separately declared decompression ceiling; stop on excess or unexpected content. Verify the complete Git object digest as SHA1 of `b"blob " + ascii(length) + b"\0" + file_bytes`, store an ordinary SHA256 too, and require successful full XZ integrity validation. The existing prefix check cannot supply those guarantees.
+
+Stream records rather than treating the large yearly arrays as chat input. Select at most25 candidate records for the first schema/version audit; preserve record ordinal, original filename, URL and text hash without assuming filename alone is unique. Keep rejected/unknown counts. Apply the field allowlist before a model sees any record; keep the original enriched row in a restricted provenance store. No financial judgment labels are automatically accepted. Qualify each later year's schema and date distribution separately; the much larger2021–2023 objects are not covered by a2017 schema observation. Never silently truncate an oversized article or “repair” a broken date/number with a model.

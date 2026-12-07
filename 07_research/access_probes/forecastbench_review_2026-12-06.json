@@ -1,0 +1,30 @@
+{
+  "revision": "6409c5adfd432ecc9da33699fe915a3e00ca1bd2",
+  "scope": "Selected static source sections; large leaderboard file prefix only; no execution",
+  "files": [
+    {
+      "path": "src/llm_forecaster/question_set.py",
+      "bytes_inspected": 1920,
+      "prefix_only": false,
+      "sha256_of_inspected_bytes": "7a01ef0f74b285e2d49b557ec09f6c7b3c578c2279ae11437525455bffd5d8be"
+    },
+    {
+      "path": "src/leaderboard/main.py",
+      "bytes_inspected": 100000,
+      "prefix_only": true,
+      "sha256_of_inspected_bytes": "dc2cc97b1ac13d4c5e60b7afa658af4d5b175af5700f315a891c4d69aa3c9c1b"
+    },
+    {
+      "path": "src/helpers/resolution.py",
+      "bytes_inspected": 2494,
+      "prefix_only": false,
+      "sha256_of_inspected_bytes": "979a2751acf7f51daba3f7257d3abe684cf09d7f960ac394537b96c9518fe3c5"
+    },
+    {
+      "path": "docs/kalshi-past-close-markets-2026-10-09.md",
+      "bytes_inspected": 10907,
+      "prefix_only": false,
+      "sha256_of_inspected_bytes": "216b4c82e9a525a60f83517ff30e404fa6355bc217354778712656a04208f32e"
+    }
+  ]
+}

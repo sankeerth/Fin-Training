@@ -1,0 +1,46 @@
+{
+  "repository": "zhanghuanyu0619/chrono-instruct-replication",
+  "revision": "fb17dbcf3631cf8d7064fe8a890da78449e04010",
+  "inspection": "Static selected data.py/train.py/config/README only; no code execution or full corpus",
+  "findings": [
+    {
+      "file": "src/chrono_instruct/data.py",
+      "lines": [
+        62,
+        87,
+        98
+      ],
+      "finding": "Label parser supports JSON and Python literals; keep_row admits missing confidence and equality-compatible Boolean labels. Our strict acceptance must require real integers label0/confidence10."
+    },
+    {
+      "file": "src/chrono_instruct/data.py",
+      "lines": [
+        146,
+        181,
+        195
+      ],
+      "finding": "Examples split before packing, preventing a single example crossing train/validation chunks; split remains random rather than source/event grouped. Cache key omits dataset revision and tokenizer/template identity."
+    },
+    {
+      "file": "src/chrono_instruct/data.py",
+      "lines": [
+        110,
+        163
+      ],
+      "finding": "load_dataset is unpinned. Packing can produce all-prompt blocks or response continuation without its full prompt; qualify all-ignored targets and effective context before reuse."
+    },
+    {
+      "file": "src/chrono_instruct/train.py",
+      "lines": [
+        24,
+        54
+      ],
+      "finding": "Selected loss path shifts causal targets and ignores masked prompt positions; validation aggregates summed loss by counted target tokens. No execution/reproduction."
+    },
+    {
+      "file": "configs/train.yaml",
+      "finding": "Reports intended647944-to425119 filtering; defaults to live dataset alias and enables external logging/publishing; not an authorized execution configuration."
+    }
+  ],
+  "limits": "Independent replication, not official original training code. Reported retained count and curve matching not independently reproduced; matching published loss is not proof of temporal purity or financial value."
+}

@@ -250,5 +250,185 @@
       }
     ],
     "scope": "First three preview rows; no full text retained, not representative or accepted training data"
+  },
+  "hosted_statistics": {
+    "requested_at_utc": "2026-12-07T06:38:33.822460+00:00",
+    "url": "https://datasets-server.huggingface.co/statistics?dataset=manelalab%2FChronoInstruct-SFT-v1&config=default&split=train",
+    "scope": "Precomputed hosted statistics only; no full dataset scan/download",
+    "http_status": 200,
+    "response_revision_headers": {
+      "x-revision": "e104f50dc8e477f60d8d5302e1f5b7c5821815ef"
+    },
+    "response_bytes": 605,
+    "response_sha256": "7bb47a662cd82fe08b0fed09f48fab40041418cdcb6dc87986cef51e3856b8bb",
+    "num_examples": 647944,
+    "partial": false,
+    "selected_statistics": [
+      {
+        "column_name": "label",
+        "column_type": "string_text",
+        "column_statistics": {
+          "nan_count": 0,
+          "nan_proportion": 0.0,
+          "min": 52,
+          "max": 344,
+          "mean": 59.93638,
+          "median": 56.0,
+          "std": 7.78691,
+          "histogram": {
+            "hist": [
+              633091,
+              14207,
+              549,
+              63,
+              24,
+              7,
+              0,
+              1,
+              0,
+              2
+            ],
+            "bin_edges": [
+              52,
+              82,
+              112,
+              142,
+              172,
+              202,
+              232,
+              262,
+              292,
+              322,
+              344
+            ]
+          }
+        }
+      },
+      {
+        "column_name": "source",
+        "column_type": "string_label",
+        "column_statistics": {
+          "nan_count": 0,
+          "nan_proportion": 0.0,
+          "no_label_count": 0,
+          "no_label_proportion": 0.0,
+          "n_unique": 3,
+          "frequencies": {
+            "Tulu-3 SFT mixture": 564232,
+            "GPT-3 self-generated": 82612,
+            "LLMs-from-scratch": 1100
+          }
+        }
+      }
+    ]
+  },
+  "classifier_rejection_counterexample_query": {
+    "requested_at_utc": "2026-12-07T06:39:00.715964+00:00",
+    "url": "https://datasets-server.huggingface.co/filter?dataset=manelalab%2FChronoInstruct-SFT-v1&config=default&split=train&where=%22label%22%3E%3D%27%7B%22label%22%3A+1%27+AND+%22label%22%3C%27%7B%22label%22%3A+2%27&offset=0&length=3",
+    "filter_semantics": "Lexical prefix range for one common JSON spelling of label1; not an exhaustive semantic JSON filter",
+    "scope": "At most three counterexample previews; no conversation text retained",
+    "error": "timeout: The read operation timed out"
+  },
+  "second_source_boundary_preview": {
+    "requested_at_utc": "2026-12-07T06:39:42.320653+00:00",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=manelalab%2FChronoInstruct-SFT-v1&config=default&split=train&offset=1100&length=5",
+    "scope": "Five previews near expected source boundary; no representative quality claim or conversation text retained",
+    "http_status": 200,
+    "x_revision": "e104f50dc8e477f60d8d5302e1f5b7c5821815ef",
+    "response_bytes": 2545,
+    "response_sha256": "b83b4d868d70b7cee18de752dbc19aa1af9b83a9d9fa6300b20df45e96fcf3e3",
+    "observations": [
+      {
+        "row_idx": 1100,
+        "source": "GPT-3 self-generated",
+        "classifier_label": {
+          "label": 0,
+          "confidence": 10,
+          "suspected_term": "none"
+        },
+        "conversation_sha256": "e93b73d1c6eda28d34a0111e803d2027c16fc7c5dcb1c29e14f2b7e7f622d4f6"
+      },
+      {
+        "row_idx": 1101,
+        "source": "GPT-3 self-generated",
+        "classifier_label": {
+          "label": 1,
+          "confidence": 10,
+          "suspected_term": "Paris Climate Agreement"
+        },
+        "conversation_sha256": "1629185caeb3f013be8b7d829036748c727b192a73c7e97a0f37da2326d34c01"
+      },
+      {
+        "row_idx": 1102,
+        "source": "GPT-3 self-generated",
+        "classifier_label": {
+          "label": 0,
+          "confidence": 10,
+          "suspected_term": "none"
+        },
+        "conversation_sha256": "e2560baf16a2107aa5f93235d1134e2c2de9f36d16c209dc4ea8173c6fa8ae90"
+      },
+      {
+        "row_idx": 1103,
+        "source": "GPT-3 self-generated",
+        "classifier_label": {
+          "label": 1,
+          "confidence": 10,
+          "suspected_term": "Stack Overflow"
+        },
+        "conversation_sha256": "8bbe95459afe6158ca777b844713dec0460a081dc5de5e78ceaffda3911ea5e8"
+      },
+      {
+        "row_idx": 1104,
+        "source": "GPT-3 self-generated",
+        "classifier_label": {
+          "label": 0,
+          "confidence": 10,
+          "suspected_term": "none"
+        },
+        "conversation_sha256": "e099db284bba44d05808710571c28cc12c4c7e7ae961584f8f20da6efcb840f6"
+      }
+    ]
+  },
+  "tulu_boundary_preview": {
+    "requested_at_utc": "2026-12-07T06:41:48.968861+00:00",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=manelalab%2FChronoInstruct-SFT-v1&config=default&split=train&offset=83712&length=2",
+    "scope": "Two targeted preview records at predicted Tulu boundary; original conversation text not retained",
+    "http_status": 200,
+    "x_revision": "e104f50dc8e477f60d8d5302e1f5b7c5821815ef",
+    "response_bytes": 6387,
+    "response_sha256": "8497fd9a1d00e85cccc76d7a2eefaf68af0da0269e79988b72b59bcde13a9188",
+    "observations": [
+      {
+        "row_idx": 83712,
+        "source": "Tulu-3 SFT mixture",
+        "label_parse_mode": "json",
+        "classifier_label": {
+          "label": 1,
+          "confidence": 7,
+          "suspected_term": "new makeup trend"
+        },
+        "conversation_sha256": "484023748b0a2e4ee857894909c5b3479fce82232f7e165dbdfe937651ff1e04"
+      },
+      {
+        "row_idx": 83713,
+        "source": "Tulu-3 SFT mixture",
+        "label_parse_mode": "json",
+        "classifier_label": {
+          "label": 1,
+          "confidence": 8,
+          "suspected_term": "dairy-free White Rabbit"
+        },
+        "conversation_sha256": "d61937f54351fa77167294bd8f3d0547c282a880ab0ba175bbec9d06af3da039"
+      }
+    ]
+  },
+  "non_v1_alias_check": {
+    "requested_at_utc": "2026-12-07T06:42:10.667190+00:00",
+    "url": "https://huggingface.co/api/datasets/manelalab/ChronoInstruct-SFT",
+    "http_status": 200,
+    "final_url": "https://huggingface.co/api/datasets/manelalab/ChronoInstruct-SFT-v1",
+    "resolved_id": "manelalab/ChronoInstruct-SFT-v1",
+    "revision": "e104f50dc8e477f60d8d5302e1f5b7c5821815ef"
   }
 }

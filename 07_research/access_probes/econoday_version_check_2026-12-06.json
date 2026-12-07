@@ -1,0 +1,10 @@
+{
+  "requested_at_utc": "2026-12-07T07:00:00.889713+00:00",
+  "original": "https://fidelity.econoday.com/byshoweventarticle?cust=fidelityFIPlus&fid=445897&lid=0&year=2010",
+  "query_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffidelity.econoday.com%2Fbyshoweventarticle%3Fcust%3DfidelityFIPlus%26fid%3D445897%26lid%3D0%26year%3D2010&matchType=exact&from=20100801&to=20100813&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+  "purpose": "Check whether the existing2010 consensus-example version has an observed pre-release capture; not an archive-wide search",
+  "cutoff": "2010-08-13T08:30:00-04:00",
+  "http_status": 200,
+  "returned_records": [],
+  "interpretation": "Only this exact URL/query and capture window tested; empty results do not establish absence of the article, older domains or all archived consensus"
+}

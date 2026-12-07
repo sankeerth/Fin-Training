@@ -4,6 +4,8 @@
 
 Train a grounded financial analyst and decision assistant, then test whether its contribution improves forecasting and trading. A model can learn correct mechanics without learning a profitable policy. Each capability below has its own training examples and evaluation; none is satisfied by fluent market commentary.
 
+The active diagnostic/training order is defined by the roadmap; the curriculum below is the long-term coverage map, not a requirement to train every capability before the first experiment.
+
 This is proposed curriculum version 1, informed by the repository and source survey on 2026-12-04. [FinDAP](https://github.com/SalesforceAIResearch/FinDap) offers a useful capability-to-data-to-evaluation design precedent. Our curriculum adds trading horizons, event timing, executable decisions and options lifecycle tasks specific to this project.
 
 ## Capability map

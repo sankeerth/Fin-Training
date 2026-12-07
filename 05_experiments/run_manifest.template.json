@@ -8,7 +8,14 @@
     "revision": null,
     "tokenizer_revision": null,
     "chat_template_hash": null,
-    "adapter_parent": null
+    "adapter_parent": null,
+    "timeline": {
+      "advertised_pretraining_cutoff": null,
+      "cutoff_evidence_reference": null,
+      "post_training_and_teacher_exposure": null,
+      "project_frozen_at": null,
+      "evaluation_claim": "unqualified until timeline/source audit; retrospective diagnostics by default"
+    }
   },
   "data": {
     "training_manifest_hash": null,
@@ -22,7 +29,22 @@
     "teacher_tokenizer_alignment": null,
     "source_event_template_group_manifest_hash": null,
     "label_maturity_rule": null,
-    "accepted_rejected_audit_manifest_hash": null
+    "accepted_rejected_audit_manifest_hash": null,
+    "forecast_ledger": {
+      "schema_version": "1.1",
+      "opportunity_ledger_hash": null,
+      "outcome_snapshot_hash": null,
+      "outcome_as_of": null,
+      "prediction_submission_hash": null,
+      "immutable_submission_log": null,
+      "opportunity_custodian": null,
+      "outcome_custodian": null,
+      "availability_version_manifest_hash": null,
+      "feature_schema_hash_by_arm": {},
+      "cheap_parser_revision": null,
+      "all_input_and_outcome_exclusions_manifest": null
+    },
+    "data_role": "Assign concept supervision, dated evidence, past-only features or outcome labels explicitly; never concatenate stores"
   },
   "objective": {
     "method": null,
@@ -63,13 +85,28 @@
       "block_length_and_sensitivity": null,
       "replications_and_seed": null,
       "independent_trial_count_and_sensitivity": null
+    },
+    "pilot_design": {
+      "primary_comparator": null,
+      "primary_target_and_metric": null,
+      "minimum_worthwhile_absolute_loss_reduction": null,
+      "minimum_resolved_coverage": 1.0,
+      "critical_error_threshold": null,
+      "development_power_report": null,
+      "block_length_in_observed_decision_sessions": null,
+      "label_window_overlap_report": null,
+      "stop_rule": null,
+      "mature_unresolved_and_censoring_policy": null,
+      "maximum_selection_attempts": null
     }
   },
   "inference": {
     "thinking_mode": null,
     "output_budget": null,
     "sampling_parameters": null,
-    "candidate_selection_policy": null
+    "candidate_selection_policy": null,
+    "effective_input_context_tokens": null,
+    "source_truncation_and_missing_feature_policy": null
   },
   "execution": {
     "code_revision": null,
@@ -80,7 +117,9 @@
     "hardware_notes": "deferred until execution",
     "attempt_registry_path": null,
     "teacher_and_reviewer_cost": null,
-    "tool_calls_and_failures": null
+    "tool_calls_and_failures": null,
+    "external_logging_enabled": false,
+    "checkpoint_publication_authorized": false
   },
   "results": {
     "raw_output_paths": [],

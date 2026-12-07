@@ -1,0 +1,7 @@
+{
+  "requested_at_utc": "2026-12-07T06:44:12.483369+00:00",
+  "url": "https://www.optionsdx.com/wp-content/uploads/2021/03/spy_sample-1.csv",
+  "method": "HEAD",
+  "scope": "Linked public sample only; no account or checkout",
+  "error": "HTTPError: HTTP Error 406: Not Acceptable"
+}

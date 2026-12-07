@@ -6,8 +6,22 @@
     "url": "https://web.archive.org/cdx/search/cdx?url=finance.yahoo.com%2F&matchType=exact&from=2000&to=2001&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=2",
     "http_status": 200,
     "records": [
-      {"timestamp": "20000229035611", "original": "http://finance.yahoo.com:80/", "statuscode": "200", "mimetype": "text/html", "digest": "WCNI62LOV4443KZBQATOKYJJADSKO25C", "length": "4577"},
-      {"timestamp": "20000229065902", "original": "http://finance.yahoo.com:80/?", "statuscode": "200", "mimetype": "text/html", "digest": "F3XZLMS5LUPCTCXYJA2PNPB2UVD6AG5Q", "length": "4574"}
+      {
+        "timestamp": "20000229035611",
+        "original": "http://finance.yahoo.com:80/",
+        "statuscode": "200",
+        "mimetype": "text/html",
+        "digest": "WCNI62LOV4443KZBQATOKYJJADSKO25C",
+        "length": "4577"
+      },
+      {
+        "timestamp": "20000229065902",
+        "original": "http://finance.yahoo.com:80/?",
+        "statuscode": "200",
+        "mimetype": "text/html",
+        "digest": "F3XZLMS5LUPCTCXYJA2PNPB2UVD6AG5Q",
+        "length": "4574"
+      }
     ]
   },
   "homepage_replay": {
@@ -33,7 +47,10 @@
     "matchType": "prefix",
     "capture_from": "2000",
     "capture_to": "2001",
-    "filters": ["statuscode:200", "mimetype:text/html"],
+    "filters": [
+      "statuscode:200",
+      "mimetype:text/html"
+    ],
     "collapse": "urlkey",
     "limit": 3,
     "result": "Read operation timed out under 20-second request timeout",
@@ -51,7 +68,10 @@
     "http_status": 200,
     "bounded_decoded_characters": 2810,
     "title": "Business Wire - Tuesday August 15, 2000",
-    "observed_relative_article_links": ["/bw/000815/ny_fonar_e_2.html", "/bw/000815/ca_travelm.html"],
+    "observed_relative_article_links": [
+      "/bw/000815/ny_fonar_e_2.html",
+      "/bw/000815/ca_travelm.html"
+    ],
     "body_persisted": false
   },
   "article_exact_cdx": {
@@ -70,13 +90,43 @@
     "title": "Yahoo - China Opens Door to FONAR",
     "business_wire_marker_present": true,
     "replay_response_sha256": "037855ea806ff6a547ed96f6a38f9b1b96ecf8f16a76b4d49800281b59c9e821",
-    "original_warc_digest_or_complete_article_independently_validated": false,
     "exact_original_publication_clock": "Not qualified",
-    "body_persisted": false
+    "body_persisted": false,
+    "cdx_payload_digest_verified": true,
+    "original_warc_record_retrieved": false,
+    "complete_article_editorial_text_independently_validated": false
   },
   "interpretation": {
-    "established": "A real pre-2008 Yahoo Finance navigation chain leads through a legacy host to one contemporaneously archived Business Wire article with a working bounded replay",
+    "established": "A real pre-2008 Yahoo Finance navigation chain leads through a legacy host to one contemporaneously archived Business Wire article with a working bounded replay; follow-up replay SHA1 matches the CDX payload digest for that exact capture",
     "not_established": "Complete Yahoo archive; all publisher/year coverage; exact first-release wording/time; rights for training; independence from other mirrored corpora",
     "next_step": "Stratified small metadata inventory of observed legacy hosts/path families; original provider attribution; no broad prefix retry loop or bulk replay"
+  },
+  "payload_digest_followup": {
+    "requested_at_utc": "2026-12-07T06:57:01.273962+00:00",
+    "cdx_url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fbiz.yahoo.com%3A80%2Fbw%2F000815%2Fny_fonar_e_2.html&matchType=exact&from=20000815&to=20000816&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=3",
+    "scope": "One already-observed article; at most3 exact metadata rows and50KB replay; no archive enumeration",
+    "records": [
+      {
+        "timestamp": "20000815054733",
+        "original": "http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+        "statuscode": "200",
+        "mimetype": "text/html",
+        "digest": "HKTOEGP4J4MDJZHX3XTWJGPBGIBQCN4Z",
+        "length": "3510"
+      }
+    ],
+    "replay_digest_check": {
+      "url": "https://web.archive.org/web/20000815054733id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+      "resolved_url": "https://web.archive.org/web/20000815054733id_/http://biz.yahoo.com:80/bw/000815/ny_fonar_e_2.html",
+      "bytes": 7704,
+      "sha256": "037855ea806ff6a547ed96f6a38f9b1b96ecf8f16a76b4d49800281b59c9e821",
+      "sha1_base32": "HKTOEGP4J4MDJZHX3XTWJGPBGIBQCN4Z",
+      "cdx_digest": "HKTOEGP4J4MDJZHX3XTWJGPBGIBQCN4Z",
+      "payload_digest_matches": true,
+      "html_end_marker_present": true,
+      "archive_original_content_type": null,
+      "first_public_clock": null,
+      "available_no_later_than": "2000-08-15T05:47:33Z"
+    }
   }
 }

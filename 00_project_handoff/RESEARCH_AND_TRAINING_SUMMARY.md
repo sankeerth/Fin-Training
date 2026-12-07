@@ -29,7 +29,7 @@ Current counts are generated in [PROJECT_STATUS.json](../07_research/PROJECT_STA
 | Worker handoffs | Ten bounded preparation specifications | `03_data/worker_specs/` |
 | Experiment hypotheses | 18 planned or conditional comparisons | `05_experiments/experiment_register.csv` |
 
-These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and 26 regression test methods across ledgers, continuous formulas and development fixtures. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
+These counts describe records and designs, not fully approved datasets or independently demonstrated skill. Scorer engineering checks have run, including known-answer controls, purposeful wrong-answer controls and 28 regression test methods across ledgers, continuous formulas and development fixtures. Small public access checks have also run, including two actual Dolt option rows and selected product-page states.
 
 No checkpoint has been downloaded, run through this evaluation suite, fine-tuned or trained. No market backtest or paper-account connection has run. No bulk corpus, full option-history file or large news shard has been acquired. There is no accepted production training corpus or performance-selected final backbone yet. Evaluation fixtures are development assets and must not become training examples.
 

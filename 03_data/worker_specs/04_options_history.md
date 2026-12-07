@@ -67,3 +67,8 @@ S160's free indicative feed is derived, and its trades are described as delayed 
 S161 aggregate put/call ratios support context only after category/exchange/publication checks. They do not identify whether every put was bought directionally or supply historical contract fills. S162's displayed options schema is OHLCV without bid/ask; stock preview and broad author counts are not option-file validation. Begin with provenance and tiny metadata before any large Parquet query.
 
 S163 is an unresolved landing-page lead: documentation/API routes were not established. It explicitly describes simulated minute option curves; never treat those as observed intraday quotes. S164's inspected capture prototype selects only two near expiries/narrow strikes, uses a SPY-derived center and loses provider quote times; it is not a swing/long-maturity corpus. S165/S166 are paid comparison leads only. No subscriptions, keys, accounts, API calls or bulk files were acquired.
+
+
+## Public-sample access update
+
+The current SPY product page still links `https://www.optionsdx.com/wp-content/uploads/2021/03/spy_sample-1.csv`. A single ordinary HEAD request returned 406; no sample rows, alternate-identity requests or checkout occurred. Preserve this as an access failure, not absence of data or a license finding. Exact zero-price product variants previously observed remain separate product-page evidence; no new file-level DTE/quote quality claim is justified.
