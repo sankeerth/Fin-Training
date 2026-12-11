@@ -20,7 +20,11 @@
       "artifact_identity_manifest_hash": null,
       "availability_claim_level": null,
       "events_after_qualified_artifact_bound_only": null
-    }
+    },
+    "native_chat_template_hash": null,
+    "effective_training_chat_template_hash": null,
+    "effective_inference_chat_template_hash": null,
+    "trainer_template_patch_manifest_hash": null
   },
   "data": {
     "training_manifest_hash": null,

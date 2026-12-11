@@ -1,0 +1,77 @@
+{
+  "inspected_on": "2026-12-11",
+  "publication_url": "https://secondorderalpha.substack.com",
+  "user_request": "Separate study of articles, analytical method, inputs, training and evaluations",
+  "inventory": {
+    "discovered_articles": 15,
+    "text_inspected": 8,
+    "charts_visually_inspected": 1,
+    "complete_archive_established": false
+  },
+  "access": {
+    "web_text": "Three earlier article bodies accessible through web search/open; newer requested URLs failed in web tool",
+    "direct_http": {
+      "archive_api": "403",
+      "feed": "403",
+      "about": "403"
+    },
+    "browser": "Normal publication page and article navigation worked after dismissing subscription invitations; no sign-in or subscription"
+  },
+  "chart_observation": {
+    "article": "https://secondorderalpha.substack.com/p/are-ai-stocks-bottoming-a-framework",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/2a4bfbbe-51c5-4a1c-8f5a-93223d7bf46d_3266x1918.png",
+    "observed": "SMH daily chart; TradingView branding; candles; three average curves; annotated zones",
+    "not_established": [
+      "Underlying market feed",
+      "Adjustment settings",
+      "Exact custom scripts",
+      "Historical first-public version"
+    ]
+  },
+  "primary_checks": [
+    {
+      "url": "https://www.bls.gov/news.release/empsit.htm",
+      "observed": "Current page displays December4,2026 November payroll change -6000; essentially unchanged",
+      "limit": "Rolling current page; no historical replay bound"
+    },
+    {
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
+      "observed": "November12,2026 announcement of resignation and November17 scheduled results",
+      "limit": "No archived pre-article availability witness; later return talks not independently checked"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "observed": "2026 October27-28 and December8-9 meetings",
+      "limit": "Present calendar consistency only"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/2026/10_sched.htm",
+      "observed": "September CPI scheduled October14 at08:30ET",
+      "limit": "Present calendar consistency only"
+    }
+  ],
+  "methods_read": [
+    "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
+    "https://www.cmegroup.com/articles/2023/understanding-the-cme-group-fedwatch-tool-methodology.html"
+  ],
+  "upstream_pages_inspected": [
+    "https://bluekurtic.com/",
+    "https://www.isabelnet.com/"
+  ],
+  "unresolved": [
+    "Full inventory",
+    "Exact indicator settings/custom formulas",
+    "Archive version bounds",
+    "Market data provenance",
+    "Historical consensus",
+    "Independent accuracy/edge audit",
+    "Training-use permission"
+  ],
+  "no_execution": [
+    "No article corpus retained",
+    "No market/backtest or model execution",
+    "No subscriptions or purchases",
+    "No external code run"
+  ],
+  "evidence_limit": "Observational record from returned page text and one browser image; not raw-response hash provenance or historical availability certification"
+}

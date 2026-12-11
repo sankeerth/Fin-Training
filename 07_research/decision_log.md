@@ -80,3 +80,12 @@ A targeted SEC-clock dependency justified S258 and one additional repository rec
 The B-arm design now explicitly allows one bounded development-selected lexical representation (dictionary/change features or train-fitted word/ngram TF-IDF) plus parsed numbers. This strengthens the cheap comparator without creating another primary arm. Every vectorizer/selector is fitted within temporal training splits; prior-text changes use only admissible previous versions. No estimator or package was run.
 
 The ordered runbook now names the proposed forecast design as registration-incomplete and distinguishes preliminary development work from the registered comparison gate. Optional source gaps remain local: SEC clock repair does not block BLS diagnostics, complete chain history does not block supplied-chain mechanics, and Yahoo completeness does not block a bounded competence test. Precision differences require materiality checks rather than automatic acceptance or endless perfect-data prerequisites.
+
+The first-SFT data gate now records effective template patches separately from native model formatting. The pinned Qwen config lacks generation markers; current TRL documentation supplies a supported automatic patch route, which still needs actual token/label inspection on the selected stack. An unpacked auditable first path is proposed; packing remains conditional. This is not model execution or a hardware-tuning task.
+
+
+## December11 — dedicated SecondOrderAlpha method study
+
+Confirmed request: create a separate subfolder, inspect the publication, identify analytical methods and source dependencies, and translate them into specialist training and backtests. Implemented in07_research/secondorderalpha. Eight text reviews and one chart inspection are evidence; fifteen discovered titles are not a complete archive. No imitation-to-edge claim or bulk acquisition. Proposed independent causal pattern specifications, structured SFT targets and separate evidence/pattern/forecast/economic evaluations remain conditional on the active roadmap.
+
+Clarification: S046 noncommercial research can be assessed under the narrower inspected HF CC BY-NC4.0 statement without first resolving commercial scope. This does not clear underlying publisher material or temporal quality.

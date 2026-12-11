@@ -1,6 +1,6 @@
 # Resume this project here
 
-Updated December 7, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
+Updated December 11, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
 
 ## Goal and working agreement
 
@@ -55,3 +55,7 @@ S258 now adds a pinned corrected SEC metadata/reference manifest and tiny audit-
 ## Immediate continuation
 
 Follow the runbook's two gates. Engineering corrections are implemented, but no accepted market ledger, development-derived effect/sample settings, independently adjudicated promotion set or training-readiness evidence exists. Worker 10 specifies dated input versions and outcome custody. The 24-task preparation menu is deferred and separate from the 28-case public starter. Research should now close specific pilot/source/measurement gaps rather than expand lists for their own sake. Retain unknowns and do not silently promote metadata, copied exercises or model agreement to verified supervision.
+
+## User-requested analyst-method study
+
+[SecondOrderAlpha](secondorderalpha/README.md) now has a separate study folder: eight inspected article texts, one chart, seven additional discovered titles, attributed/proposed inputs, training capabilities, four distinct evaluations and bounded preparation instructions. This is method discovery and task design, not author-performance verification or accepted supervision. Custom indicator definitions, exact data vendors and historical versions remain unresolved. The active roadmap is unchanged.

@@ -1,0 +1,13 @@
+{
+  "source_id": "S046",
+  "kind": "small rights/metadata alignment check for noncommercial research; no news rows fetched",
+  "github_revision": "4054842ec476953b30ee874d4b7e8eea786a21fa",
+  "github_readme_sha256": "8946c9f27793ee1dfa0e2ccd3d9148cc29f37109c02a51f43724f1403b9d9f8f",
+  "hf_revision": "bf9189c41527198897d1af3e17b1a0095279fc45",
+  "hf_card_data": null,
+  "gated": false,
+  "hf_metadata_sha256": "401cf17449b040aea4c6c2b1955b9c7d5da2b9d7776509067acfa96df0908825",
+  "github_readme_bytes": 4692,
+  "hf_readme_bytes": 2014,
+  "hf_readme_sha256": "95c5a68e266cefdb7b50d8b1a6f1cc9a2e3d1f49fcc760c886eb35992c7d0647"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/tokenizer_config.json",
+  "bytes": 9732,
+  "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "template_characters": 4168,
+  "native_generation_block_present": false,
+  "endgeneration_block_present": false,
+  "thinking_switch_present": true,
+  "tool_serialization_present": true,
+  "kind": "small tokenizer configuration inspection; no tokenizer/model execution or weight download",
+  "limits": "Native template only; a trainer can patch/replace it. No actual role masks, loss labels or packing isolation verified."
+}

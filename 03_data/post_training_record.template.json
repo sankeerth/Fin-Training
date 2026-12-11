@@ -55,7 +55,12 @@
     "tokenizer_revision": null,
     "chat_template_hash": null,
     "loss_mask_audit_ref": null,
-    "truncation_check_ref": null
+    "truncation_check_ref": null,
+    "native_chat_template_hash": null,
+    "effective_training_chat_template_hash": null,
+    "effective_inference_chat_template_hash": null,
+    "trainer_template_patch_manifest_hash": null,
+    "packing_episode_isolation_check_ref": null
   },
   "external_labels": {
     "outcome_table_ref": null,
