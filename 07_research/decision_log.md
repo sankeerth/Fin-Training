@@ -86,6 +86,9 @@ The first-SFT data gate now records effective template patches separately from n
 
 ## December11 — dedicated SecondOrderAlpha method study
 
-Confirmed request: create a separate subfolder, inspect the publication, identify analytical methods and source dependencies, and translate them into specialist training and backtests. Implemented in07_research/secondorderalpha. Eight text reviews and one chart inspection are evidence; fifteen discovered titles are not a complete archive. No imitation-to-edge claim or bulk acquisition. Proposed independent causal pattern specifications, structured SFT targets and separate evidence/pattern/forecast/economic evaluations remain conditional on the active roadmap.
+Confirmed request: create a separate subfolder, inspect the publication, identify analytical methods and source dependencies, and translate them into specialist training and backtests. Implemented in07_research/secondorderalpha. Sixteen text reviews and two chart inspections are evidence; these discovered posts are not a complete archive. No imitation-to-edge claim or bulk acquisition. Proposed independent causal pattern specifications, structured SFT targets and separate evidence/pattern/forecast/economic evaluations remain conditional on the active roadmap.
 
 Clarification: S046 noncommercial research can be assessed under the narrower inspected HF CC BY-NC4.0 statement without first resolving commercial scope. This does not clear underlying publisher material or temporal quality.
+
+
+December11 confirmed clarification: the SecondOrderAlpha-inspired analyst capability must be independently trainable as a standalone specialist with required general-market foundations, or additive to the broader specialist. Its [data package](secondorderalpha/data/README.md) declares reusable tasks, dependency manifests and a shared cross-route split registry; no corpus is accepted yet. Joint versus staged training remains a proposal, and shared records must not be duplicated or leak into sealed tests.

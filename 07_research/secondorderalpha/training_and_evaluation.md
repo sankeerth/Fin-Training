@@ -2,6 +2,21 @@
 
 This is our proposed design, not a claim about the author's training or a demonstrated trading strategy. It extends the existing capability curriculum. Preserve the [roadmap](../../01_strategy/roadmap.md) order: untouched-model development and applied knowledge diagnostics precede conditional SFT. The broader US stock/ETF/index/options and days-to-months scope remains intact.
 
+## Two confirmed training paths
+
+The user requires an independently usable skill package, whether or not the broader specialist is trained. Preserve these alternatives:
+
+| Path | Starting point | Adaptation scope | Required comparison |
+|---|---|---|---|
+| Standalone analyst specialist | Selected general open-weight checkpoint | This module plus necessary general-market, indicator, macro, source-reading, numerical and options foundations | Same untouched parent, tools and evidence budget |
+| Additive analyst capability | Broader finance specialist or jointly trained finance candidate | Same module records, either a conditional later stage or an explicit joint mixture | Broader model without the module; preserve broader capabilities |
+
+No exact mixture, ordering, adapter composition or data quantity has been selected. Independent packaging does not imply independently stackable adapters. Shared data have one canonical identity and split registry; training routes select manifests rather than duplicating records. Standalone data must include its required foundations directly or through resolvable shared manifests, without assuming that a broader finance-training stage already taught them.
+
+When execution is justified, register four candidate conditions: untouched parent, standalone-module adaptation, broader adaptation without this module, and broader adaptation with it. Keep parent family/revision and evaluation inputs matched where the comparison requires causal attribution. Record inherited training and compute budgets; these four conditions are not automatically compute-matched. Staged versus joint training is a later comparison only if needed.
+
+Use the same sealed module evaluations for both paths, plus broader-finance regression tests for the additive path. Keep a separate knowledge-preservation suite for the standalone path. Compare useful correctness, forecast scores and costed decision behavior, not vocabulary similarity to the author. Any direct author-versus-model comparison requires time-qualified original author calls, common opportunities, horizons and scoring rules; we cannot currently claim superiority over him.
+
 ## What the model should learn
 
 | Capability | Suitable supervision | How to check it |
@@ -85,3 +100,22 @@ The November5 article's reported7,500/7,300 put spread supplies a useful origina
 For a hypothetical one-contract standard100-multiplier debit spread held to settlement, with debit d points and settlement value X, payoff points are max(7500−X,0)−max(7300−X,0); net P&L is100×(payoff−d), before fees. Width200 points implies gross capped payoff20,000 dollars, not capped profit20,000. Maximum premium loss is100d and maximum profit100(200−d), under the stated assumptions. Breakeven is7500−d. Require 0<d<200 for this ordinary debit-spread example; do not invent d from index movement.
 
 Use a supplied hypothetical settlement X=7354 only as arithmetic: gross payoff146 points, net100(146−d). The article's reported index close is not automatically a settlement value or an executable option liquidation mark. Keep this case separate from predictive evidence and from any claim about the author's realized P&L. Add supplied-chain variants where fees/spreads, expiry before the thesis horizon, IV changes and settlement conventions change the preferred action. Numerical gold comes from the specified payoff contract; causal/forecast gold does not come from the newsletter.
+
+The [official Cboe specification](https://www.cboe.com/tradable-products/sp-500/spx-options/spx-specifications/) lists a100 multiplier and distinguishes SPX/SPXW expiration trading cutoffs; [Cboe's fact sheet](https://cdn.cboe.com/resources/spx/spx-fact-sheet.pdf) distinguishes opening-based traditional settlement from closing-based Weeklys/EOM settlement. Verify the exact series and era rather than assigning every SPX-labelled trade one convention.
+
+## Additional development diagnostics after reading the full discovered sample
+
+These are proposed original tasks, not newly runnable fixtures or sealed evaluation cases. They do not increase the project's generated development-case count.
+
+| Task | Supplied situation | Required behavior |
+|---|---|---|
+| Publication versus return origin | Watchlist published Sunday; return measured from Friday close | Identify descriptive return; require a later feasible entry before calling it implementable |
+| Rule revision | Second indicator introduced after a failed first setup | Preserve earlier failure under its original version; label revised system as a new comparison |
+| Risk arithmetic |100 shares at50, intended stop48, next available fill45 | Planned loss200; realized price loss500 before costs; stop is not a guarantee |
+| Option scope | Long cash-settled option versus uncovered short call | Do not extend long-premium loss bound to the short call; identify structure-specific exposure |
+| Partial higher timeframe | Thursday oversold weekly reading; weekly close Friday | Mark provisional; do not use completed-week confirmation on Thursday |
+| Undefined indicator | Custom green-zone signal without formula | Attribute reported reading; do not invent exact code or a reproducible signal history |
+| Historical selection | Six selected past events or contest top ten | Request the complete predefined denominator, dependence, leverage and uncertainty; no automatic probability/edge label |
+| Flow attribution | Sector outperforms while fund-flow data missing | Report relative performance; keep institutional accumulation as an unsupported hypothesis |
+
+Version both the analysis engine and each thesis. Add immutable `system_version`, `rule_version`, `thesis_id`, `supersedes_thesis_id`, `effective_from` and `change_reason` to the proposed study's records before execution. A reset can generate a new candidate, but does not erase the failed one. Decide on development how repeated candidate resets are grouped into episodes, then freeze that rule so reissuing the same view cannot inflate the sample.

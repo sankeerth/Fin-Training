@@ -38,6 +38,18 @@ Inspected December 11, 2026. Below are compact summaries, followed by our own pr
 
 ## Our reconstruction of the workflow
 
+Seven further analytical/administrative texts were subsequently read in the browser, bringing that sample to fifteen. Their additional findings:
+
+- [October25](https://secondorderalpha.substack.com/p/holding-the-fort-into-the-fed) describes a roughly100-name high-beta basket, but not a reproducible historical membership list. Its sector/basket denominators must not be silently generalized to the whole market.
+- [November1](https://secondorderalpha.substack.com/p/will-the-midterms-change-the-trend) gives a one-to-two-week reversal window for a weekly sell signal and a six-signal historical comparison. This suggests a finite event-definition test, not a well-estimated probability; the indicator itself remains unspecified.
+- [November7](https://secondorderalpha.substack.com/p/happy-diwali) emphasizes planning and patience, but its abbreviated stock/option risk language needs qualification. Stop distance is planned per-share risk, not maximum position loss through a gap. Premium-paid loss bounds fit certain long-option assumptions, not all short options or complex positions. Do not train those generalizations as universal rules.
+- [November22](https://secondorderalpha.substack.com/p/shopping-the-black-friday-sale) acknowledges broken support and resets the bottoming process. It also describes adding a second custom indicator. That modification must be versioned; later double confirmation cannot be retroactively used to improve earlier decisions.
+- [November24](https://secondorderalpha.substack.com/p/early-black-friday-deal) supplies an interim scenario update and credits a Finviz chart. Intraday, daily and weekly confirmation remain separate clocks.
+- [November26](https://secondorderalpha.substack.com/p/time-to-beat-the-s-and-p-500) defines a contest using a fixed entry deadline and November30-to-December31 price returns, allowing leveraged ETFs and short picks. This is useful measurement structure, but the sheet's actual locking/history was not audited. Top-ten results, correlated entries and differing leverage cannot establish strategy skill.
+- [December1](https://secondorderalpha.substack.com/p/goodbye-oracle-of-omaha) measures a Sunday watchlist from the preceding Friday close. That can describe the named stocks' performance; it cannot stand in for returns available after the Sunday publication. Its unrelated biographical claim was not independently audited and is not a training fact here.
+
+A subsequent Posts-tab lazy-load revealed the [January12 break notice](https://secondorderalpha.substack.com/p/taking-a-short-break), also read; it announces a pause and is not a forecast episode. The inventory now contains sixteen inspected posts. This covers every title in our discovered sample, not every possible article or archived version. Full historical values, news statements and all chart images have not been independently checked.
+
 This is an inference about a reproducible process, not access to the author's private workflow:
 
 1. Freeze the information available at a chosen review time. Separate data ending Friday from information arriving over the weekend.
@@ -68,3 +80,7 @@ These establish present-page agreement, not historical version availability or o
 ## Source attribution confidence
 
 Directly observed: named publisher/chart credits, explicit indicator names, and TradingView branding on one image. Inferred: consolidation into a weekly discretionary briefing. Unknown: exact feed contracts, full news sources, chart scripts/settings, historical consensus supplier, private screening code, completeness of trade records and verified performance. Do not describe our proposed sources as his vendors.
+
+A second visual check inspected the November5 custom weekly-indicator image. It shows an oscillator with colored threshold bands and historical markers; the visible layout label is truncated. No reproducible script identity, formula or parameters are exposed by that image. The current week is unfinished at the article date, consistent with the need to keep its reading provisional. Appearance does not establish whether the implementation repaints or uses future data; source/code or causal replay is needed for that audit.
+
+The risk-language qualifications above are supported by [SEC order-type guidance](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-14) on stop prices versus execution prices and [OIC risk guidance](https://www.optionseducation.org/optionsoverview/what-are-the-benefits-risks) distinguishing a holder's premium exposure from an uncovered call writer's unbounded potential loss. This is a reason to verify training examples, not a broad verdict on the author's entire practice.

@@ -3,9 +3,9 @@
   "publication_url": "https://secondorderalpha.substack.com",
   "user_request": "Separate study of articles, analytical method, inputs, training and evaluations",
   "inventory": {
-    "discovered_articles": 15,
-    "text_inspected": 8,
-    "charts_visually_inspected": 1,
+    "discovered_articles": 16,
+    "text_inspected": 16,
+    "charts_visually_inspected": 2,
     "complete_archive_established": false
   },
   "access": {
@@ -15,7 +15,8 @@
       "feed": "403",
       "about": "403"
     },
-    "browser": "Normal publication page and article navigation worked after dismissing subscription invitations; no sign-in or subscription"
+    "browser": "Normal publication page and article navigation worked after dismissing subscription invitations; no sign-in or subscription",
+    "cboe": "Initial /specifications/ path inaccessible; discovered /spx-specifications/ route accessible"
   },
   "chart_observation": {
     "article": "https://secondorderalpha.substack.com/p/are-ai-stocks-bottoming-a-framework",
@@ -52,11 +53,13 @@
   ],
   "methods_read": [
     "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
-    "https://www.cmegroup.com/articles/2023/understanding-the-cme-group-fedwatch-tool-methodology.html"
+    "https://www.cmegroup.com/articles/2023/understanding-the-cme-group-fedwatch-tool-methodology.html",
+    "https://www.cboe.com/tradable-products/sp-500/spx-options/spx-specifications/"
   ],
   "upstream_pages_inspected": [
     "https://bluekurtic.com/",
-    "https://www.isabelnet.com/"
+    "https://www.isabelnet.com/",
+    "https://finviz.com/"
   ],
   "unresolved": [
     "Full inventory",
@@ -73,5 +76,16 @@
     "No subscriptions or purchases",
     "No external code run"
   ],
-  "evidence_limit": "Observational record from returned page text and one browser image; not raw-response hash provenance or historical availability certification"
+  "evidence_limit": "Observational record from returned page text and one browser image; not raw-response hash provenance or historical availability certification",
+  "additional_chart_observation": {
+    "article": "https://secondorderalpha.substack.com/p/special-edition-a-historic-selloff",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/46bff336-de6e-49c5-9023-df3bdcd5e63d_3054x1922.png",
+    "observed": "Weekly SPX and custom oscillator with colored bands; layout label truncated; unfinished current week",
+    "limit": "No formula/script identity/parameters or repainting audit"
+  },
+  "inventory_navigation": "Posts tab and one downward lazy-load revealed October18/11 and January12 break notice; no exhaustive archive assertion",
+  "confirmed_training_routes": [
+    "standalone specialist with necessary general-market foundations",
+    "additive capability for broader financial specialist"
+  ]
 }

@@ -1,6 +1,6 @@
 # Goals and requirements for the financial specialist model
 
-Updated December 6, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
+Updated December 11, 2026. Workspace: `/Users/sy/Documents/Fin Training`.
 
 ## The intended result
 
@@ -81,3 +81,10 @@ The current staged approach is: credible evidence and eval contracts, a fair exi
 The user authorized implementing the critique, self-checking the corrections and continuing useful source research. The ordered roadmap now prioritizes a bounded untuned forecasting comparison and an original applied-finance diagnostic before failure-targeted SFT. This changes the order of experiments, not the ambition to train a highly capable contemporary financial specialist. Chronological model controls are optional evaluation tools, not a requirement to restrict the final model to old knowledge. Broad source coverage remains indexed; targeted qualification now takes priority over more undirected catalog entries.
 
 No independent expert panel, accepted historical market ledger, measured training fit or final statistical threshold is assumed to exist. Discretionary labels and advanced training branches remain gated. Keep only the latest project ZIP and refresh it at coherent committed checkpoints.
+
+
+## Confirmed independently trainable analyst capability — December11
+
+The SecondOrderAlpha-inspired capability has two valid destinations: a standalone specialist adapted from a general open-weight checkpoint using this module and necessary general-market foundations, or an additional capability of the broader financial specialist. Preserve both paths. The objective includes closely comparable analysis and potentially better independently measured forecasting/decision value, without overfitting. Standalone does not mean base training from scratch or one-author-only learning.
+
+Organize the [module data package](../07_research/secondorderalpha/data/README.md) with explicit dependencies, verified task records and common protected evaluations. Shared data have canonical IDs and one split registry across routes; no duplicated mixtures or test contamination. Data quality, as-of sources, out-of-sample evaluations and realistic backtests are requirements for both. Architecture, mixture, quantity and staged versus joint adaptation remain unresolved.
