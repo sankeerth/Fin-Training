@@ -78,7 +78,8 @@
     "causal_policy_results": "../reconstruction/replay_results.json",
     "cross_asset_transfer_prices": "../reconstruction/spy_transfer_sample.json",
     "cross_asset_transfer_results": "../reconstruction/spy_transfer_results.json",
-    "paired_diagnostic_scorer": "../reconstruction/score_diagnostic.py"
+    "paired_diagnostic_scorer": "../reconstruction/score_diagnostic.py",
+    "relative_strength_candidate_test": "../reconstruction/relative_strength_results.json"
   },
   "briefing_review_template": "briefing_review.template.json"
 }

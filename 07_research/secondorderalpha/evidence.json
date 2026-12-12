@@ -107,12 +107,13 @@
   "continuation": {
     "causal_replay": "reconstruction/replay_results.json",
     "paired_public_diagnostic": "reconstruction/diagnostic_inputs.jsonl",
-    "engineering_methods": 15,
+    "engineering_methods": 17,
     "later_R3_four_session_followup": "reconstruction/later_followup_results.json",
     "upstream_source_qualification": "S260 Ramp/FRED plus two actual dated ALFRED CSV responses",
     "model_inference_run": false,
     "training_run": false,
     "cross_asset_transfer": "SPY:483 rows,19 pivots,1 divergence cancelled before entry,0 trades; unchanged rule; same upstream/correlated asset",
-    "paired_report": "score_diagnostic.py adds fixed seven-pair denominator; all-true/all-false joint pair passes0"
+    "paired_report": "score_diagnostic.py adds fixed seven-pair denominator; all-true/all-false joint pair passes0",
+    "relative_strength_identification": "Four ratio-normalization candidates with SPY fail to match two displayed readings at four-decimal precision; no exact private-script identity"
   }
 }

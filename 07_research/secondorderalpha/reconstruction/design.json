@@ -55,5 +55,24 @@
     "sessions": 5,
     "selection_status": "Added after source retrieval for development follow-through; not preregistered forecasting performance",
     "execution_price_status": "Friday-close and next-open quote ratios reported separately; no fill guarantee"
+  },
+  "relative_strength_followup": {
+    "status": "Identification on already-read public chart targets after SPY acquisition; no held-out test or forecast parameter search",
+    "formula": "(SMH/SPY)/SMA_n(SMH/SPY)-1; report raw and100-times values",
+    "candidates": [
+      "52 daily observations",
+      "200 daily observations",
+      "252 daily observations",
+      "52 completed ISO weeks"
+    ],
+    "benchmark": "SPY is a proposed proxy, not verified author benchmark; no SPX substitution identity claim",
+    "targets": [
+      "2026-11-27",
+      "2026-12-04"
+    ],
+    "comparison": "Use existing exact same-session price rows, no interpolation; no candidate additions after residuals",
+    "limits": "Two values cannot identify arbitrary proprietary script; no return-based selection",
+    "display_rounding_tolerance": 5e-05,
+    "tolerance_note": "Four-decimal displayed readings imply half-last-digit tolerance; clarified after first run, no candidate/parameter changes"
   }
 }

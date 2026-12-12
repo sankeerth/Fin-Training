@@ -1,0 +1,90 @@
+{
+  "kind": "Public development settings identification, benchmark unverified",
+  "hashes": {
+    "relative_strength.py": "80c34a2e591b245df4aa99ca4409e56fa33ed0c69b580f490c286d5f39a09e0a",
+    "design.json": "0be0066f251e1f28107f624572e2db0707311207ca95df02d381d6ac8ae1a8a6",
+    "chart_targets.json": "7aec567a62e2073bb8bbb8f49968217db7a0541119af02b1bf46cb4d0ececa3a",
+    "smh_price_sample.json": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+    "spy_transfer_sample.json": "0e6103ac2301be9f9877d4a1f43a62635e5126417fab891dc2facf0d270a4f5a"
+  },
+  "results": [
+    {
+      "session": "2026-11-27",
+      "target": -0.1472,
+      "daily_rows": 478,
+      "completed_week_rows": 100,
+      "candidates": {
+        "daily_52": {
+          "raw": -0.14976887147328533,
+          "raw_residual": -0.002568871473285328,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -14.976887147328533,
+          "percent_residual": -14.829687147328533
+        },
+        "daily_200": {
+          "raw": -0.15364191515672532,
+          "raw_residual": -0.00644191515672532,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -15.364191515672532,
+          "percent_residual": -15.216991515672532
+        },
+        "daily_252": {
+          "raw": -0.11204387039048969,
+          "raw_residual": 0.03515612960951031,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -11.204387039048969,
+          "percent_residual": -11.05718703904897
+        },
+        "weekly_52": {
+          "raw": -0.11129299874627196,
+          "raw_residual": 0.03590700125372803,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -11.129299874627197,
+          "percent_residual": -10.982099874627197
+        }
+      }
+    },
+    {
+      "session": "2026-12-04",
+      "target": -0.1398,
+      "daily_rows": 483,
+      "completed_week_rows": 101,
+      "candidates": {
+        "daily_52": {
+          "raw": -0.13245555490312122,
+          "raw_residual": 0.007344445096878788,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -13.245555490312121,
+          "percent_residual": -13.105755490312122
+        },
+        "daily_200": {
+          "raw": -0.15261218720611258,
+          "raw_residual": -0.012812187206112574,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -15.261218720611257,
+          "percent_residual": -15.121418720611258
+        },
+        "daily_252": {
+          "raw": -0.11284075337619648,
+          "raw_residual": 0.02695924662380353,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -11.284075337619647,
+          "percent_residual": -11.144275337619648
+        },
+        "weekly_52": {
+          "raw": -0.1113840462639919,
+          "raw_residual": 0.02841595373600811,
+          "matches_four_decimal_display": false,
+          "percent_scaled": -11.13840462639919,
+          "percent_residual": -10.99860462639919
+        }
+      }
+    }
+  ],
+  "limits": [
+    "SPY benchmark not confirmed author input",
+    "Two snapshots and fixed candidates only",
+    "Repository price basis/upstream unresolved",
+    "No private-script identity or forecast skill established"
+  ]
+}
