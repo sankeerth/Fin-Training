@@ -4,6 +4,78 @@ This is our proposed design, not a claim about the author's training or a demons
 
 The subsequent [bounded reconstruction](reconstruction/README.md) now supplies actual indicator values and three separated development packets. Use them to diagnose temporal, arithmetic and condition-handling failures before choosing corrective SFT. Standard settings are supported by display matches; no model inference or training is implied. Both training routes share their development/contamination status.
 
+## Six-step delivery plan and remaining work
+
+This section records the six priorities discussed with the user and their current execution status. It is the module's action outline; the [project roadmap](../../01_strategy/roadmap.md) remains the authority for training and forecast-comparison gates. All six steps have remaining work. Prepared artifacts, engineering passes, accepted training data and demonstrated model improvement are different milestones. Both standalone and additive training routes use this plan and one shared split registry.
+
+| Step | Current status | Main remaining work | Evidence needed to advance |
+|---|---|---|---|
+|1. Measure the starting model |17-request job prepared; no model outputs | Execute pinned parent controls, review errors and check repeatability | Frozen responses, scored fields/pairs, reviewed briefings and a failure report |
+|2. Build complete analytical episodes |3 public reconstructed contexts; no accepted corpus | Time-qualified source chains, broader independent opportunity selection and verified targets | Accepted episode/source manifests, separated outcomes and split audit |
+|3. Expand beyond chart reconstruction |Curriculum and sources designed; coverage incomplete | Earnings/guidance, macro, rotation/breadth, volatility and options task development | Capability-to-source/task map with checked examples and explicit gaps |
+|4. Create harder protected evaluations |Public starter, module diagnostics and rubric exist; protected suite not executed | Unseen episode groups, realistic complex tasks, independent target custody and frozen scoring | Protected manifests, contamination controls, baselines and predeclared acceptance criteria |
+|5. Run targeted SFT and retest |Conditional proposal; no training | Choose measured correctable failures, accept corrective data, execute a learning-curve experiment | Fresh held-out improvement over frozen parent without material regressions |
+|6. Test forecasting and trading separately |Scorers and limited mechanical replay exist; no model forecast/edge result | Qualified forecast ledger, matched baselines, costed policies, options lifecycle and prospective testing | Separately reported forecast skill and economic evidence, including uncertainty/failures |
+
+### Step1 — measure the starting model
+
+**Already available:** `data/baseline_job.json`, `data/baseline_requests.jsonl`, pinned provisional Qwen3-4B/8B references,14 paired questions,3 richer briefings, structured/pair scoring and the unfilled claim-review form. The payload hides scoring IDs/family labels and uses a recorded shuffled order.
+
+**Remaining:** identify an available execution environment/checkpoint; verify weight identity and effective template/thinking mode; run fresh independent contexts at fixed budgets; retain raw outputs, parse failures and response hashes. Score the14 elementary questions separately from the3 briefings. Review material claims and identify repeatable errors rather than selecting one weak answer. If decoding is stochastic, register repetitions and group them by case. The prepared job has no external tools, so it measures supplied-evidence interpretation, not actual tool execution; a separately versioned tool-enabled diagnostic remains necessary.
+
+**Advance when:** we have an auditable baseline report naming errors that are correctable, already handled reliably, ambiguous or outside the supplied evidence. A failure on these public cases may motivate preparation; improvement needs fresh held-out evidence. No model-quality threshold can be claimed met before a model runs.
+
+### Step2 — build complete analytical episodes
+
+**Already available:** three linked SMH contexts with cutoff-only packets, separate arithmetic keys/outcomes, indicator reconstruction, failed/inactive/pending cases and limited later follow-through. These remain public development material, not an accepted corpus or a representative market sample.
+
+**Remaining:** define a reproducible calendar/universe selection rule before outcome-based selection; include ordinary periods as well as declines, bounces, continuations and ambiguous setups. Trace original source/version → availability → calculation → competing theses → activation/cancellation → update → outcome. Qualify price/action basis, article versions and relevant benchmark/membership. Preserve prior-thesis versions and never-activated cases. Build checkable labels, retain disagreement, and separate future labels from explanation-teacher inputs. Accept records through the canonical schema and assign episode/event/source groups across both training routes before generation.
+
+**Advance when:** a bounded batch has accepted source/episode manifests, reproducible numerical checks, appropriate claim verification and a cross-route split/duplication audit. Discretionary judgments require qualified adjudication or remain outside gold. Recovering every private indicator, every source or decades of archives is not a prerequisite for this batch.
+
+### Step3 — expand beyond chart reconstruction
+
+**Already available:** the broader project curriculum/source index and this module's task mapping, including source-vintage, macro, option mechanics and Ramp/Census comparability work. Catalog coverage is not executed task coverage.
+
+**Remaining:** prepare and diagnose original episodes for (a) issuer earnings and changes in guidance, (b) macro releases versus contemporaneous expectations and revisions, (c) sector rotation/breadth and benchmark-relative performance, (d) volatility/regime interpretation and (e) stock/no-trade/common-option alternatives. Add multi-timeframe and days-to-months tasks with completed-bar conventions. Preserve stock/ETF/index differences and option exercise/settlement. Map each task to required inputs and gaps; missing consensus, constituents or chains must stay explicit. Determine which errors need weights, retrieval, deterministic tools or a better numerical estimator.
+
+**Advance when:** each selected capability has checked task examples and a usable input contract, or an explicit deferred dependency. Prioritize demonstrated weaknesses and material data gaps; no requirement to concatenate the source catalog or recover the author's exact private implementation. This work can proceed alongside step1.
+
+### Step4 — create harder protected evaluations
+
+**Already available:** core evaluator contracts/tests, public development fixtures, paired counterfactual checks and an expert-briefing review rubric. None currently constitutes a completed protected expert test.
+
+**Remaining:** select fresh asset/date/event/source groups; keep linked article versions, crops, paraphrases and task variants together across all training routes. Construct longer evidence-integration tasks, conflicting sources, missing facts, changed guidance and prior-thesis updates. Separate deterministic field checks, claim review, calibrated forecasts and trading results. Register ordinary sufficient-evidence cases so blanket abstention cannot pass. Establish actual outcome custody/access boundaries, source/model timelines and any required adjudication. Choose primary metrics, critical-error/coverage criteria, minimum worthwhile effect, dependence-aware sample settings and stopping rules on development before final testing. Track every prompt/model/policy trial.
+
+**Advance when:** protected manifests and scoring rules are frozen before candidate selection, baseline results are available and target maturity/overlap rules are auditable. Public module examples and author analyses already inspected cannot be relabelled as sealed tests. Qualified older historical tests and prospective tests have different exposure strengths.
+
+### Step5 — run a small, failure-targeted SFT experiment
+
+**Already available:** proposed SFT-first strategy, canonical record/mask/verification contracts and standalone/additive comparisons. No corrective corpus, trained checkpoint or adaptation result exists.
+
+**Remaining:** select a failure demonstrated in step1; prepare and verify corrective records using steps2/3; preserve broader/tool knowledge; choose a small learning-curve design. At execution, measure resource fit and inspect actual prompt/assistant/tool loss masks and template behavior. Train one justified branch, freeze its artifact and compare with the unchanged parent using matched evidence/tools/inference budgets. Use validation for choices and fresh step4 groups for evaluation. Report critical errors, grounding, coverage, useful analysis and preservation separately; do not promote on training loss or writing style.
+
+**Advance when:** a repeatable capability gain survives fresh evaluation without material regressions. Mechanics/source SFT can be worthwhile even if a particular forecasting experiment fails. CPT, preferences, RL and distillation remain conditional later comparisons; a single future realization is not a gold forecast distribution or an ex-ante explanation.
+
+### Step6 — test forecasting and trading separately
+
+**Already available:** schema1.1 binary/quantile scoring, comparison tooling, causal replay controls and one independent fixed-rule SMH/SPY development experiment. That replay has one completed losing trade overall and no model decisions; it is not a model/author performance benchmark.
+
+**Remaining for forecasting:** qualify an independently selected opportunity/outcome ledger; lock target, horizons, clocks, price basis and maturity. Run numerical A, strong cheap-text B and frozen-model C under matched estimator/data/tuning budgets, with an adapted challenger later. Report proper scores, calibration, coverage, dependence and all missing/failed outputs. Set useful-effect/sample rules from development, not a generic hit-rate quota. Keep longer horizons and different targets separately registered.
+
+**Remaining for trading:** freeze the policy and feasible entry/exit times; qualify actions, costs, liquidity and exposures; compare with appropriate passive/simple/exposure-aware references. Retain inactive/cancelled/open positions and ambiguous intrabar outcomes. Options require contemporaneous all-leg quotes, contract IDs, exercise/settlement, deliverables and lifecycle evidence; underlying direction alone cannot establish option returns. Log a frozen system prospectively and let outcomes mature before making stronger claims. Broker-free forecast logging can precede any separately requested paper-account setup.
+
+**Advance when:** forecasting and economic results each meet their own predeclared criteria with adequate uncertainty evidence. Positive analysis scores alone cannot satisfy this gate, and one profitable run cannot establish durable edge.
+
+### Dependency order and immediate priorities
+
+1. Execute the prepared step1 diagnostic when a runnable checkpoint/environment is supplied; no new model installation is performed by this documentation update.
+2. In parallel, complete bounded step2/3 source/task preparation and define step4's protected grouping and scoring plan. These do not require downloading every source first.
+3. After measured failures and accepted corrective data, run step5 and evaluate on fresh groups. Define preservation checks before adaptation.
+4. Develop step6's qualified forecasting inputs/baselines in parallel; add the trained model only after its own readiness gate. Economic and options conclusions wait for their specific data.
+
+The immediate bottlenecks are measured parent-model behavior, accepted episode/corrective records and a protected evaluation population. Exact private scripts, complete Yahoo archives, long-history coverage and options chains remain important local gaps, but must not block unrelated verified mechanics/source tasks.
+
 ## Two confirmed training paths
 
 The user requires an independently usable skill package, whether or not the broader specialist is trained. Preserve these alternatives:

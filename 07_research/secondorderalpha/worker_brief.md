@@ -1,5 +1,7 @@
 # Bounded handoff for a later collection/preparation worker
 
+Use the [six-step status and remaining-work plan](training_and_evaluation.md#six-step-delivery-plan-and-remaining-work) as this module’s task outline. The project roadmap controls training gates. Prepared jobs are not executed results.
+
 No bulk execution is requested now. Read the folder README and the project's existing worker specs before implementing these jobs. Return evidence and missingness, not invented completeness.
 
 ## Reconstruction checkpoint and remaining priorities
@@ -40,7 +42,7 @@ Return separate input, feature, annotation and outcome manifests; claimed public
 
 Candidate subjects: credited seasonality chart, a reported macro-consensus number, and a corporate event. Trace publication→credited intermediary→original data/issuer. For each, report whether the original artifact, sample definition, original observation version and relevant availability time are available. For expectations, store the prior forecast snapshot; a realized official release does not contain analyst consensus by default.
 
-Bluekurtic and ISABELNET are discovery/attribution routes with selected public pages inspected. No full archive, downloadable raw panel or training permission has been qualified. Do not buy access to fill a decorative chart gap; reproduce the statistic from qualified data first where possible. Ramp is an attributed lead, not an inspected dataset. FT/WSJ headlines need original version and permitted access; subscription does not establish bulk rights.
+Bluekurtic and ISABELNET are discovery/attribution routes with selected public pages inspected. No full archive, downloadable raw panel or training permission has been qualified. Do not buy access to fill a decorative chart gap; reproduce the statistic from qualified data first where possible. Ramp methods and two bounded ALFRED snapshots have now been inspected; see S260 and the training plan. This does not qualify its full archive or original article inputs. FT/WSJ headlines need original version and permitted access; subscription does not establish bulk rights.
 
 ## Return package and stop rules
 

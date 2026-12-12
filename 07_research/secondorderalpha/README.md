@@ -9,7 +9,7 @@ Read:
 1. [Article review and analytical method](analysis_and_strategy.md): what was inspected, documented methods, inferred workflow, strengths and weaknesses.
 2. [Article inventory](article_index.csv): sixteen inspected posts, with access status. This is not a complete archive.
 3. [Inputs to track](source_tracking.csv): author-attributed sources versus our proposed replacements, field requirements and gaps.
-4. [Training and evaluation plan](training_and_evaluation.md): capabilities, examples, controls and backtest design.
+4. [Training and evaluation plan](training_and_evaluation.md#six-step-delivery-plan-and-remaining-work): six-step status/remaining-work checklist, capabilities, examples, controls and backtest design.
 5. [Small-worker handoff](worker_brief.md) and [evidence record](evidence.json): bounded next jobs, access failures and unresolved questions.
 6. [Independent data package](data/README.md) and [module manifest](data/module_manifest.json): reusable dataset boundaries, dependencies and standalone/additive comparisons. These specify future preparation; no training corpus exists yet.
 7. [Three-analysis reconstruction](reconstruction/README.md): actual SMH calculations, indicator-setting inference, condition audit, separate development packets/outcomes and limits.

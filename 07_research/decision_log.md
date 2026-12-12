@@ -119,3 +119,6 @@ December11 source-comparability follow-up: S261/T14 adds a public Census BTOS me
 
 
 December11 executable handoff preparation:17 supplied-evidence requests are prepared for the pinned provisional Qwen3-4B/8B parent controls, without calling/downloading a model. The factory excludes answer/outcome files, strips scoring IDs/family labels from model messages, shuffles request order and hashes source/payload/code. This closes an A/B-label shortcut found during self-review. Executor metadata IDs must stay outside model text and be attached after generation. Field and episode reports remain separate; no protected test, accepted corpus or model-performance claim.
+
+
+Six-step planning clarification: the user requested that the six proposed priorities be documented with remaining work. The existing analyst training plan now records per-step status, available artifacts, remaining tasks, advancement evidence and parallel dependencies. This is a planning update, not authorization to skip the baseline/data/held-out training gate. All six retain work; runnable parent diagnosis, accepted records and protected evaluations are the immediate dependencies.

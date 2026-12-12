@@ -58,6 +58,8 @@ Follow the runbook's two gates. Engineering corrections are implemented, but no 
 
 ## User-requested analyst-method study — current December11 checkpoint
 
+The [six-step delivery plan and remaining-work checklist](secondorderalpha/training_and_evaluation.md#six-step-delivery-plan-and-remaining-work) records status, existing artifacts, next work and evidence needed to advance each step. All six retain execution or qualification work; no end-to-end training-readiness claim.
+
 [SecondOrderAlpha study](secondorderalpha/README.md) covers16 inspected posts and4 chart images. The confirmed capability supports standalone adaptation of a general open-weight model with necessary foundations, or addition to the broader finance specialist. Both routes share canonical identities/split groups; no accepted corpus or composable adapters are claimed. The [training plan](secondorderalpha/training_and_evaluation.md) supplies a staged curriculum, separate analysis/forecast-supervision contracts, source jobs, claim-level briefing rubric and controlled comparisons. The active roadmap still governs conditional SFT.
 
 Executed development work:

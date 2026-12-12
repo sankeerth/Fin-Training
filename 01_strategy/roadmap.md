@@ -2,6 +2,8 @@
 
 Updated December 6, 2026 after external review. This is the active execution order. The source catalogs and conditional experiment register remain references, not a queue of mandatory jobs. No data preparation or model run is claimed complete.
 
+The analyst module’s [six-step delivery checklist](../07_research/secondorderalpha/training_and_evaluation.md#six-step-delivery-plan-and-remaining-work) maps its current artifacts, remaining tasks and exit evidence onto these gates. It does not authorize training before measured failures and accepted data.
+
 ## 1. Repair and lock the measurement harness — engineering implemented
 
 Use evaluator-owned opportunity and outcome ledgers, separate from candidate predictions. Run `python3 -m unittest discover -s 04_evaluation -p 'test_*.py'`. Preserve ledger hashes and all missing/invalid/censored counts. The new scorer interface deliberately rejects the earlier combined, candidate-controlled manifest. Review its [contract](../04_evaluation/forecast_evaluation_contract.md) and [ledger worker specification](../03_data/worker_specs/10_opportunity_ledger.md).
