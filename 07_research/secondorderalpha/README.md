@@ -2,6 +2,8 @@
 
 Started December 11, 2026 at the user's request. This folder studies the publication as a worked example of the analytical capabilities our specialist should acquire. It supplements [the active roadmap](../../01_strategy/roadmap.md); it does not replace its experiment order.
 
+**Independent review completed December 11:** read [the comprehensive review and prioritized action plan](REVIEW.md) before expanding the prepared diagnostic or relying on its results. All 50 original files were inspected; 47 existing tests pass and nine generated files reproduce. Independent arithmetic agrees, while adversarial checks expose input-schema, dependency-hash, reference-alignment and execution-boundary gaps. [Review evidence](review/audit_results.json) is separate from model scores. The reviewed implementation is preserved; fixes remain proposed.
+
 Confirmed scope: this capability must support **both standalone specialist training and addition to the broader financial specialist**. Standalone means adapting an existing open-weight model using this module and necessary general-market foundations; it does not mean training a base model from scratch or using only one author's posts. The desired capability closely follows this style of analysis and aims to improve on it where independent evaluations support that conclusion. Neither route is selected as the sole final architecture.
 
 Read:

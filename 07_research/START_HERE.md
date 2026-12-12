@@ -54,6 +54,8 @@ S258 now adds a pinned corrected SEC metadata/reference manifest and tiny audit-
 
 ## Immediate continuation
 
+The user-requested [complete SecondOrderAlpha module review](secondorderalpha/REVIEW.md) now includes all50 original files,47 passing existing tests,nine exact output rebuilds,independent arithmetic and adversarial probes. Read its prioritized findings before the next module baseline expansion: prompt-field allowlisting, imported-code hashes, R3 input/reference alignment, malformed-output accounting and broader diagnostic coverage. Original strategy/code behavior is preserved; recommendations are not completed fixes or model results.
+
 Follow the runbook's two gates. Engineering corrections are implemented, but no accepted market ledger, development-derived effect/sample settings, independently adjudicated promotion set or training-readiness evidence exists. Worker 10 specifies dated input versions and outcome custody. The 24-task preparation menu is deferred and separate from the 28-case public starter. Research should now close specific pilot/source/measurement gaps rather than expand lists for their own sake. Retain unknowns and do not silently promote metadata, copied exercises or model agreement to verified supervision.
 
 ## User-requested analyst-method study — current December11 checkpoint

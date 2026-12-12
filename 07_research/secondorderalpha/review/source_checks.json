@@ -1,0 +1,105 @@
+{
+  "review_date_local": "2026-12-11",
+  "timezone": "America/Los_Angeles",
+  "scope": "Targeted independent current-page and visual rechecks supporting REVIEW.md; not a fresh complete archive audit",
+  "historical_first_public_versions_established": false,
+  "new_market_data_panel_acquired": false,
+  "sources": [
+    {
+      "url": "https://secondorderalpha.substack.com/p/are-ai-stocks-bottoming-a-framework",
+      "method": "Normal browser navigation; relevant article sections inspected",
+      "observed": "SMH repair condition above524 and renewed weakness below473; Bluekurtic attribution; market-to-group framing",
+      "disposition": "Supports the R1 attributed condition reconstruction; current version only"
+    },
+    {
+      "url": "https://secondorderalpha.substack.com/p/sellers-are-getting-tired",
+      "method": "Web open failed; normal browser article was accessible without login; subscription invitation dismissed",
+      "observed": "Distinct aggressive and conservative divergence triggers; SMH discussion gives460–480 zone and cancellation below second-low candle; unspecified custom momentum count",
+      "disposition": "Supports attributed framework; ambiguous exact zone/high/pivot definition remains unresolved"
+    },
+    {
+      "url": "https://secondorderalpha.substack.com/p/healthy-pullback-or-something-bigger",
+      "method": "Web open failed; normal browser relevant sections inspected",
+      "observed": "Monday intervening-high claim; November25 low remains cancellation;437 recent low and375–400 support separate; Ramp discussion concerns spending and token prices",
+      "disposition": "Supports F03 missing prior reference and F08 metric-to-claim gap; does not independently verify all reported claims"
+    },
+    {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/2a4bfbbe-51c5-4a1c-8f5a-93223d7bf46d_3266x1918.png",
+      "method": "Browser image screenshot visually inspected",
+      "observed": "SMH daily OHLC499.93/500.27/473.26/486.75; displayed averages518.14/559.80/523.89; no visible RSI panel",
+      "disposition": "Confirms selected manual display targets; feed and adjustment identity not exposed"
+    },
+    {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/13e270e5-006a-40cf-b788-8f0417e1a53a_3260x1928.png",
+      "method": "Browser image screenshot visually inspected",
+      "observed": "Regular close440.06 and separate postmarket437.50; averages470.51/538.70/525.78; RSI41.09; relative-strength reading−0.1472",
+      "disposition": "Confirms selected manual display targets; hidden settings remain unknown"
+    },
+    {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/7203fbce-c4d5-4160-9a9d-5bf4970ab4bc_3260x1928.png",
+      "method": "Web open failed; browser image screenshot visually inspected",
+      "observed": "SMH daily close440.79; averages459.54/524.77/526.97; RSI42.71; relative-strength reading−0.1398",
+      "disposition": "Confirms number set and disclosed50/200 correction; no exact script identity"
+    },
+    {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/46bff336-de6e-49c5-9023-df3bdcd5e63d_3054x1922.png",
+      "method": "Browser image screenshot visually inspected",
+      "observed": "SPX weekly price and custom oscillator; colored zones; truncated layout name; latest week beginningNovember2",
+      "disposition": "Formula/settings unavailable; historical marker coordinates do not certify original availability or non-repainting"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/empsit.htm",
+      "method": "Web current-page open",
+      "observed": "December4,2026 release forNovember; payroll change−6000, described as essentially unchanged",
+      "disposition": "Current-page claim agreement; rolling URL does not establish archived original bytes"
+    },
+    {
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
+      "method": "Web current-page open",
+      "observed": "DatedNovember12,2026 transition announcement and scheduledNovember17 results",
+      "disposition": "Current issuer-page agreement for selected prior study claims; no broader event/return audit"
+    },
+    {
+      "url": "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
+      "method": "Web primary methodology open",
+      "observed": "Published RSI example uses14-period RMA of gains/losses on close changes",
+      "disposition": "Supports standard method family, not exact author settings or profitable interpretation"
+    },
+    {
+      "url": "https://www.cboe.com/tradable-products/sp-500/spx-options/spx-specifications/",
+      "method": "Web primary specification open",
+      "observed": "Multiplier100; distinct SPX/SPXW expiration trading cutoffs; displayed product snapshot as ofMarch19,2024",
+      "disposition": "Supports bounded mechanics checks; verify exact historical series and applicable specification"
+    },
+    {
+      "url": "https://ramp.com/data/ai-index",
+      "method": "Web primary methodology and tables open",
+      "observed": "Adoption, spend and token measures are distinct; current page coversNovember2026 plus token comparison weeks",
+      "disposition": "Current methodology context only; does not verify article-era spending/token-price values"
+    },
+    {
+      "url": "https://docs.ramp.com/llms-guides/ai-index.txt",
+      "method": "Web primary API-method documentation open",
+      "observed": "Separate adoption/spend/token metrics, period grains, cohorts, units and release_id; provisioned credentials required",
+      "disposition": "Confirms claim-to-metric and cohort distinctions; no API request or account created"
+    },
+    {
+      "url": "https://ir.theice.com/press/news-details/2024/NYSE-Group-Announces-2025-2026-and-2027-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "method": "Web primary calendar open",
+      "observed": "2025/2026 planned holidays and early-closing conventions match selected bounded calendar",
+      "disposition": "Supports expected regular-session dates; not an instrument-halt or source-quote audit"
+    },
+    {
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2024-87",
+      "method": "Web primary special closure notice open/find",
+      "observed": "January9,2025 closure for national day of mourning",
+      "disposition": "Confirms special closure included in483-session denominator"
+    }
+  ],
+  "limits": [
+    "Only selected material source claims were rechecked; all other source dispositions remain at their documented inspection depth",
+    "No source copyright, training-use or upstream market-data authority was newly certified",
+    "No complete article bodies or new chart-image dataset were saved by this review",
+    "Local numerical reproducibility is separate from historical first-public availability and source independence"
+  ]
+}
