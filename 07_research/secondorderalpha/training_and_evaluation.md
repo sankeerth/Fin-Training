@@ -1,5 +1,10 @@
 # Specialist training and evaluation derived from this study
 
+## Current review disposition — December12
+
+Read [review response](review/RESPONSE.md). All ten findings are accepted; implementation does not certify the unresolved source, competence or predictive gates. Strict prompt schemas, full replay dependencies, R3 prior evidence/condition keys, bounded calendar/type validation, a failure-preserving adapter runner, deterministic episode derivations and shared development split guards are implemented. The14 elementary questions remain smoke tests. Eight original integration prototypes cover materially broader work but need independent review and a separate safe/tool-enabled execution path; no model has answered them. Source-history qualification and actual protected custody remain open. The existing six-step plan remains the action outline; run parent diagnosis before choosing corrective SFT.
+
+
 This is our proposed design, not a claim about the author's training or a demonstrated trading strategy. It extends the existing capability curriculum. Preserve the [roadmap](../../01_strategy/roadmap.md) order: untouched-model development and applied knowledge diagnostics precede conditional SFT. The broader US stock/ETF/index/options and days-to-months scope remains intact.
 
 The subsequent [bounded reconstruction](reconstruction/README.md) now supplies actual indicator values and three separated development packets. Use them to diagnose temporal, arithmetic and condition-handling failures before choosing corrective SFT. Standard settings are supported by display matches; no model inference or training is implied. Both training routes share their development/contamination status.
@@ -165,7 +170,7 @@ For options, direction is only one input: expiration, strike, IV/skew, term stru
 
 ## Definition of a better system
 
-Better means fewer unsupported claims, correct temporal and numerical behavior, more useful calibrated forecasts and, separately, evidence of cost-aware decision value. Matching the author's wording or retrospective hit list is not the acceptance target. The present study supplies no trained model, scored forecasts or historical trading results.
+Better means fewer unsupported claims, correct temporal and numerical behavior, more useful calibrated forecasts and, separately, evidence of cost-aware decision value. Matching the author's wording or retrospective hit list is not the acceptance target. The present study supplies no trained model or scored forecasts. A bounded price-only mechanical replay has run; it is not the author’s full process or a qualified trading-edge result.
 
 ## Original mechanics diagnostic from the reported hedge
 
@@ -309,3 +314,9 @@ S261 is an **our-proposal cross-check**, not a newly attributed blogger input. [
 Worker preparation should preserve instrument/question version, sampled population, weighting/error definitions, reference period, release and exact-version availability before normalizing units. Retrieve one permissible current table and its corresponding method note first; retain old/new series separately. Do not backfill a missing original estimate using the new question, smooth away a definition break, interpret an expected-use question as actual use, or equate employee adoption with business adoption. Later instrument changes need their own review; the2025 note alone does not qualify every2026 release. A blocked endpoint is a local access gap, not evidence that the dataset requires payment or does not exist.
 
 An original applied-analysis prompt can present a purported adoption acceleration alongside the old/new method versions. A strong answer identifies the break, states which within-version comparisons remain meaningful, and asks for comparable evidence before assigning demand/earnings implications. It may still discuss a conditional industry thesis; it should not invent a corrected growth rate. This is a proposed episode task, not an added runnable fixture or a scored model result.
+
+
+The [claim-to-metric map](data/ramp_claim_metric_map.json) now explicitly leaves Ramp spending/token-price claims unresolved. Adoption revision snapshots support their own version exercise only. Current methods were rechecked December12; a direct article retry was inaccessible, so no missing original values or periods were inferred.
+
+
+As-of condition grading uses the packet-specific generated `development_keys.json`, not the later-outcome audit. R3 now supplies its inherited393.88 threshold explicitly. If a separately versioned variant omits prior evidence, the generated target is `not_supplied`; the reviewer must accept missing-evidence reasoning rather than require that number from prose or another request. The460–480 zone does not become a unique trigger, and no expiry is inferred when no expiry contract is supplied.

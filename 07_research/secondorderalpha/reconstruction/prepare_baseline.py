@@ -3,6 +3,7 @@ import hashlib
 import json
 import random
 from pathlib import Path
+from input_contract import project_elementary, project_episode, VERSION, strict_json
 
 HERE=Path(__file__).resolve().parent
 PROJECT=HERE.parents[2]
@@ -14,13 +15,12 @@ SYSTEM=('Analyze only the supplied evidence. Follow the requested output contrac
 
 
 def build():
-    inputs=[json.loads(line) for line in (HERE/'diagnostic_inputs.jsonl').read_text().splitlines() if line.strip()]
-    episodes=json.loads((HERE/'development_packets.json').read_text())
+    inputs=[strict_json(line) for line in (HERE/'diagnostic_inputs.jsonl').read_text().splitlines() if line.strip()]
+    episodes=strict_json((HERE/'development_packets.json').read_text())
     jobs=[]
     for item in inputs+episodes:
         elementary='response_contract' in item
-        visible=(dict(inputs=item['inputs'], question=item['question'], answer_fields=item['response_contract']['answer_fields'])
-                 if elementary else {k:v for k,v in item.items() if k!='case_id'})
+        visible=project_elementary(item) if elementary else project_episode(item)
         instruction=('Return one JSON object with answer and explanation. answer must contain the requested fields.'
                      if elementary else 'Return a concise analyst briefing addressing every supplied question. Keep observed state and conditional scenarios separate.')
         jobs.append(dict(case_id=item['case_id'],task_group='paired_fields' if elementary else 'episode_briefing',
@@ -46,7 +46,9 @@ def build():
                   preparation_code_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                   requests='baseline_requests.jsonl',requests_sha256=hashlib.sha256(payload.encode()).hexdigest(),
                   request_count=len(jobs),task_groups={'paired_fields':len(inputs),'episode_briefing':len(episodes)},
-                  source_hashes={name:hashlib.sha256((HERE/name).read_bytes()).hexdigest() for name in ('diagnostic_inputs.jsonl','development_packets.json')},
+                  input_schema_version=VERSION,
+                  source_hashes={name:hashlib.sha256((HERE/name).read_bytes()).hexdigest() for name in ('diagnostic_inputs.jsonl','development_packets.json','input_contract.py','market_contract.py')},
+                  attempt_policy='Exactly one attempt per request; failures retained; no answer-aware retry',
                   executor_must_record=['runner/library versions','weight file identities','effective template and thinking flag','precision/quantization','generation settings and output limits','raw output hash and parse status','tool/network boundary'],
                   submission='Executor attaches immutable case_id to model answer/explanation externally; split elementary response JSONL from separately reviewed briefings',
                   scoring='reconstruction/score_diagnostic.py for14 field questions; unfilled briefing_review.template.json for3 episodes',

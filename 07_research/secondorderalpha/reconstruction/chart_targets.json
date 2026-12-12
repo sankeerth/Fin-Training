@@ -16,7 +16,12 @@
       "ma50_candidate": 559.8,
       "ma200_candidate": 523.89,
       "rsi": null,
-      "note": "MA identity inferred from article/context and curve timescale; numbers read from right axis"
+      "note": "MA identity inferred from article/context and curve timescale; numbers read from right axis",
+      "display_to_indicator_mapping": {
+        "SMA20": "ma20_candidate",
+        "SMA50": "ma50_candidate",
+        "SMA200": "ma200_candidate"
+      }
     },
     {
       "session": "2026-11-27",
@@ -31,7 +36,12 @@
       "ma200_candidate": 525.78,
       "rsi": 41.09,
       "relative_strength_panel": -0.1472,
-      "note": "Displayed postmarket437.50 is separate from regular440.06 close; source435.305 may round differently at half-cent"
+      "note": "Displayed postmarket437.50 is separate from regular440.06 close; source435.305 may round differently at half-cent",
+      "display_to_indicator_mapping": {
+        "SMA20": "ma20_candidate",
+        "SMA50": "ma50_candidate",
+        "SMA200": "ma200_candidate"
+      }
     },
     {
       "session": "2026-12-04",
@@ -46,7 +56,14 @@
       "ma200_candidate": 524.77,
       "rsi": 42.71,
       "relative_strength_panel": -0.1398,
-      "note": "MA526.97 vs524.77 identity to test; new triangle markers appear but their algorithm unqualified"
+      "note": "MA526.97 vs524.77 identity to test; new triangle markers appear but their algorithm unqualified",
+      "display_to_indicator_mapping": {
+        "SMA20": "ma20_candidate",
+        "SMA50": "ma200_candidate",
+        "SMA200": "ma50_candidate"
+      }
     }
-  ]
+  ],
+  "reading_version": "manual-reading-1; original candidate labels preserved; corrected mapping explicit",
+  "adjudication_status": "Development numerical reconciliation; not independent expert/image-version adjudication"
 }

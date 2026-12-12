@@ -21,6 +21,8 @@ def read_records(path):
         if not line.strip():
             continue
         row = json.loads(line, object_pairs_hook=unique_object)
+        if type(row) is not dict or 'case_id' not in row:
+            raise ValueError(f'{path}:{line_number}: expected object with case_id')
         case_id = row['case_id']
         if not isinstance(case_id, str) or not case_id or case_id in records:
             raise ValueError(f'{path}:{line_number}: invalid or duplicate case_id')
@@ -55,7 +57,7 @@ def score(keys, responses):
         if not key['checks']:
             raise ValueError(f'{case_id}: answer key contains no checks')
         response = responses.get(case_id, {})
-        answer = response.get('answer', {})
+        answer = response.get('answer', {}) if isinstance(response, dict) else {}
         if not isinstance(answer, dict):
             answer = {}
         fields = {field: field in answer and matches(answer[field], rule)
@@ -66,7 +68,7 @@ def score(keys, responses):
     passed = sum(row['passed'] for row in results)
     polarity = {}
     for expected in (False, True):
-        checks = [(responses.get(case_id, {}).get('answer', {}), field, rule)
+        checks = [(responses[case_id].get('answer', {}) if isinstance(responses.get(case_id), dict) else {}, field, rule)
                   for case_id, key in keys.items() for field, rule in key['checks'].items()
                   if type(rule['expected']) is bool and rule['expected'] is expected]
         successes = sum(isinstance(answer, dict) and field in answer and matches(answer[field], rule)

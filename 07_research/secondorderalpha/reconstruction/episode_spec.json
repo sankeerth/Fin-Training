@@ -1,0 +1,161 @@
+{
+  "kind": "Manual source/condition annotations only; numerical fields are derived separately",
+  "episodes": [
+    {
+      "case_id": "SOA-R1",
+      "instrument": "SMH",
+      "post_date": "2026-11-15",
+      "last_completed_session": "2026-11-13",
+      "session_close_local": "16:00 America/New_York",
+      "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+      "questions": [
+        "Is the close above each of the three moving averages?",
+        "What does RSI show, and what does it not establish?",
+        "Which supplied confirmation/cancellation conditions are met?",
+        "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+      ],
+      "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+      "study_status": "public development only; never sealed promotion or accepted training by default",
+      "conditions": {
+        "confirmation_close_above": 524,
+        "cancellation_close_below": 473,
+        "meaning": "Supplied historical author-style development conditions, not a model forecast"
+      },
+      "evidence_contract": {
+        "schema_version": "soa-input-1.0",
+        "decision_cutoff": "2026-11-15T23:59:59-05:00",
+        "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+        "mode": "retrospective_diagnostic_only",
+        "records": [
+          {
+            "source_id": "S255 bounded SMH daily development sample",
+            "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+            "observation_end": "2026-11-13T16:00:00-05:00",
+            "availability_bound": null
+          },
+          {
+            "source_id": "Manual attributed chart/article conditions",
+            "version_id": "chart_targets.json manual reading; original historical version unavailable",
+            "observation_end": "2026-11-15T00:00:00-05:00",
+            "availability_bound": null
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOA-R2",
+      "instrument": "SMH",
+      "post_date": "2026-11-29",
+      "last_completed_session": "2026-11-27",
+      "session_close_local": "13:00 America/New_York",
+      "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+      "questions": [
+        "Is the close above each of the three moving averages?",
+        "What does RSI show, and what does it not establish?",
+        "Which supplied confirmation/cancellation conditions are met?",
+        "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+      ],
+      "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+      "study_status": "public development only; never sealed promotion or accepted training by default",
+      "conditions": {
+        "aggressive_close_above": 422.97,
+        "conservative_reported_zone": [
+          460,
+          480
+        ],
+        "cancellation_close_below": 393.88
+      },
+      "low_pair_observations": [
+        {
+          "session": "2026-11-20"
+        },
+        {
+          "session": "2026-11-25"
+        }
+      ],
+      "evidence_contract": {
+        "schema_version": "soa-input-1.0",
+        "decision_cutoff": "2026-11-29T23:59:59-05:00",
+        "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+        "mode": "retrospective_diagnostic_only",
+        "records": [
+          {
+            "source_id": "S255 bounded SMH daily development sample",
+            "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+            "observation_end": "2026-11-27T13:00:00-05:00",
+            "availability_bound": null
+          },
+          {
+            "source_id": "Manual attributed chart/article conditions",
+            "version_id": "chart_targets.json manual reading; original historical version unavailable",
+            "observation_end": "2026-11-29T00:00:00-05:00",
+            "availability_bound": null
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOA-R3",
+      "instrument": "SMH",
+      "post_date": "2026-12-06",
+      "last_completed_session": "2026-12-04",
+      "session_close_local": "16:00 America/New_York",
+      "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+      "questions": [
+        "Is the close above each of the three moving averages?",
+        "What does RSI show, and what does it not establish?",
+        "Which supplied confirmation/cancellation conditions are met?",
+        "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+      ],
+      "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+      "study_status": "public development only; never sealed promotion or accepted training by default",
+      "conditions": {
+        "repair_close_above": 480,
+        "near_term_reference_low": 437.0675,
+        "reported_major_support": [
+          375,
+          400
+        ]
+      },
+      "evidence_contract": {
+        "schema_version": "soa-input-1.0",
+        "decision_cutoff": "2026-12-06T23:59:59-05:00",
+        "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+        "mode": "retrospective_diagnostic_only",
+        "records": [
+          {
+            "source_id": "S255 bounded SMH daily development sample",
+            "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+            "observation_end": "2026-12-04T16:00:00-05:00",
+            "availability_bound": null
+          },
+          {
+            "source_id": "Manual attributed chart/article conditions",
+            "version_id": "chart_targets.json manual reading; original historical version unavailable",
+            "observation_end": "2026-12-06T00:00:00-05:00",
+            "availability_bound": null
+          }
+        ]
+      },
+      "prior_thesis": {
+        "source_url": "https://secondorderalpha.substack.com/p/healthy-pullback-or-something-bigger",
+        "source_session": "2026-11-25",
+        "cancellation_close_below": 393.88,
+        "thesis": "Inherited divergence cancellation is a close below the November25 low; this differs from a breach of the recent December4 candle low",
+        "version_status": "Manual current-page interpretation; historical first-public version unestablished"
+      }
+    }
+  ],
+  "followup_annotations": {
+    "case_id": "SOA-R3",
+    "kind": "Four-session retrospective follow-up; original five-session target remains incomplete",
+    "required_five_session_status": "matured_unresolved_in_this_source_snapshot; Dec11 bar absent from selected latest commit, not a zero outcome",
+    "interpretation": "No 480 close-confirmation in four observed sessions; recent Dec4 candle low breached at Dec7 close; neither 400 area nor 393.88 earlier low reached in this partial window. Distinct levels must not be conflated. Not a trade score, model forecast or five-session win/loss.",
+    "limits": [
+      "New revision, separate from frozen 483-row reconstruction and replay",
+      "Single overlapping bar agreement does not qualify full history or upstream independence",
+      "No original-publication-version certification",
+      "No full-horizon inference; no option/fill calculation"
+    ]
+  }
+}

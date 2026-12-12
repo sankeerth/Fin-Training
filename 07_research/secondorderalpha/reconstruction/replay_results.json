@@ -2,9 +2,12 @@
   "instrument": "SMH",
   "kind": "Selected-sample causal engineering replay, not trained-model/edge test",
   "hashes": {
-    "replay_spec.json": "c71917e09728588dc92ac76cc5677a42d30431cc8889dc0afc419f4a482ee259",
+    "replay_spec.json": "48d9e9c2e62abba85a8117b0f76542542dc0ceac1c9f659d603454b86865c41b",
     "smh_price_sample.json": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
-    "causal_replay.py": "48e3e6f5f53cf46016141df79ea87ef03c5bfd25414962963f2be674a929e89f"
+    "causal_replay.py": "61628589ff1ed49d56e1458555a6069d3a9c502e2241cf288978f5e6b966363b",
+    "reconstruct.py": "ed81c824b5e5dfed9994b232374667667276b050c3fb74196ef3f367b5abf0a0",
+    "market_contract.py": "7c3f007744c3050ad4a56b5605f38c5f63c6561c6281b2234c07dfc1a6097fa2",
+    "calendar_check.json": "7b022a8f1afd3aa0090afea3b7d7efd4bd7b4e9d294de1eb117b79a414c513ed"
   },
   "sample": {
     "rows": 483,

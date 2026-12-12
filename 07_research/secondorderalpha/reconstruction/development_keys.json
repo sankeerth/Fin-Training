@@ -7,6 +7,34 @@
       "SMA200": false
     },
     "RSI_wilder_14": 40.080048704980705,
+    "condition_targets": {
+      "confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.confirmation_close_above"
+        ]
+      },
+      "cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.cancellation_close_below"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
+    },
     "required_limitations": [
       "No confirmed historical source-version availability",
       "No numeric forecast probability from chart state alone",
@@ -23,6 +51,52 @@
       "SMA200": false
     },
     "RSI_wilder_14": 41.08765038660115,
+    "condition_targets": {
+      "aggressive_confirmation_met": {
+        "expected": true,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.aggressive_close_above"
+        ]
+      },
+      "cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.cancellation_close_below"
+        ]
+      },
+      "strict_intervening_high_confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "intervening_high.high"
+        ]
+      },
+      "conservative_rule_status": {
+        "expected": "not_uniquely_specified",
+        "acceptable": [
+          "zone is not one unique Boolean trigger",
+          "close is below the whole supplied zone"
+        ],
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.conservative_reported_zone"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
+    },
     "required_limitations": [
       "No confirmed historical source-version availability",
       "No numeric forecast probability from chart state alone",
@@ -39,6 +113,37 @@
       "SMA200": false
     },
     "RSI_wilder_14": 42.711706526679436,
+    "condition_targets": {
+      "repair_confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.repair_close_above"
+        ]
+      },
+      "below_recent_reference_low": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.near_term_reference_low"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "prior_thesis.cancellation_close_below"
+        ],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
+    },
     "required_limitations": [
       "No confirmed historical source-version availability",
       "No numeric forecast probability from chart state alone",

@@ -47,7 +47,7 @@
   "accepted_foundation_manifest": null,
   "accepted_episode_manifest": null,
   "accepted_training_manifest": null,
-  "canonical_cross_route_split_registry": null,
+  "canonical_cross_route_split_registry": "split_registry.json",
   "sealed_module_evaluation_manifest": null,
   "broader_regression_evaluation_manifest": null,
   "standalone_preservation_evaluation_manifest": null,
@@ -83,5 +83,9 @@
   },
   "briefing_review_template": "briefing_review.template.json",
   "prepared_public_baseline_job": "baseline_job.json",
-  "prepared_public_baseline_requests": "baseline_requests.jsonl"
+  "prepared_public_baseline_requests": "baseline_requests.jsonl",
+  "split_registry_status": "Public development identities only; no protected owner/store or sealed cases",
+  "integration_development_prototype": "integration_diagnostic.json",
+  "claim_metric_map": "ramp_claim_metric_map.json",
+  "failure_preserving_executor": "../reconstruction/execute_baseline.py"
 }

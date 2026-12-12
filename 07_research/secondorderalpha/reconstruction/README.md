@@ -1,5 +1,18 @@
 # Three linked analyses reconstructed
 
+## Current state — December12 review repair checkpoint
+
+Strict prompt inputs, R3 prior-thesis evidence and as-of condition targets, complete replay calculation hashes, bounded expected-session/type checks, failure-preserving execution/normalization, and deterministic packet/key/outcome derivations are now implemented. See [review response](../review/RESPONSE.md) for acceptance evidence and open dependencies. The current local method count is generated in PROJECT_STATUS; older counts below are dated development milestones. These checks do not establish analyst competence, forecast skill or trading edge.
+
+Rebuild in order: `reconstruct.py`, `derive_episodes.py`, both `causal_replay.py` instruments, `relative_strength.py`, `build_diagnostic.py`, then `prepare_baseline.py`. `derive_episodes.py --check` rejects stale numerical artifacts or dependency manifests. The strict registered replay uses the independently enumerated bounded calendar; generic prefix functions have no complete-calendar claim. Original chart readings remain alongside explicit corrected display/indicator mappings. Original HTTP bodies missing from old probes remain missing; canonical row hashes do not recreate those bytes.
+
+The result is unchanged: one completed losing SMH trade and no SPY trades under the fixed mechanical policy. No model inference/training or independently protected evaluation has run. Integration prototypes and tool/split contracts are separate from the17 prepared baseline requests.
+
+## Historical development narrative — December11
+
+The following sections preserve the evidence and development checkpoints. Their older test counts describe those checkpoints; use the current status and review response for present readiness.
+
+
 December11,2026. The user specifically authorized small end-to-end reconstruction and inference of likely indicator settings. This is actual numerical development work, not a market-model or trading-performance result.
 
 ## What was done

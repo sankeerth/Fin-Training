@@ -3,6 +3,7 @@
 Does not evaluate explanations, source fidelity or predictive performance.
 """
 import argparse
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -40,6 +41,8 @@ def evaluate(keys, responses):
         joint_pass_rate=sum(p['joint_case_pass'] for p in pairs)/len(pairs) if pairs else None,
         results=pairs,
         limitation='Correct response contrast under supplied contracts; not reasoning or forecast quality')
+    dependencies=[ROOT/'diagnostic_keys.jsonl',ROOT/'diagnostic_inputs.jsonl',ROOT/'score_diagnostic.py',ROOT/'build_diagnostic.py',ROOT.parents[2]/'04_evaluation/starter/score.py']
+    report['scoring_hashes']={str(p.relative_to(ROOT.parents[2])):hashlib.sha256(p.read_bytes()).hexdigest() for p in dependencies}
     return report
 
 
@@ -49,6 +52,7 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     report = evaluate(starter.read_records(ROOT/'diagnostic_keys.jsonl'), starter.read_records(args.responses))
+    report['response_file_sha256']=hashlib.sha256(args.responses.read_bytes()).hexdigest()
     text = json.dumps(report, indent=2, allow_nan=False)+'\n'
     if args.output:
         args.output.write_text(text)

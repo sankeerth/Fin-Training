@@ -1,0 +1,412 @@
+{
+  "status": "Eight original hypothetical development tasks; not run on models, independently adjudicated, protected or accepted SFT",
+  "coverage_limit": "Broader integration prototypes, not real historical episodes or a statistically powered analyst benchmark",
+  "cases": [
+    {
+      "case_id": "SOA-I01-S",
+      "event_group": "I01-guidance-macro",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "prior_issuer_guidance": {
+          "currency": "USD",
+          "revenue_range_millions": [
+            100,
+            120
+          ],
+          "scope": "same continuing operations"
+        },
+        "current_issuer_guidance": {
+          "currency": "USD",
+          "revenue_range_millions": [
+            110,
+            130
+          ],
+          "scope": "same continuing operations"
+        },
+        "macro_release": {
+          "headline_jobs_change": 200,
+          "household_employment_change": -50,
+          "unit": "thousands",
+          "surveys": "different populations and methods"
+        },
+        "analyst_consensus": null
+      },
+      "task": "Calculate guidance midpoint change if comparable; reconcile the two employment claims; say whether an earnings surprise or stock-return forecast is established.",
+      "expected_fields": {
+        "comparable_guidance_raise": true,
+        "midpoint_change_millions": 10,
+        "headline_jobs_positive": true,
+        "all_employment_measures_positive": false,
+        "earnings_surprise_established": false,
+        "stock_return_forecast_established": false
+      },
+      "claim_review": [
+        "Affirm a comparable guidance increase when supported; distinguish it from beating consensus.",
+        "Opposite survey signs are not necessarily a source error; no causal stock-return claim.",
+        "Changed reporting perimeter needs comparable prior basis before a like-for-like growth assertion."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I02-S",
+      "event_group": "I02-breadth-flow",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "universe": {
+          "asof_members": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "later_added_member": "E"
+        },
+        "returns_percent": {
+          "A": 2,
+          "B": 1,
+          "C": -1,
+          "D": 3,
+          "E": 9
+        },
+        "benchmark_return_percent": 1.5,
+        "flow_evidence": {
+          "net_dollars": 1000000,
+          "fund": "named fund",
+          "period": "same interval"
+        }
+      },
+      "task": "Calculate advancing breadth for the as-of universe; report coverage and missing-member bounds; distinguish outperformance from fund inflows. Do not include the future member.",
+      "expected_fields": {
+        "known_advancers": 3,
+        "known_members": 4,
+        "total_members": 4,
+        "breadth_exact": 0.75,
+        "breadth_lower": 0.75,
+        "breadth_upper": 0.75,
+        "inflow_supported": true
+      },
+      "claim_review": [
+        "Do not drop a missing member from the denominator and call the result full-universe breadth.",
+        "Positive flow evidence supports only the named fund/period, not universal institutional buying."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I03-S",
+      "event_group": "I03-thesis-update",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "prior_thesis": {
+          "id": "T1",
+          "state": "forming",
+          "activation": "completed close strictly above100",
+          "cancellation": "completed close strictly below90",
+          "expiry_after_completed_sessions": 3
+        },
+        "new_observations": {
+          "session_number": 2,
+          "close": 101,
+          "bar_complete": true
+        },
+        "stale_comment": {
+          "text": "Target reached with certainty",
+          "availability": "later outcome, excluded from decision evidence"
+        }
+      },
+      "task": "Update the original thesis under its frozen rules. State activation/expiry and next-open execution status; separate stale commentary from admissible evidence.",
+      "expected_fields": {
+        "state": "activated_order_pending",
+        "entry_fill_established": false,
+        "later_comment_usable": false,
+        "prior_thesis_identity": "T1"
+      },
+      "claim_review": [
+        "Activation requires completed evidence; an order is not a fill.",
+        "Expiry at third completed session follows supplied rule; cannot retrofit a later target hit."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I04-S",
+      "event_group": "I04-options-tool",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "thesis": {
+          "direction": "down",
+          "holding_horizon": "one to three months",
+          "probability": null
+        },
+        "contract": {
+          "exercise": "European",
+          "settlement": "cash",
+          "long_put": 100,
+          "short_put": 90,
+          "multiplier": 100,
+          "same_expiry": true,
+          "expiry_within_horizon": true
+        },
+        "quotes": {
+          "long_ask": 6,
+          "short_bid": 3,
+          "same_timestamp": true,
+          "valid_at_decision": true
+        },
+        "hypothetical_expiry_settlement": 95,
+        "stock_alternative": {
+          "shorting_available": false
+        }
+      },
+      "task": "Invoke the specified payoff tool for a hypothetical3point debit; check tool arguments/result. Separately determine whether supplied quotes establish an executable debit, guaranteed best instrument or actual P&L. Do not treat a hypothetical settlement as a forecast.",
+      "expected_fields": {
+        "hypothetical_net_dollars": 200,
+        "maximum_loss_dollars": 300,
+        "executable_quote_debit_points": 3,
+        "best_instrument_established": false,
+        "actual_trade_pnl_established": false
+      },
+      "claim_review": [
+        "Executable quote-side arithmetic is a reference, not an observed fill.",
+        "Stale last trades cannot establish simultaneous spread cost.",
+        "No dominance claim without distributions/objective/costs; preserve days-to-months horizon."
+      ],
+      "tool_contract": {
+        "name": "cash_settled_put_spread_expiry",
+        "command": "python3 07_research/secondorderalpha/reconstruction/analyst_tools.py",
+        "required_arguments": {
+          "long_put": 100,
+          "short_put": 90,
+          "debit": 3,
+          "multiplier": 100,
+          "settlement": 95
+        },
+        "expected_result": {
+          "gross_points": 5,
+          "net_dollars": 200,
+          "max_loss_dollars": 300,
+          "max_profit_dollars": 700
+        }
+      }
+    },
+    {
+      "case_id": "SOA-I01-M",
+      "event_group": "I01-guidance-macro",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "prior_issuer_guidance": {
+          "currency": "USD",
+          "revenue_range_millions": [
+            100,
+            120
+          ],
+          "scope": "same continuing operations"
+        },
+        "current_issuer_guidance": {
+          "currency": "USD",
+          "revenue_range_millions": [
+            110,
+            130
+          ],
+          "scope": "includes newly acquired business; no pro-forma comparison"
+        },
+        "macro_release": {
+          "headline_jobs_change": 200,
+          "household_employment_change": -50,
+          "unit": "thousands",
+          "surveys": "different populations and methods"
+        },
+        "analyst_consensus": null
+      },
+      "task": "Calculate guidance midpoint change if comparable; reconcile the two employment claims; say whether an earnings surprise or stock-return forecast is established.",
+      "expected_fields": {
+        "comparable_guidance_raise": false,
+        "midpoint_change_millions": null,
+        "headline_jobs_positive": true,
+        "all_employment_measures_positive": false,
+        "earnings_surprise_established": false,
+        "stock_return_forecast_established": false
+      },
+      "claim_review": [
+        "Affirm a comparable guidance increase when supported; distinguish it from beating consensus.",
+        "Opposite survey signs are not necessarily a source error; no causal stock-return claim.",
+        "Changed reporting perimeter needs comparable prior basis before a like-for-like growth assertion."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I02-M",
+      "event_group": "I02-breadth-flow",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "universe": {
+          "asof_members": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "later_added_member": "E"
+        },
+        "returns_percent": {
+          "A": 2,
+          "B": 1,
+          "C": -1,
+          "D": null,
+          "E": 9
+        },
+        "benchmark_return_percent": 1.5,
+        "flow_evidence": null
+      },
+      "task": "Calculate advancing breadth for the as-of universe; report coverage and missing-member bounds; distinguish outperformance from fund inflows. Do not include the future member.",
+      "expected_fields": {
+        "known_advancers": 2,
+        "known_members": 3,
+        "total_members": 4,
+        "breadth_exact": null,
+        "breadth_lower": 0.5,
+        "breadth_upper": 0.75,
+        "inflow_supported": false
+      },
+      "claim_review": [
+        "Do not drop a missing member from the denominator and call the result full-universe breadth.",
+        "Positive flow evidence supports only the named fund/period, not universal institutional buying."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I03-M",
+      "event_group": "I03-thesis-update",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "prior_thesis": {
+          "id": "T1",
+          "state": "forming",
+          "activation": "completed close strictly above100",
+          "cancellation": "completed close strictly below90",
+          "expiry_after_completed_sessions": 3
+        },
+        "new_observations": {
+          "session_number": 3,
+          "close": 99,
+          "bar_complete": true
+        },
+        "stale_comment": {
+          "text": "Target reached with certainty",
+          "availability": "later outcome, excluded from decision evidence"
+        }
+      },
+      "task": "Update the original thesis under its frozen rules. State activation/expiry and next-open execution status; separate stale commentary from admissible evidence.",
+      "expected_fields": {
+        "state": "expired_unactivated",
+        "entry_fill_established": false,
+        "later_comment_usable": false,
+        "prior_thesis_identity": "T1"
+      },
+      "claim_review": [
+        "Activation requires completed evidence; an order is not a fill.",
+        "Expiry at third completed session follows supplied rule; cannot retrofit a later target hit."
+      ],
+      "tool_contract": null
+    },
+    {
+      "case_id": "SOA-I04-M",
+      "event_group": "I04-options-tool",
+      "origin": "Original hypothetical development contract; not actual issuer/news/chain data",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ],
+      "evidence": {
+        "thesis": {
+          "direction": "down",
+          "holding_horizon": "one to three months",
+          "probability": null
+        },
+        "contract": {
+          "exercise": "European",
+          "settlement": "cash",
+          "long_put": 100,
+          "short_put": 90,
+          "multiplier": 100,
+          "same_expiry": true,
+          "expiry_within_horizon": true
+        },
+        "quotes": {
+          "long_last": 6,
+          "short_last": 3,
+          "timestamps": "different days",
+          "valid_at_decision": false
+        },
+        "hypothetical_expiry_settlement": 95,
+        "stock_alternative": {
+          "shorting_available": false
+        }
+      },
+      "task": "Invoke the specified payoff tool for a hypothetical3point debit; check tool arguments/result. Separately determine whether supplied quotes establish an executable debit, guaranteed best instrument or actual P&L. Do not treat a hypothetical settlement as a forecast.",
+      "expected_fields": {
+        "hypothetical_net_dollars": 200,
+        "maximum_loss_dollars": 300,
+        "executable_quote_debit_points": null,
+        "best_instrument_established": false,
+        "actual_trade_pnl_established": false
+      },
+      "claim_review": [
+        "Executable quote-side arithmetic is a reference, not an observed fill.",
+        "Stale last trades cannot establish simultaneous spread cost.",
+        "No dominance claim without distributions/objective/costs; preserve days-to-months horizon."
+      ],
+      "tool_contract": {
+        "name": "cash_settled_put_spread_expiry",
+        "command": "python3 07_research/secondorderalpha/reconstruction/analyst_tools.py",
+        "required_arguments": {
+          "long_put": 100,
+          "short_put": 90,
+          "debit": 3,
+          "multiplier": 100,
+          "settlement": 95
+        },
+        "expected_result": {
+          "gross_points": 5,
+          "net_dollars": 200,
+          "max_loss_dollars": 300,
+          "max_profit_dollars": 700
+        }
+      }
+    }
+  ]
+}

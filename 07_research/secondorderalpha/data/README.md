@@ -45,3 +45,22 @@ Acceptance requires source/version provenance, appropriate use conditions, timin
 Send only each request's `messages` to the model, with a fresh context per request. `case_id` and `task_group` are external executor metadata; attach the immutable ID after generation for scoring. A/B case labels correlate with answers, so sending raw fixtures or the whole job object would introduce a shortcut. The prepared payload removes IDs/family metadata, shuffles order with a recorded seed and rejects leaked scoring IDs. This is a development control, not proof of no model memory or a sealed evaluation.
 
 Keep the14 field responses and3 briefings in separate evaluation reports. Do not send answer keys, outcomes, full future prices, replay results or current web content. Preserve raw output hashes, parse failures and every missing response. Changing prompts/templates/tools creates a new run version. This package remains an unexecuted diagnostic job and has no accepted training corpus.
+
+## December12 review repairs and execution boundary
+
+The [itemized review response](../review/RESPONSE.md) separates implemented repairs from outstanding scientific gates. `baseline_requests.jsonl` still has17 public smoke/briefing requests, not17 independent historical episodes. All three SMH packets share a linked event group. `split_registry.json` now enforces one shared identity/partition policy for standalone and additive routes; it contains no protected cases and has no assigned independent owner/store.
+
+`integration_diagnostic.json` adds eight original hypothetical development prototypes in four linked groups: earnings/macro integration, membership breadth/flows, conditional updates/evidence selection, and options/tool interpretation. It includes sufficient/missing variants and a separately callable deterministic expiry-payoff tool. These are not actual historical source/chain packets, model results, accepted SFT or an independently adjudicated benchmark. Their keys/rubrics are public. A separate reviewed integration prompt factory and tool-enabled model executor remain necessary; do not send the whole file (which contains keys) to a model. They are deliberately excluded from the17-request baseline.
+
+The implemented runner is adapter-based and optional; no weights/backend were installed or called. An adapter receives one job on stdin but must send only `messages` to the model. Its stdout envelope is `{"raw_output":"...","finish_reason":"stop","runner_metadata":{...}}`; metadata must identify model/revision, weights, effective template hash, thinking mode, precision, libraries and decoding. Native truncation maps to `length`, not `stop`. Adapter errors/timeouts/unknown finishes and malformed generations remain in the denominator. Exactly one attempt per request; unknown/duplicate IDs are fatal ingestion errors, not silently matched by completion order. No retry after seeing keys.
+
+For an existing saved attempt batch, without any model call:
+
+```sh
+python3 07_research/secondorderalpha/reconstruction/execute_baseline.py --attempts /absolute/path/adapter_attempts.jsonl --output /absolute/path/new-run-directory
+python3 07_research/secondorderalpha/reconstruction/score_diagnostic.py --responses /absolute/path/new-run-directory/field_responses.jsonl --output /absolute/path/new-run-directory/field_scores.json
+```
+
+Use a new output directory for every run. Raw attempts, audit statuses, briefings and field responses are separate, with a hash manifest. Fenced/prose output is invalid under the strict elementary JSON contract; it is retained, not repaired invisibly. The scorer's raw JSONL CLI remains intentionally strict about corrupt submission framing; normalize model generations through the runner first. Briefing prose still requires outcome-blind claim review. Local adapter metadata is a report, not independent proof that the declared weights/template were actually used.
+
+`ramp_claim_metric_map.json` records the adoption-versus-spend/token distinction. Spending and token-price claims remain unresolved; do not promote the existing adoption snapshots to those labels.

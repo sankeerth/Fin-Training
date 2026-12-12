@@ -49,13 +49,32 @@ def build():
         raise ValueError('Module diagnostic pairs must have two members')
     reports=[json.loads((module/name).read_text()) for name in ('replay_results.json','spy_transfer_results.json')]
     for report in reports:
+        required={'causal_replay.py','reconstruct.py','market_contract.py','calendar_check.json','replay_spec.json', 'smh_price_sample.json' if report['instrument']=='SMH' else 'spy_transfer_sample.json'}
+        if set(report['hashes']) != required:
+            raise ValueError('Incomplete replay dependency set')
         for filename,expected in report['hashes'].items():
             if hashlib.sha256((module/filename).read_bytes()).hexdigest()!=expected:
                 raise ValueError('Stale replay report hash: '+filename)
     baseline_job=json.loads((module.parent/'data/baseline_job.json').read_text())
     if hashlib.sha256((module.parent/'data/baseline_requests.jsonl').read_bytes()).hexdigest()!=baseline_job['requests_sha256']:
         raise ValueError('Baseline request payload hash mismatch')
+    for filename,expected in baseline_job['source_hashes'].items():
+        if hashlib.sha256((module/filename).read_bytes()).hexdigest()!=expected:
+            raise ValueError('Stale baseline source: '+filename)
+    if hashlib.sha256((module/'prepare_baseline.py').read_bytes()).hexdigest()!=baseline_job['preparation_code_sha256']:
+        raise ValueError('Stale baseline preparation code')
+    derivation=json.loads((module/'episode_derivation_manifest.json').read_text())
+    for filename,expected in dict(derivation['hashes'],**derivation['outputs']).items():
+        if hashlib.sha256((module/filename).read_bytes()).hexdigest()!=expected:
+            raise ValueError('Stale episode derivation: '+filename)
+    engineering=json.loads((module/'diagnostic_engineering.json').read_text())
+    for report in engineering['reports'].values():
+        for filename,expected in report['scoring_hashes'].items():
+            if hashlib.sha256((ROOT/filename).read_bytes()).hexdigest()!=expected:
+                raise ValueError('Stale diagnostic scoring dependency: '+filename)
     module_status=dict(prepared_baseline_requests=baseline_job['request_count'],status='Public retrospective development only; not included in canonical starter counts',
+                       integration_prototype_cases=len(json.loads((module.parent/'data/integration_diagnostic.json').read_text())['cases']),
+                       protected_cases=sum(x['partition']=='protected_test' for x in json.loads((module.parent/'data/split_registry.json').read_text())['records']),
                        reconstructed_episode_packets=len(json.loads((module/'development_packets.json').read_text())),
                        paired_question_cases=len(module_inputs),paired_families=len(pairs),
                        replay_input_price_rows=sum(len(json.loads((module/name).read_text())['rows']) for name in ('smh_price_sample.json','spy_transfer_sample.json')),

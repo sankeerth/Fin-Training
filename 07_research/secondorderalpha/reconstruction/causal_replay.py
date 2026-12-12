@@ -6,12 +6,15 @@ from datetime import date
 import json
 from pathlib import Path
 from reconstruct import rsi
+from market_contract import validate_rows, expected_sessions, validate_spec
 
 ROOT = Path(__file__).resolve().parent
 
 
 def detect(rows, spec):
     """Emit evidence as knowable at each close, never at the pivot's past date."""
+    validate_rows(rows)
+    validate_spec(spec, len(rows))
     left, right = spec['pivot_left'], spec['pivot_right']
     closes = [float(x['close']) for x in rows]
     lows = [float(x['low']) for x in rows]
@@ -24,14 +27,14 @@ def detect(rows, spec):
             continue
         current = dict(index=p, session=rows[p]['date'], known_index=known,
                        known_session=rows[known]['date'], low=lows[p],
-                       rsi14=rsi(closes[:p+1], 14, 'wilder'))
+                       rsi14=rsi(closes[:p+1], spec['rsi_period'], 'wilder'))
         prior = pivots[-1] if pivots else None
         event = dict(id='P-'+rows[p]['date'], pivot=current, prior=prior,
                      eligible=False, reason='no_prior_confirmed_pivot')
         if prior:
             gap = p-prior['index']
-            if not 6 <= gap <= 60:
-                event['reason'] = 'prior_pivot_separation_outside_6_60'
+            if not spec['prior_pivot_min_sessions'] <= gap <= spec['prior_pivot_max_sessions']:
+                event['reason'] = f"prior_pivot_separation_outside_{spec['prior_pivot_min_sessions']}_{spec['prior_pivot_max_sessions']}"
             elif current['rsi14'] is None or prior['rsi14'] is None:
                 event['reason'] = 'undefined_rsi'
             elif lows[p] >= prior['low']:
@@ -49,6 +52,14 @@ def detect(rows, spec):
 
 def run(rows, spec, events, bps):
     """Close decisions -> next open; preserve order/position at sample boundary."""
+    validate_rows(rows)
+    for key in ('warmup_sessions','holding_sessions','setup_expiry_sessions'):
+        if type(spec.get(key)) is not int or spec[key]<1:
+            raise ValueError('Invalid replay parameter: '+key)
+    if type(bps) not in (int,float) or not math.isfinite(bps) or not 0 <= bps < 10000:
+        raise ValueError('Invalid per-side cost')
+    if not rows or len(rows) <= spec['warmup_sessions']:
+        raise ValueError('Insufficient replay history')
     c = bps/10000
     by_known = {}
     for e in events:
@@ -122,32 +133,18 @@ def run(rows, spec, events, bps):
                              passive_same_window_price_return=passive), equity=equity)
 
 
-def validate_rows(rows):
-    dates = [r['date'] for r in rows]
-    if dates != sorted(set(dates)):
-        raise ValueError('Duplicate or unordered sessions')
-    for row in rows:
-        date.fromisoformat(row['date'])
-        o, h, l, c = [float(row[k]) for k in ('open', 'high', 'low', 'close')]
-        if not all(math.isfinite(x) and x > 0 for x in (o, h, l, c)):
-            raise ValueError('Nonfinite or nonpositive OHLC')
-        if not l <= min(o, c) <= max(o, c) <= h or int(row['volume']) < 0:
-            raise ValueError('Invalid OHLCV')
-
-
 def build(instrument='SMH'):
+    if instrument not in ('SMH','SPY'):
+        raise ValueError('Unsupported registered replay instrument')
     spec = json.loads((ROOT/'replay_spec.json').read_text())
     input_name = 'smh_price_sample.json' if instrument == 'SMH' else 'spy_transfer_sample.json'
     rows = json.loads((ROOT/input_name).read_text())['rows']
-    validate_rows(rows)
-    if instrument == 'SPY':
-        reference = json.loads((ROOT/'smh_price_sample.json').read_text())['rows']
-        if [r['date'] for r in rows] != [r['date'] for r in reference]:
-            raise ValueError('Transfer requires exactly matching expected sessions')
+    validate_rows(rows, expected_sessions=expected_sessions(), minimum=spec['warmup_sessions']+1)
+    validate_spec(spec, len(rows))
     events = detect(rows, spec)
     report = dict(instrument=instrument, kind='Selected-sample causal engineering replay, not trained-model/edge test',
                   hashes={name: hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
-                          for name in ('replay_spec.json', input_name, 'causal_replay.py')},
+                          for name in ('replay_spec.json', input_name, 'causal_replay.py', 'reconstruct.py', 'market_contract.py', 'calendar_check.json')},
                   sample=dict(rows=len(rows), start=rows[0]['date'], end=rows[-1]['date'],
                               evaluation_start=rows[spec['warmup_sessions']]['date']),
                   pivot_opportunities=events,

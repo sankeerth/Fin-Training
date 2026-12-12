@@ -1,0 +1,236 @@
+{
+  "registry_version": "development-1",
+  "records": [
+    {
+      "case_id": "SOA-D01-A",
+      "group_id": "smoke-divergence",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D01-B",
+      "group_id": "smoke-divergence",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D02-A",
+      "group_id": "smoke-activation",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D02-B",
+      "group_id": "smoke-activation",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D03-A",
+      "group_id": "smoke-availability",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D03-B",
+      "group_id": "smoke-availability",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D04-A",
+      "group_id": "smoke-higher_timeframe",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D04-B",
+      "group_id": "smoke-higher_timeframe",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D05-A",
+      "group_id": "smoke-option_mechanics",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D05-B",
+      "group_id": "smoke-option_mechanics",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D06-A",
+      "group_id": "smoke-source_attribution",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D06-B",
+      "group_id": "smoke-source_attribution",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D07-A",
+      "group_id": "smoke-macro_vintage",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-D07-B",
+      "group_id": "smoke-macro_vintage",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-R1",
+      "group_id": "SMH-2026-Nov-Dec-linked-sequence",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-R2",
+      "group_id": "SMH-2026-Nov-Dec-linked-sequence",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-R3",
+      "group_id": "SMH-2026-Nov-Dec-linked-sequence",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I01-S",
+      "group_id": "I01-guidance-macro",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I02-S",
+      "group_id": "I02-breadth-flow",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I03-S",
+      "group_id": "I03-thesis-update",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I04-S",
+      "group_id": "I04-options-tool",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I01-M",
+      "group_id": "I01-guidance-macro",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I02-M",
+      "group_id": "I02-breadth-flow",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I03-M",
+      "group_id": "I03-thesis-update",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    },
+    {
+      "case_id": "SOA-I04-M",
+      "group_id": "I04-options-tool",
+      "partition": "public_development",
+      "routes": [
+        "standalone",
+        "additive"
+      ]
+    }
+  ],
+  "protected_custody": {
+    "owner": null,
+    "store": null,
+    "status": "unassigned; no sealed cases exist; assign an independent owner/store before promotion",
+    "policy": "Protected keys/outcomes never enter this public directory, prompt factory or either training route; related source/events/crops/paraphrases stay in one group"
+  }
+}

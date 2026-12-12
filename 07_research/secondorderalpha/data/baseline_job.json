@@ -19,18 +19,22 @@
   "tools": [],
   "execution_order_seed": 20261211,
   "identity_boundary": "case_id/task_group are executor metadata, never model text; fresh independent context per request",
-  "preparation_code_sha256": "24894e30a553b4d0a600402b3f5544cb1ebcbc05111fb18b0fc289ec58135781",
+  "preparation_code_sha256": "5f4c1c5dbf41bfc5b23017f02fad32fb709f0ef0784b8a1787e9538e287a6863",
   "requests": "baseline_requests.jsonl",
-  "requests_sha256": "f726ba4f19b607eb4533ed24826a224365c0209df7a52f4d1419def506d0681c",
+  "requests_sha256": "f31bbac141035f9d538c8008dbf247730c5ccef0de09111f240d748169ba017d",
   "request_count": 17,
   "task_groups": {
     "paired_fields": 14,
     "episode_briefing": 3
   },
+  "input_schema_version": "soa-input-1.0",
   "source_hashes": {
     "diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
-    "development_packets.json": "0f7db19c7ba0c1712030ada50ee05d1adb12369560c789f4422d0c07c0963b6e"
+    "development_packets.json": "02039147a630b396b9c95d4405d02765d62a0e239c3606f3f7a3b1e04623c225",
+    "input_contract.py": "646e529a3521fa997babd573d7193b14a98b35c3fa7853364962bbcd81292c97",
+    "market_contract.py": "7c3f007744c3050ad4a56b5605f38c5f63c6561c6281b2234c07dfc1a6097fa2"
   },
+  "attempt_policy": "Exactly one attempt per request; failures retained; no answer-aware retry",
   "executor_must_record": [
     "runner/library versions",
     "weight file identities",

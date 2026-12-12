@@ -1,0 +1,24 @@
+{
+  "kind": "Separate public development derivations; not independent custody",
+  "hashes": {
+    "derive_episodes.py": "4bfc8c1eafe8fa7575ae8e9af8134c1bb400d14b352292a69f48192129dd8ead",
+    "episode_spec.json": "079c9cf05a6719e1ab789acd148f8858cccff3782040a68b28ac18a10fc1da86",
+    "calculation_results.json": "d3064bc60e0527a73d7d1aeb9bf1ce84f60dd19d8299a448ef70d13dcb2832dc",
+    "reconstruct.py": "ed81c824b5e5dfed9994b232374667667276b050c3fb74196ef3f367b5abf0a0",
+    "market_contract.py": "7c3f007744c3050ad4a56b5605f38c5f63c6561c6281b2234c07dfc1a6097fa2",
+    "input_contract.py": "646e529a3521fa997babd573d7193b14a98b35c3fa7853364962bbcd81292c97",
+    "smh_price_sample.json": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+    "chart_targets.json": "b760e113df2dcb42cd5109c5de60393bec7f4c0b494f209cc68b1d4c5bf41cba",
+    "calendar_check.json": "7b022a8f1afd3aa0090afea3b7d7efd4bd7b4e9d294de1eb117b79a414c513ed",
+    "later_snapshot_access.json": "513e657ab11c49b0304b26277da227ed7e0f20aa1db3a4491904392177b59778"
+  },
+  "outputs": {
+    "development_packets.json": "02039147a630b396b9c95d4405d02765d62a0e239c3606f3f7a3b1e04623c225",
+    "development_keys.json": "8647d0201fcfc48c92e056c25218834974980db94a50121387a3a6e808cc7d4b",
+    "development_outcomes.json": "9c0cbb4152a3b31a34eccc51bcf8d7db8944c6efdc5e61d26a12c87f7ac9f1ab",
+    "condition_audit.json": "a9da6d498d8adf31fa7c4005eac9db5fe94fd787091fd2127d7fd0fa81ee0375",
+    "later_followup_results.json": "da8a74fb060026624cc1d7dee1239e3545e2e9ec9a2b38a963895d452eb47cf6"
+  },
+  "canonical_rows_sha256": "e944bc715b5e7a54901fc8fdd466d06361e210bf773d653d07166a6f7ffec3fd",
+  "raw_byte_limit": "Canonical row hash is not original HTTP response bytes; missing old raw bodies cannot be retroactively recovered"
+}

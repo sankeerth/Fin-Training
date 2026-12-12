@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:33:18.685539+00:00",
+  "generated_at": "2026-12-12T23:17:00.373382+00:00",
   "counts": {
     "sources": 265,
     "books": 66,
@@ -26,11 +26,13 @@
   "analyst_module_development": {
     "prepared_baseline_requests": 17,
     "status": "Public retrospective development only; not included in canonical starter counts",
+    "integration_prototype_cases": 8,
+    "protected_cases": 0,
     "reconstructed_episode_packets": 3,
     "paired_question_cases": 14,
     "paired_families": 7,
     "replay_input_price_rows": 966,
-    "local_test_methods_defined": 17,
+    "local_test_methods_defined": 29,
     "replay_instruments": [
       "SMH",
       "SPY"

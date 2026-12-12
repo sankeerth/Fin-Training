@@ -1,42 +1,138 @@
 {
-  "case_SOA_R1": {
-    "first_observed_cancellation_close": "2026-11-16",
-    "close": 461.9,
-    "confirmation_524_reached_in_next_5_sessions": false,
-    "interpretation": "Attempted repair invalidated; not a losing long trade because confirmation never activated"
-  },
-  "case_SOA_R2": {
-    "first_low": {
-      "date": "2026-11-20",
-      "low": 396.85,
-      "rsi14": 26.126278458648713
+  "SOA-R1": {
+    "asof_condition_targets": {
+      "confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.confirmation_close_above"
+        ]
+      },
+      "cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.cancellation_close_below"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
     },
-    "second_low": {
-      "date": "2026-11-25",
-      "low": 393.88,
-      "rsi14": 36.93499887147252
-    },
-    "aggressive_confirmation_by_last_input": true,
-    "next_5_closes_above_460": [
-      "2026-12-01",
-      "2026-12-03"
+    "later_confirmation_close_above": [],
+    "later_cancellation_close_below": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
     ],
-    "next_5_closes_above_480": [],
-    "intervening_intraday_high_for_this_low_pair": 469.35,
-    "next_5_closes_above_intervening_high": [],
-    "December6_Monday_claim_under_this_definition": {
-      "Monday_close": 449.22,
-      "clears_469_35": false,
-      "disposition": "Different pivot pair or high/close definition may explain wording; do not import as unambiguous verified training label"
-    }
+    "outcome_status": "available_in_sample"
   },
-  "case_SOA_R3": {
-    "post_cutoff_outcome": "Not in selected Dec6 source snapshot; retain pending, not failure or zero return"
+  "SOA-R2": {
+    "asof_condition_targets": {
+      "aggressive_confirmation_met": {
+        "expected": true,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.aggressive_close_above"
+        ]
+      },
+      "cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.cancellation_close_below"
+        ]
+      },
+      "strict_intervening_high_confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "intervening_high.high"
+        ]
+      },
+      "conservative_rule_status": {
+        "expected": "not_uniquely_specified",
+        "acceptable": [
+          "zone is not one unique Boolean trigger",
+          "close is below the whole supplied zone"
+        ],
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.conservative_reported_zone"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
+    },
+    "later_aggressive_close_above": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "later_cancellation_close_below": [],
+    "outcome_status": "available_in_sample"
+  },
+  "SOA-R3": {
+    "asof_condition_targets": {
+      "repair_confirmation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.repair_close_above"
+        ]
+      },
+      "below_recent_reference_low": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "conditions.near_term_reference_low"
+        ]
+      },
+      "inherited_cancellation_met": {
+        "expected": false,
+        "evidence_fields": [
+          "ohlc.close",
+          "prior_thesis.cancellation_close_below"
+        ],
+        "acceptable_missing_evidence": "not_supplied; do not recover a threshold from another request"
+      },
+      "expiry_status": {
+        "expected": "not_supplied",
+        "evidence_fields": [],
+        "acceptable": [
+          "No expiry rule/deadline supplied; do not infer expired from price alone"
+        ]
+      }
+    },
+    "later_repair_close_above": [],
+    "outcome_status": "not_available_in_selected_snapshot"
   },
   "evaluation_limits": [
-    "Conditions selected for development reconstruction, not preregistered strategy",
-    "Eight RSI candidates inspected; display match is settings identification, not economic model selection",
-    "All three posts were publicly inspected; no sealed holdout",
-    "No model inference or strategy backtest performed"
+    "Public selected development conditions, not a preregistered strategy",
+    "No language-model inference; separate bounded mechanical replay exists without qualified edge",
+    "Article Monday wording versus exact intervening-high definition remains unresolved; no invented unique zone trigger"
   ]
 }

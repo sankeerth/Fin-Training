@@ -60,5 +60,8 @@
     "parameter_changes": null,
     "selection_limits": "SPY chosen as broad-market reference; same upstream and correlated US market; not sealed independent promotion evidence",
     "reporting": "Keep both assets and all cost scenarios, including failures or zero trades; no winner selection"
-  }
+  },
+  "rsi_period": 14,
+  "prior_pivot_min_sessions": 6,
+  "prior_pivot_max_sessions": 60
 }

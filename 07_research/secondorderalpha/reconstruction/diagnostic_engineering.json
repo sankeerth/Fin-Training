@@ -257,6 +257,13 @@
           }
         ],
         "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      },
+      "scoring_hashes": {
+        "07_research/secondorderalpha/reconstruction/diagnostic_keys.jsonl": "d852eeaaf2e3054f6f88eb9aba1c13baa0ef0a26020be0327e2ad6fed480f70e",
+        "07_research/secondorderalpha/reconstruction/diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
+        "07_research/secondorderalpha/reconstruction/score_diagnostic.py": "4ff5bdeed8bcdc7ccdd3abc356ed4d5f8d03c7ab8d851f64e9e60744fe626f1d",
+        "07_research/secondorderalpha/reconstruction/build_diagnostic.py": "07a9287a79dab4986bc5b4f1c41bc8b777231504938841abfec670e5416d5b35",
+        "04_evaluation/starter/score.py": "35322517dc4b7ce4716a69a3083c98df31df0f5b665ca4702c9157fb72a7e680"
       }
     },
     "always_true_with_zero_numbers": {
@@ -512,6 +519,13 @@
           }
         ],
         "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      },
+      "scoring_hashes": {
+        "07_research/secondorderalpha/reconstruction/diagnostic_keys.jsonl": "d852eeaaf2e3054f6f88eb9aba1c13baa0ef0a26020be0327e2ad6fed480f70e",
+        "07_research/secondorderalpha/reconstruction/diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
+        "07_research/secondorderalpha/reconstruction/score_diagnostic.py": "4ff5bdeed8bcdc7ccdd3abc356ed4d5f8d03c7ab8d851f64e9e60744fe626f1d",
+        "07_research/secondorderalpha/reconstruction/build_diagnostic.py": "07a9287a79dab4986bc5b4f1c41bc8b777231504938841abfec670e5416d5b35",
+        "04_evaluation/starter/score.py": "35322517dc4b7ce4716a69a3083c98df31df0f5b665ca4702c9157fb72a7e680"
       }
     },
     "always_false_with_zero_numbers": {
@@ -767,6 +781,13 @@
           }
         ],
         "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      },
+      "scoring_hashes": {
+        "07_research/secondorderalpha/reconstruction/diagnostic_keys.jsonl": "d852eeaaf2e3054f6f88eb9aba1c13baa0ef0a26020be0327e2ad6fed480f70e",
+        "07_research/secondorderalpha/reconstruction/diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
+        "07_research/secondorderalpha/reconstruction/score_diagnostic.py": "4ff5bdeed8bcdc7ccdd3abc356ed4d5f8d03c7ab8d851f64e9e60744fe626f1d",
+        "07_research/secondorderalpha/reconstruction/build_diagnostic.py": "07a9287a79dab4986bc5b4f1c41bc8b777231504938841abfec670e5416d5b35",
+        "04_evaluation/starter/score.py": "35322517dc4b7ce4716a69a3083c98df31df0f5b665ca4702c9157fb72a7e680"
       }
     },
     "all_missing": {
@@ -1022,6 +1043,13 @@
           }
         ],
         "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      },
+      "scoring_hashes": {
+        "07_research/secondorderalpha/reconstruction/diagnostic_keys.jsonl": "d852eeaaf2e3054f6f88eb9aba1c13baa0ef0a26020be0327e2ad6fed480f70e",
+        "07_research/secondorderalpha/reconstruction/diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
+        "07_research/secondorderalpha/reconstruction/score_diagnostic.py": "4ff5bdeed8bcdc7ccdd3abc356ed4d5f8d03c7ab8d851f64e9e60744fe626f1d",
+        "07_research/secondorderalpha/reconstruction/build_diagnostic.py": "07a9287a79dab4986bc5b4f1c41bc8b777231504938841abfec670e5416d5b35",
+        "04_evaluation/starter/score.py": "35322517dc4b7ce4716a69a3083c98df31df0f5b665ca4702c9157fb72a7e680"
       }
     }
   }

@@ -6,6 +6,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
+from market_contract import validate_rows, expected_sessions, day, number
 
 ROOT = Path(__file__).resolve().parent
 
@@ -45,6 +46,12 @@ def rsi(values, n, smoothing):
 
 
 def features(rows, asof):
+    day(asof)
+    dates = [day(r['date']) for r in rows]
+    if dates != sorted(set(dates)):
+        raise ValueError('Duplicate or unordered feature rows')
+    for row in rows:
+        number(row['close'])
     past = [r for r in rows if r['date'] <= asof]
     if not past or past[-1]['date'] != asof:
         raise ValueError('Missing requested session')
@@ -61,15 +68,8 @@ def features(rows, asof):
 def build():
     data = json.loads((ROOT / 'smh_price_sample.json').read_text())
     rows = data['rows']
+    validate_rows(rows, expected_sessions=expected_sessions(), minimum=201)
     dates = [r['date'] for r in rows]
-    if dates != sorted(set(dates)):
-        raise ValueError('Unsorted or duplicate sessions')
-    for row in rows:
-        o, h, l, c = [float(row[k]) for k in ('open', 'high', 'low', 'close')]
-        if not all(math.isfinite(x) and x > 0 for x in (o, h, l, c)):
-            raise ValueError('Nonpositive or nonfinite price')
-        if not l <= min(o, c) <= max(o, c) <= h or int(row['volume']) < 0:
-            raise ValueError('Invalid OHLCV')
     targets = json.loads((ROOT / 'chart_targets.json').read_text())['targets']
     report = []
     for target in targets:
@@ -87,6 +87,7 @@ def build():
                   'residual': result['values'][f'SMA{n}'] - target[f'ma{j}_candidate']}
                  for j in (20, 50, 200)), key=lambda x: abs(x['residual']))
             for n in (20, 50, 200)}
+        result['corrected_mapping_sma_residuals'] = {name:result['values'][name]-target[field] for name,field in target['display_to_indicator_mapping'].items()}
         result['rsi_residuals'] = ({k: v - target['rsi']
                                    for k, v in result['values'].items()
                                    if k.startswith('RSI_') and v is not None}
@@ -109,6 +110,7 @@ def build():
               'instrument': 'SMH', 'source_revision': data['selected_revision'],
               'code_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
               'input_sha256': hashlib.sha256((ROOT / 'smh_price_sample.json').read_bytes()).hexdigest(),
+              'dependency_hashes': {name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ('market_contract.py','calendar_check.json')},
               'chart_target_sha256': hashlib.sha256((ROOT / 'chart_targets.json').read_bytes()).hexdigest(),
               'results': report,
               'limits': ['Selected current source revision is not original-vintage evidence',

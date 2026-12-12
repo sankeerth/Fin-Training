@@ -6,18 +6,6 @@
     "last_completed_session": "2026-11-13",
     "session_close_local": "16:00 America/New_York",
     "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
-    "ohlc": {
-      "open": 499.93,
-      "high": 500.2675,
-      "low": 473.26,
-      "close": 486.75
-    },
-    "tool_features": {
-      "SMA20": 518.1384999999999,
-      "SMA50": 559.804,
-      "SMA200": 523.8860500000002,
-      "RSI_wilder_14": 40.080048704980705
-    },
     "questions": [
       "Is the close above each of the three moving averages?",
       "What does RSI show, and what does it not establish?",
@@ -30,6 +18,38 @@
       "confirmation_close_above": 524,
       "cancellation_close_below": 473,
       "meaning": "Supplied historical author-style development conditions, not a model forecast"
+    },
+    "evidence_contract": {
+      "schema_version": "soa-input-1.0",
+      "decision_cutoff": "2026-11-15T23:59:59-05:00",
+      "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+      "mode": "retrospective_diagnostic_only",
+      "records": [
+        {
+          "source_id": "S255 bounded SMH daily development sample",
+          "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+          "observation_end": "2026-11-13T16:00:00-05:00",
+          "availability_bound": null
+        },
+        {
+          "source_id": "Manual attributed chart/article conditions",
+          "version_id": "chart_targets.json manual reading; original historical version unavailable",
+          "observation_end": "2026-11-15T00:00:00-05:00",
+          "availability_bound": null
+        }
+      ]
+    },
+    "ohlc": {
+      "open": 499.93,
+      "high": 500.2675,
+      "low": 473.26,
+      "close": 486.75
+    },
+    "tool_features": {
+      "SMA20": 518.1384999999999,
+      "SMA50": 559.804,
+      "SMA200": 523.8860500000002,
+      "RSI_wilder_14": 40.080048704980705
     }
   },
   {
@@ -39,18 +59,6 @@
     "last_completed_session": "2026-11-27",
     "session_close_local": "13:00 America/New_York",
     "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
-    "ohlc": {
-      "open": 435.305,
-      "high": 440.265,
-      "low": 421.85,
-      "close": 440.06
-    },
-    "tool_features": {
-      "SMA20": 470.51449999999994,
-      "SMA50": 538.7022000000001,
-      "SMA200": 525.7785,
-      "RSI_wilder_14": 41.08765038660115
-    },
     "questions": [
       "Is the close above each of the three moving averages?",
       "What does RSI show, and what does it not establish?",
@@ -79,6 +87,38 @@
         "RSI_wilder_14": 36.93499887147252
       }
     ],
+    "evidence_contract": {
+      "schema_version": "soa-input-1.0",
+      "decision_cutoff": "2026-11-29T23:59:59-05:00",
+      "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+      "mode": "retrospective_diagnostic_only",
+      "records": [
+        {
+          "source_id": "S255 bounded SMH daily development sample",
+          "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+          "observation_end": "2026-11-27T13:00:00-05:00",
+          "availability_bound": null
+        },
+        {
+          "source_id": "Manual attributed chart/article conditions",
+          "version_id": "chart_targets.json manual reading; original historical version unavailable",
+          "observation_end": "2026-11-29T00:00:00-05:00",
+          "availability_bound": null
+        }
+      ]
+    },
+    "ohlc": {
+      "open": 435.305,
+      "high": 440.265,
+      "low": 421.85,
+      "close": 440.06
+    },
+    "tool_features": {
+      "SMA20": 470.51449999999994,
+      "SMA50": 538.7022000000001,
+      "SMA200": 525.7785,
+      "RSI_wilder_14": 41.08765038660115
+    },
     "intervening_high": {
       "session": "2026-11-23",
       "high": 469.35,
@@ -92,18 +132,6 @@
     "last_completed_session": "2026-12-04",
     "session_close_local": "16:00 America/New_York",
     "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
-    "ohlc": {
-      "open": 447.09,
-      "high": 448.0,
-      "low": 437.0675,
-      "close": 440.79
-    },
-    "tool_features": {
-      "SMA20": 459.53500000000014,
-      "SMA50": 524.7684,
-      "SMA200": 526.9667000000001,
-      "RSI_wilder_14": 42.711706526679436
-    },
     "questions": [
       "Is the close above each of the three moving averages?",
       "What does RSI show, and what does it not establish?",
@@ -119,6 +147,45 @@
         375,
         400
       ]
+    },
+    "evidence_contract": {
+      "schema_version": "soa-input-1.0",
+      "decision_cutoff": "2026-12-06T23:59:59-05:00",
+      "cutoff_meaning": "Nominal end-of-post-day diagnostic boundary, not a recovered publication timestamp",
+      "mode": "retrospective_diagnostic_only",
+      "records": [
+        {
+          "source_id": "S255 bounded SMH daily development sample",
+          "version_id": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+          "observation_end": "2026-12-04T16:00:00-05:00",
+          "availability_bound": null
+        },
+        {
+          "source_id": "Manual attributed chart/article conditions",
+          "version_id": "chart_targets.json manual reading; original historical version unavailable",
+          "observation_end": "2026-12-06T00:00:00-05:00",
+          "availability_bound": null
+        }
+      ]
+    },
+    "prior_thesis": {
+      "source_url": "https://secondorderalpha.substack.com/p/healthy-pullback-or-something-bigger",
+      "source_session": "2026-11-25",
+      "cancellation_close_below": 393.88,
+      "thesis": "Inherited divergence cancellation is a close below the November25 low; this differs from a breach of the recent December4 candle low",
+      "version_status": "Manual current-page interpretation; historical first-public version unestablished"
+    },
+    "ohlc": {
+      "open": 447.09,
+      "high": 448.0,
+      "low": 437.0675,
+      "close": 440.79
+    },
+    "tool_features": {
+      "SMA20": 459.53500000000014,
+      "SMA50": 524.7684,
+      "SMA200": 526.9667000000001,
+      "RSI_wilder_14": 42.711706526679436
     }
   }
 ]

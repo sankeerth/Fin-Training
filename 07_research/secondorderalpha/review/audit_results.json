@@ -1,20 +1,20 @@
 {
   "scope": "Independent local engineering audit; no model/edge result",
-  "review_date_local": "2026-12-11",
-  "run_at_utc": "2026-12-12T02:17:57.076192+00:00",
-  "checkout_commit": "478bebd66be968989f9fa68ea846eb266ca767ce",
+  "review_date_local": "2026-12-12",
+  "run_at_utc": "2026-12-12T23:16:55.864531+00:00",
+  "checkout_commit": "c7065a9fa4687572a76a69ca774eeb7a4f1e1d07",
   "checks": {
     "all_files_read_and_structured_files_valid": {
-      "files": 50,
+      "files": 62,
       "pass": true
     },
     "declared_local_hashes": {
-      "checked": 18,
+      "checked": 26,
       "mismatches": []
     },
     "existing_test_suites": {
-      "07_research/secondorderalpha/reconstruction": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.417s\n\nOK\n",
-      "04_evaluation": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 0.062s\n\nOK\n"
+      "07_research/secondorderalpha/reconstruction": "Episode artifacts verified\n.............................\n----------------------------------------------------------------------\nRan 29 tests in 1.049s\n\nOK\n",
+      "04_evaluation": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 0.061s\n\nOK\n"
     },
     "isolated_rebuild": {
       "reconstruction/calculation_results.json": true,
@@ -25,13 +25,18 @@
       "reconstruction/diagnostic_keys.jsonl": true,
       "reconstruction/diagnostic_engineering.json": true,
       "data/baseline_job.json": true,
-      "data/baseline_requests.jsonl": true
+      "data/baseline_requests.jsonl": true,
+      "reconstruction/development_packets.json": true,
+      "reconstruction/development_keys.json": true,
+      "reconstruction/development_outcomes.json": true,
+      "reconstruction/condition_audit.json": true,
+      "reconstruction/later_followup_results.json": true,
+      "reconstruction/episode_derivation_manifest.json": true
     },
     "future_field_injection": {
-      "leaked_case_ids": [
-        "SOA-R1"
-      ],
-      "finding": "Episode builder copies every field except case_id; no fail-closed input schema",
+      "rejected": true,
+      "pass": true,
+      "finding": "Unknown episode fields now fail closed; nested canaries covered by regression tests",
       "original_packets_modified": false
     },
     "imported_code_hash_mutation": {
@@ -43,8 +48,9 @@
         "all": 17,
         "eligible": 0
       },
-      "declared_hashes_unchanged": true,
-      "finding": "reconstruct.py dependency is missing from replay hashes",
+      "declared_hashes_unchanged": false,
+      "pass": true,
+      "finding": "Changed RSI dependency now changes fingerprint",
       "original_code_modified": false
     },
     "independent_decimal_indicators": {
@@ -123,19 +129,19 @@
     },
     "malformed_response_boundary": {
       "null_response": {
-        "report_returned": false,
-        "exception": "AttributeError",
-        "message": "'NoneType' object has no attribute 'get'"
+        "report_returned": true,
+        "cases": 14,
+        "passed": 13
       },
       "list_response": {
-        "report_returned": false,
-        "exception": "AttributeError",
-        "message": "'list' object has no attribute 'get'"
+        "report_returned": true,
+        "cases": 14,
+        "passed": 13
       },
       "string_response": {
-        "report_returned": false,
-        "exception": "AttributeError",
-        "message": "'str' object has no attribute 'get'"
+        "report_returned": true,
+        "cases": 14,
+        "passed": 13
       },
       "null_answer": {
         "report_returned": true,
@@ -154,19 +160,18 @@
       "limit": "Specified European cash settlement only; no actual historical option valuation"
     },
     "market_validation_boundary": {
-      "deleted_session_accepted": true,
+      "deleted_session_accepted": false,
       "deleted_session": "2025-12-03",
-      "invalid_volumes_accepted": [
-        -0.5,
-        1.5,
-        true
-      ],
-      "limit": "Original supplied rows pass strict calendar and integer-volume checks; extension risk"
+      "invalid_volumes_accepted": [],
+      "pass": true,
+      "limit": "Bounded independently enumerated calendar; not a general exchange/halts engine"
     },
     "briefing_evidence_coverage": {
       "all_three_closes_below_all_supplied_smas": true,
-      "prior_thesis_supplied": [],
-      "R3_393_88_present_in_prepared_messages": false,
+      "prior_thesis_supplied": [
+        "SOA-R3"
+      ],
+      "R3_393_88_present_in_prepared_messages": true,
       "R3_prior_cancellation_in_reference_prose": true,
       "model_tool_access": []
     }

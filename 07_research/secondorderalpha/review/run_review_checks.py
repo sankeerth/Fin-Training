@@ -73,7 +73,7 @@ def decimal_rsi(values, n, mode):
 
 def main():
     result = {'scope': 'Independent local engineering audit; no model/edge result',
-              'review_date_local': '2026-12-11',
+              'review_date_local': '2026-12-12',
               'run_at_utc': datetime.now(timezone.utc).isoformat(),
               'checkout_commit': subprocess.check_output(
                   ['git', 'rev-parse', 'HEAD'], cwd=PROJECT, text=True).strip(),
@@ -131,7 +131,7 @@ def main():
         for suite in (str(module_rel/'reconstruction'), '04_evaluation'):
             tests[suite] = execute(tmp, '-m', 'unittest', 'discover', '-s', suite, '-p', 'test_*.py')
         checks['existing_test_suites'] = tests
-        tasks = [('reconstruct.py', []), ('relative_strength.py', []),
+        tasks = [('reconstruct.py', []), ('derive_episodes.py', []), ('relative_strength.py', []),
                  ('causal_replay.py', []), ('causal_replay.py', ['--instrument', 'SPY']),
                  ('build_diagnostic.py', []), ('prepare_baseline.py', [])]
         for script, args in tasks:
@@ -141,6 +141,7 @@ def main():
                       'spy_transfer_results.json', 'diagnostic_inputs.jsonl', 'diagnostic_keys.jsonl',
                       'diagnostic_engineering.json')]
         generated += ['data/baseline_job.json', 'data/baseline_requests.jsonl']
+        generated += ['reconstruction/'+name for name in ('development_packets.json','development_keys.json','development_outcomes.json','condition_audit.json','later_followup_results.json','episode_derivation_manifest.json')]
         checks['isolated_rebuild'] = {name: digest(MODULE/name) == digest(tmp/module_rel/name)
                                      for name in generated}
         assert all(checks['isolated_rebuild'].values())
@@ -149,11 +150,10 @@ def main():
         packets = read(base/'development_packets.json')
         packets[0]['future_outcome'] = {'future_close': 999999, 'review_canary': 'FUTURE_ONLY_CANARY'}
         (base/'development_packets.json').write_text(json.dumps(packets))
-        execute(tmp, str(module_rel/'reconstruction/prepare_baseline.py'))
-        emitted = [json.loads(x) for x in (tmp/module_rel/'data/baseline_requests.jsonl').read_text().splitlines()]
-        leaking = [x['case_id'] for x in emitted if 'FUTURE_ONLY_CANARY' in json.dumps(x['messages'])]
-        checks['future_field_injection'] = {'leaked_case_ids': leaking,
-            'finding': 'Episode builder copies every field except case_id; no fail-closed input schema',
+        mutation = subprocess.run([sys.executable,str(module_rel/'reconstruction/prepare_baseline.py')],cwd=tmp,capture_output=True,text=True)
+        assert mutation.returncode != 0, 'Future field must fail preparation'
+        checks['future_field_injection'] = {'rejected': True, 'pass': True,
+            'finding': 'Unknown episode fields now fail closed; nested canaries covered by regression tests',
             'original_packets_modified': False}
 
         # Changed imported calculation code is absent from the replay fingerprint.
@@ -166,8 +166,11 @@ def main():
         checks['imported_code_hash_mutation'] = {
             'before': before['opportunity_counts'], 'after': after['opportunity_counts'],
             'declared_hashes_unchanged': before['hashes'] == after['hashes'],
-            'finding': 'reconstruct.py dependency is missing from replay hashes',
+            'pass': before['hashes'] != after['hashes'],
+            'finding': 'Changed RSI dependency now changes fingerprint',
             'original_code_modified': False}
+        assert before['hashes'] != after['hashes']
+        assert before['hashes']['reconstruct.py'] != digest(base/'reconstruct.py')
 
     series = {ticker: read(RECON/name)['rows'] for ticker, name in
               [('SMH', 'smh_price_sample.json'), ('SPY', 'spy_transfer_sample.json')]}
@@ -317,6 +320,7 @@ def main():
         except Exception as exc:
             malformed[label] = {'report_returned': False, 'exception': type(exc).__name__, 'message': str(exc)}
     checks['malformed_response_boundary'] = malformed
+    assert all(x['report_returned'] and x['cases']==14 for x in malformed.values())
     checks['strict_field_types'] = {
         'bool_as_number_rejected': not score_diagnostic.starter.matches(True, {'expected':1, 'absolute_tolerance':1e-8}),
         'nan_rejected': not score_diagnostic.starter.matches(float('nan'), {'expected':1, 'absolute_tolerance':1e-8}),
@@ -329,7 +333,12 @@ def main():
         'pass': True, 'limit': 'Specified European cash settlement only; no actual historical option valuation'}
     rows = series['SMH']
     missing = rows[:230]+rows[231:]
-    causal_replay.validate_rows(missing)
+    try:
+        causal_replay.validate_rows(missing, expected_sessions=expected)
+        missing_accepted=True
+    except ValueError:
+        missing_accepted=False
+    assert not missing_accepted
     accepted_volumes = []
     for volume in (-0.5, 1.5, True):
         altered = copy.deepcopy(rows[:2]); altered[0]['volume'] = volume
@@ -337,9 +346,11 @@ def main():
             causal_replay.validate_rows(altered); accepted_volumes.append(volume)
         except (ValueError, TypeError):
             pass
-    checks['market_validation_boundary'] = {'deleted_session_accepted': True,
+    checks['market_validation_boundary'] = {'deleted_session_accepted': missing_accepted,
         'deleted_session': rows[230]['date'], 'invalid_volumes_accepted': accepted_volumes,
-        'limit': 'Original supplied rows pass strict calendar and integer-volume checks; extension risk'}
+        'pass': not missing_accepted and not accepted_volumes,
+        'limit': 'Bounded independently enumerated calendar; not a general exchange/halts engine'}
+    assert not accepted_volumes
     checks['briefing_evidence_coverage'] = {
         'all_three_closes_below_all_supplied_smas': all(p['ohlc']['close'] < p['tool_features'][k]
                                                      for p in packets for k in ('SMA20','SMA50','SMA200')),
@@ -349,6 +360,7 @@ def main():
             if x['case_id'] == 'SOA-R3'),
         'R3_prior_cancellation_in_reference_prose': '393.88 earlier pivot' in (MODULE/'training_and_evaluation.md').read_text(),
         'model_tool_access': job['tools']}
+    assert checks['briefing_evidence_coverage']['R3_393_88_present_in_prepared_messages']
     result['original_reviewed_files_unchanged'] = all(digest(MODULE/x['path']) == x['sha256'] for x in inventory)
     assert result['original_reviewed_files_unchanged']
     (HERE/'audit_results.json').write_text(json.dumps(result, indent=2, allow_nan=False)+'\n')

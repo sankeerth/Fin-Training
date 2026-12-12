@@ -1,0 +1,38 @@
+{
+  "status": "Claim qualification open; adoption vintages do not verify spending or token-price claims",
+  "checked_date_local": "2026-12-12",
+  "method_source": "https://docs.ramp.com/llms-guides/ai-index.txt",
+  "source_check": "Current methods re-opened; article retry inaccessible; no new historical claim values acquired",
+  "claims": [
+    {
+      "claim": "Business AI spending growth discussed in December6 article",
+      "exact_article_value": null,
+      "measure": "Unresolved: must identify spend_share versus spend_per_employee versus token_spend or another named statistic",
+      "unit_denominator_cohort": "Must match the cited statistic; do not substitute adopter percentage",
+      "period": null,
+      "change_formula": "Unresolved until exact measure and comparison periods established; percent growth differs from percentage-point change",
+      "release_version": null,
+      "availability_bound": null,
+      "usable_for_claim": false
+    },
+    {
+      "claim": "Token-price movement discussed in December6 article",
+      "exact_article_value": null,
+      "measure": "token_price candidate; model maker and input/output token type required",
+      "unit_denominator_cohort": "USD per million tokens; separate token-management cohort",
+      "period": null,
+      "change_formula": "Same token category/model/cohort and two dates required; no current-value substitution",
+      "release_version": null,
+      "availability_bound": null,
+      "usable_for_claim": false
+    },
+    {
+      "claim": "Adoption revision exercise already constructed",
+      "measure": "RAMPAIALL adoption share",
+      "unit_denominator_cohort": "Percent of paid-adoption sample businesses, not spending growth or semiconductor revenue",
+      "evidence": "../reconstruction/ramp_vintage_access.json",
+      "usable_for_claim": "Revision/missingness diagnostic only"
+    }
+  ],
+  "next_worker_job": "Extract exact cited metric/period/source span from an accessible article version; locate matching dated Ramp release. Report unresolved if unavailable; no provisioned API signup or alternate metric substitution."
+}

@@ -2,9 +2,13 @@
   "kind": "development indicator reconstruction and descriptive outcomes",
   "instrument": "SMH",
   "source_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
-  "code_sha256": "775ee7a4f1b08f5c7e2674470fa7ae34614b0a2ece70d39c81946fcf3a1655a0",
+  "code_sha256": "ed81c824b5e5dfed9994b232374667667276b050c3fb74196ef3f367b5abf0a0",
   "input_sha256": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
-  "chart_target_sha256": "7aec567a62e2073bb8bbb8f49968217db7a0541119af02b1bf46cb4d0ececa3a",
+  "dependency_hashes": {
+    "market_contract.py": "7c3f007744c3050ad4a56b5605f38c5f63c6561c6281b2234c07dfc1a6097fa2",
+    "calendar_check.json": "7b022a8f1afd3aa0090afea3b7d7efd4bd7b4e9d294de1eb117b79a414c513ed"
+  },
+  "chart_target_sha256": "b760e113df2dcb42cd5109c5de60393bec7f4c0b494f209cc68b1d4c5bf41cba",
   "results": [
     {
       "session": "2026-11-13",
@@ -53,6 +57,11 @@
           "display_field": "ma200_candidate",
           "residual": -0.003949999999804277
         }
+      },
+      "corrected_mapping_sma_residuals": {
+        "SMA20": -0.0015000000000782165,
+        "SMA50": 0.004000000000019099,
+        "SMA200": -0.003949999999804277
       },
       "rsi_residuals": {},
       "outcome_5_observed_sessions": {
@@ -134,6 +143,11 @@
           "display_field": "ma200_candidate",
           "residual": -0.0014999999999645297
         }
+      },
+      "corrected_mapping_sma_residuals": {
+        "SMA20": 0.0044999999999504325,
+        "SMA50": 0.002200000000016189,
+        "SMA200": -0.0014999999999645297
       },
       "rsi_residuals": {
         "RSI_wilder_7": 3.284285577345777,
@@ -224,6 +238,11 @@
           "display_field": "ma50_candidate",
           "residual": -0.00329999999996744
         }
+      },
+      "corrected_mapping_sma_residuals": {
+        "SMA20": -0.004999999999881766,
+        "SMA50": -0.0015999999999394277,
+        "SMA200": -0.00329999999996744
       },
       "rsi_residuals": {
         "RSI_wilder_7": 1.0498655179867313,
