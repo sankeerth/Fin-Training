@@ -201,3 +201,6 @@ December11 evaluation hardening: the module's existing-checker wrapper now repor
 
 
 December11 relative-strength dependency test: four predeclared SPY-ratio/SMA candidates (52/200/252 daily;52 weekly, raw and percent scales) fail to reproduce two displayed values at four-decimal precision. Nearest52-day residuals are−0.002569/+0.007344; neither is a rounding match. No arbitrary search or private-script identity claim. Two additional arithmetic/calendar/prefix test methods bring the local total to17, separately from30 core evaluator methods. The original standard SMA/RSI findings remain. Exact author benchmark/smoothing/adjustment semantics remain a local source gap; transparent independently named methods can still be taught.
+
+
+December11 status integrity: PROJECT_STATUS.json now derives module counts (3 reconstructed packets,14 paired questions/7 families,966 replay input rows,17 defined local test methods and1 completed trade) separately from the canonical28-case starter. Replay code/spec/input hashes are checked. The former market_backtest_run=false planning flag was stale after causal policy execution; it is now true with an explicit bounded price-only development scope, while model_run/training_run/qualified_predictive_edge_established remain false. This does not certify source chronology, expertise or economic validity.

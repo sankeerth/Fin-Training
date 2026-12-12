@@ -1,5 +1,8 @@
 """Generate current catalog/fixture counts and validate controlled source labels."""
+import ast
+from collections import Counter
 import csv
+import hashlib
 import json
 from pathlib import Path
 from datetime import datetime, timezone
@@ -34,6 +37,31 @@ def build():
     if any(p['case_family'] not in {r['case_id'] for r in families} for p in prompts):
         raise ValueError('Invalid evaluation family')
     booleans=[r['expected'] for k in keys for r in k['checks'].values() if type(r['expected']) is bool]
+    module=ROOT/'07_research/secondorderalpha/reconstruction'
+    module_inputs=[json.loads(line) for line in (module/'diagnostic_inputs.jsonl').read_text().splitlines() if line.strip()]
+    module_keys=[json.loads(line) for line in (module/'diagnostic_keys.jsonl').read_text().splitlines() if line.strip()]
+    input_ids=[r['case_id'] for r in module_inputs]
+    key_ids=[r['case_id'] for r in module_keys]
+    if len(set(input_ids))!=len(input_ids) or len(set(key_ids))!=len(key_ids) or set(input_ids)!=set(key_ids):
+        raise ValueError('Module diagnostic IDs duplicated or mismatched')
+    pairs=Counter(r['family'] for r in module_keys)
+    if any(n!=2 for n in pairs.values()):
+        raise ValueError('Module diagnostic pairs must have two members')
+    reports=[json.loads((module/name).read_text()) for name in ('replay_results.json','spy_transfer_results.json')]
+    for report in reports:
+        for filename,expected in report['hashes'].items():
+            if hashlib.sha256((module/filename).read_bytes()).hexdigest()!=expected:
+                raise ValueError('Stale replay report hash: '+filename)
+    module_status=dict(status='Public retrospective development only; not included in canonical starter counts',
+                       reconstructed_episode_packets=len(json.loads((module/'development_packets.json').read_text())),
+                       paired_question_cases=len(module_inputs),paired_families=len(pairs),
+                       replay_input_price_rows=sum(len(json.loads((module/name).read_text())['rows']) for name in ('smh_price_sample.json','spy_transfer_sample.json')),
+                       local_test_methods_defined=sum(isinstance(node,ast.FunctionDef) and node.name.startswith('test_')
+                           for path in module.glob('test_*.py') for node in ast.walk(ast.parse(path.read_text()))),
+                       replay_instruments=[r['instrument'] for r in reports],
+                       completed_trades_zero_cost=sum(len(r['scenarios'][0]['closed_trades']) for r in reports),
+                       model_responses_scored=False,independent_expert_review_run=False,
+                       report='07_research/secondorderalpha/reconstruction/README.md')
     result={'generated_at':datetime.now(timezone.utc).isoformat(),
             'counts':dict(sources=len(sources),books=len(rows('03_data/book_index.csv')),
                           repositories=len(rows('07_research/repository_inventory.csv')),
@@ -46,8 +74,11 @@ def build():
                           experiment_hypotheses=len(rows('05_experiments/experiment_register.csv'))),
             'development_boolean_checks':{'expected_true':booleans.count(True),'expected_false':booleans.count(False)},
             'active_order':'01_strategy/roadmap.md',
-            'model_run':False,'training_run':False,'market_backtest_run':False,
-            'execution_status_scope':'Planning checkpoint: no execution registered here; this generator cannot detect outside runs. Update its execution source when run manifests are introduced.',
+            'model_run':False,'training_run':False,'market_backtest_run':True,
+            'market_backtest_scope':'Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test',
+            'qualified_predictive_edge_established':False,
+            'analyst_module_development':module_status,
+            'execution_status_scope':'Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.',
             'readiness':'Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending',
             'counts_mean':'Indexed records and development designs, not qualified corpora or demonstrated skill'}
     return result

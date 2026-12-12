@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:43:43.874315+00:00",
+  "generated_at": "2026-12-12T00:45:02.977154+00:00",
   "counts": {
     "sources": 260,
     "books": 66,
@@ -20,8 +20,26 @@
   "active_order": "01_strategy/roadmap.md",
   "model_run": false,
   "training_run": false,
-  "market_backtest_run": false,
-  "execution_status_scope": "Planning checkpoint: no execution registered here; this generator cannot detect outside runs. Update its execution source when run manifests are introduced.",
+  "market_backtest_run": true,
+  "market_backtest_scope": "Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test",
+  "qualified_predictive_edge_established": false,
+  "analyst_module_development": {
+    "status": "Public retrospective development only; not included in canonical starter counts",
+    "reconstructed_episode_packets": 3,
+    "paired_question_cases": 14,
+    "paired_families": 7,
+    "replay_input_price_rows": 966,
+    "local_test_methods_defined": 17,
+    "replay_instruments": [
+      "SMH",
+      "SPY"
+    ],
+    "completed_trades_zero_cost": 1,
+    "model_responses_scored": false,
+    "independent_expert_review_run": false,
+    "report": "07_research/secondorderalpha/reconstruction/README.md"
+  },
+  "execution_status_scope": "Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.",
   "readiness": "Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending",
   "counts_mean": "Indexed records and development designs, not qualified corpora or demonstrated skill"
 }
