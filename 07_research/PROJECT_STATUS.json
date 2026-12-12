@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:46:40.889267+00:00",
+  "generated_at": "2026-12-12T00:50:03.224252+00:00",
   "counts": {
     "sources": 261,
     "books": 66,
@@ -24,6 +24,7 @@
   "market_backtest_scope": "Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test",
   "qualified_predictive_edge_established": false,
   "analyst_module_development": {
+    "prepared_baseline_requests": 17,
     "status": "Public retrospective development only; not included in canonical starter counts",
     "reconstructed_episode_packets": 3,
     "paired_question_cases": 14,

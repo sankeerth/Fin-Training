@@ -207,3 +207,6 @@ December11 status integrity: PROJECT_STATUS.json now derives module counts (3 re
 
 
 December11 source-comparability follow-up: S261/T14 adds a public Census BTOS methodology dependency to cross-check Ramp interpretation, not an asserted author feed. Method note inspected; current workbook HEAD403 and download-page JS shell retained as access limits. The training plan now specifies instrument/cohort/version comparability and a proposed definition-break task; no table parsed, new runnable case or model score.
+
+
+December11 executable handoff preparation:17 supplied-evidence requests are prepared for the pinned provisional Qwen3-4B/8B parent controls, without calling/downloading a model. The factory excludes answer/outcome files, strips scoring IDs/family labels from model messages, shuffles request order and hashes source/payload/code. This closes an A/B-label shortcut found during self-review. Executor metadata IDs must stay outside model text and be attached after generation. Field and episode reports remain separate; no protected test, accepted corpus or model-performance claim.

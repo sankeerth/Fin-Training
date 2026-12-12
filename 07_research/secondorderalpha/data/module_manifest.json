@@ -81,5 +81,7 @@
     "paired_diagnostic_scorer": "../reconstruction/score_diagnostic.py",
     "relative_strength_candidate_test": "../reconstruction/relative_strength_results.json"
   },
-  "briefing_review_template": "briefing_review.template.json"
+  "briefing_review_template": "briefing_review.template.json",
+  "prepared_public_baseline_job": "baseline_job.json",
+  "prepared_public_baseline_requests": "baseline_requests.jsonl"
 }

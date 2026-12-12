@@ -37,3 +37,11 @@ Deduplicate exact copies and related paraphrases, chart crops, syndicated storie
 The author supplies task ideas and analytical examples, not the whole knowledge base or an automatic label authority. Necessary general-market foundations are part of this module's declared inputs. Qualified primary data and independent calculations supply factual/numerical supervision. Original failed, inactive, contradictory and ambiguous cases are as important as successful examples. The eventual model can produce closely comparable briefings without copying the author's prose, private indicators or unverified causal claims.
 
 Acceptance requires source/version provenance, appropriate use conditions, timing qualification where applicable, reviewed task targets, cross-route split checks and learning-curve evidence. Mixture weights and quantities remain unresolved until diagnostics identify what needs training.
+
+## Prepared untouched-model development job
+
+`baseline_requests.jsonl` and `baseline_job.json` now prepare17 requests:14 paired field questions and3 episode briefings. The metadata pins the provisional Qwen3-4B/8B revisions, input/payload hashes, output budgets, proposed nonthinking mode, no-tool boundary and executor records required. **No model was called, installed or downloaded.** Reproduce with `python3 07_research/secondorderalpha/reconstruction/prepare_baseline.py` from the project root.
+
+Send only each request's `messages` to the model, with a fresh context per request. `case_id` and `task_group` are external executor metadata; attach the immutable ID after generation for scoring. A/B case labels correlate with answers, so sending raw fixtures or the whole job object would introduce a shortcut. The prepared payload removes IDs/family metadata, shuffles order with a recorded seed and rejects leaked scoring IDs. This is a development control, not proof of no model memory or a sealed evaluation.
+
+Keep the14 field responses and3 briefings in separate evaluation reports. Do not send answer keys, outcomes, full future prices, replay results or current web content. Preserve raw output hashes, parse failures and every missing response. Changing prompts/templates/tools creates a new run version. This package remains an unexecuted diagnostic job and has no accepted training corpus.

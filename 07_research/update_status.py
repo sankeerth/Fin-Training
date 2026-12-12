@@ -52,7 +52,10 @@ def build():
         for filename,expected in report['hashes'].items():
             if hashlib.sha256((module/filename).read_bytes()).hexdigest()!=expected:
                 raise ValueError('Stale replay report hash: '+filename)
-    module_status=dict(status='Public retrospective development only; not included in canonical starter counts',
+    baseline_job=json.loads((module.parent/'data/baseline_job.json').read_text())
+    if hashlib.sha256((module.parent/'data/baseline_requests.jsonl').read_bytes()).hexdigest()!=baseline_job['requests_sha256']:
+        raise ValueError('Baseline request payload hash mismatch')
+    module_status=dict(prepared_baseline_requests=baseline_job['request_count'],status='Public retrospective development only; not included in canonical starter counts',
                        reconstructed_episode_packets=len(json.loads((module/'development_packets.json').read_text())),
                        paired_question_cases=len(module_inputs),paired_families=len(pairs),
                        replay_input_price_rows=sum(len(json.loads((module/name).read_text())['rows']) for name in ('smh_price_sample.json','spy_transfer_sample.json')),

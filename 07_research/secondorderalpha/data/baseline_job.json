@@ -1,0 +1,58 @@
+{
+  "status": "Prepared only; no model execution, weights, outputs or scores",
+  "purpose": "Untouched supplied-evidence diagnosis before conditional analyst SFT; public development only",
+  "candidate_conditions": [
+    {
+      "model_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    },
+    {
+      "model_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    }
+  ],
+  "requested_thinking_mode": "nonthinking; executor must verify effective template support",
+  "decoding": {
+    "do_sample": false,
+    "seed": 0
+  },
+  "tools": [],
+  "execution_order_seed": 20261211,
+  "identity_boundary": "case_id/task_group are executor metadata, never model text; fresh independent context per request",
+  "preparation_code_sha256": "24894e30a553b4d0a600402b3f5544cb1ebcbc05111fb18b0fc289ec58135781",
+  "requests": "baseline_requests.jsonl",
+  "requests_sha256": "f726ba4f19b607eb4533ed24826a224365c0209df7a52f4d1419def506d0681c",
+  "request_count": 17,
+  "task_groups": {
+    "paired_fields": 14,
+    "episode_briefing": 3
+  },
+  "source_hashes": {
+    "diagnostic_inputs.jsonl": "7653e9b31c1fad9c1e1b05b006c01dbe8db4591d498539478ec3402c31282297",
+    "development_packets.json": "0f7db19c7ba0c1712030ada50ee05d1adb12369560c789f4422d0c07c0963b6e"
+  },
+  "executor_must_record": [
+    "runner/library versions",
+    "weight file identities",
+    "effective template and thinking flag",
+    "precision/quantization",
+    "generation settings and output limits",
+    "raw output hash and parse status",
+    "tool/network boundary"
+  ],
+  "submission": "Executor attaches immutable case_id to model answer/explanation externally; split elementary response JSONL from separately reviewed briefings",
+  "scoring": "reconstruction/score_diagnostic.py for14 field questions; unfilled briefing_review.template.json for3 episodes",
+  "forbidden_model_inputs": [
+    "answer keys",
+    "development outcomes",
+    "replay results",
+    "full future price samples",
+    "current web access"
+  ],
+  "limits": [
+    "No independent custody or sealed generalization claim",
+    "Numeric fields do not score explanation truth",
+    "Already-public cases cannot become protected tests",
+    "No additional downloads/installations authorized by this preparation script"
+  ]
+}
