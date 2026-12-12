@@ -71,6 +71,10 @@
     "later_observations": "../reconstruction/development_outcomes.json",
     "report": "../reconstruction/README.md",
     "accepted_for_training": false,
-    "eligible_for_sealed_test": false
+    "eligible_for_sealed_test": false,
+    "paired_diagnostic_inputs": "../reconstruction/diagnostic_inputs.jsonl",
+    "paired_diagnostic_keys": "../reconstruction/diagnostic_keys.jsonl",
+    "causal_policy_spec": "../reconstruction/replay_spec.json",
+    "causal_policy_results": "../reconstruction/replay_results.json"
   }
 }

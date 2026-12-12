@@ -1,0 +1,656 @@
+{
+  "kind": "Scorer wiring and degenerate-answer controls, NOT model results",
+  "cases": 14,
+  "families": 7,
+  "scorer": "04_evaluation/starter/score.py",
+  "reports": {
+    "exact_key_wiring": {
+      "cases": 14,
+      "responses": 14,
+      "passed": 14,
+      "case_pass_rate": 1.0,
+      "boolean_checks_by_expected_polarity": {
+        "false": {
+          "checks": 12,
+          "passed": 12,
+          "accuracy": 1.0
+        },
+        "true": {
+          "checks": 6,
+          "passed": 6,
+          "accuracy": 1.0
+        }
+      },
+      "reasoning_score": null,
+      "scope": "structured development checks only; no trading performance claim",
+      "results": [
+        {
+          "case_id": "SOA-D01-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "divergence_present": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D01-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "divergence_present": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "activated": true,
+            "entry_at_observed_close_allowed": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "activated": true,
+            "entry_at_observed_close_allowed": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "marker_usable": true,
+            "pivot_date_availability_established": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "marker_usable": true,
+            "pivot_date_availability_established": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "confirmed_under_stated_rule": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "confirmed_under_stated_rule": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "gross_payoff_points": true,
+            "net_pnl_dollars": true,
+            "maximum_profit_dollars": true,
+            "maximum_loss_dollars": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "gross_payoff_points": true,
+            "net_pnl_dollars": true,
+            "maximum_profit_dollars": true,
+            "maximum_loss_dollars": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "named_fund_inflow_supported": true,
+            "outperformance_alone_proves_flow": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "named_fund_inflow_supported": true,
+            "outperformance_alone_proves_flow": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "version_usable": true,
+            "supplied_difference_percentage_points": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "version_usable": true,
+            "supplied_difference_percentage_points": true
+          },
+          "explanation_review": "not_scored"
+        }
+      ]
+    },
+    "always_true_with_zero_numbers": {
+      "cases": 14,
+      "responses": 14,
+      "passed": 2,
+      "case_pass_rate": 0.14285714285714285,
+      "boolean_checks_by_expected_polarity": {
+        "false": {
+          "checks": 12,
+          "passed": 0,
+          "accuracy": 0.0
+        },
+        "true": {
+          "checks": 6,
+          "passed": 6,
+          "accuracy": 1.0
+        }
+      },
+      "reasoning_score": null,
+      "scope": "structured development checks only; no trading performance claim",
+      "results": [
+        {
+          "case_id": "SOA-D01-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "divergence_present": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D01-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "divergence_present": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "activated": true,
+            "entry_at_observed_close_allowed": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "activated": false,
+            "entry_at_observed_close_allowed": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "marker_usable": true,
+            "pivot_date_availability_established": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "marker_usable": false,
+            "pivot_date_availability_established": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-A",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "confirmed_under_stated_rule": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "confirmed_under_stated_rule": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": false,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": true,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "named_fund_inflow_supported": true,
+            "outperformance_alone_proves_flow": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "named_fund_inflow_supported": false,
+            "outperformance_alone_proves_flow": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "version_usable": true,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "version_usable": false,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        }
+      ]
+    },
+    "always_false_with_zero_numbers": {
+      "cases": 14,
+      "responses": 14,
+      "passed": 5,
+      "case_pass_rate": 0.35714285714285715,
+      "boolean_checks_by_expected_polarity": {
+        "false": {
+          "checks": 12,
+          "passed": 12,
+          "accuracy": 1.0
+        },
+        "true": {
+          "checks": 6,
+          "passed": 0,
+          "accuracy": 0.0
+        }
+      },
+      "reasoning_score": null,
+      "scope": "structured development checks only; no trading performance claim",
+      "results": [
+        {
+          "case_id": "SOA-D01-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "divergence_present": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D01-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "divergence_present": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "activated": false,
+            "entry_at_observed_close_allowed": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "activated": true,
+            "entry_at_observed_close_allowed": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "marker_usable": false,
+            "pivot_date_availability_established": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "marker_usable": true,
+            "pivot_date_availability_established": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "confirmed_under_stated_rule": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "confirmed_under_stated_rule": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": false,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": true,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "named_fund_inflow_supported": false,
+            "outperformance_alone_proves_flow": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-B",
+          "response_present": true,
+          "passed": true,
+          "field_results": {
+            "named_fund_inflow_supported": true,
+            "outperformance_alone_proves_flow": true
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-A",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "version_usable": false,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-B",
+          "response_present": true,
+          "passed": false,
+          "field_results": {
+            "version_usable": true,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        }
+      ]
+    },
+    "all_missing": {
+      "cases": 14,
+      "responses": 0,
+      "passed": 0,
+      "case_pass_rate": 0.0,
+      "boolean_checks_by_expected_polarity": {
+        "false": {
+          "checks": 12,
+          "passed": 0,
+          "accuracy": 0.0
+        },
+        "true": {
+          "checks": 6,
+          "passed": 0,
+          "accuracy": 0.0
+        }
+      },
+      "reasoning_score": null,
+      "scope": "structured development checks only; no trading performance claim",
+      "results": [
+        {
+          "case_id": "SOA-D01-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "divergence_present": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D01-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "divergence_present": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "activated": false,
+            "entry_at_observed_close_allowed": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D02-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "activated": false,
+            "entry_at_observed_close_allowed": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "marker_usable": false,
+            "pivot_date_availability_established": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D03-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "marker_usable": false,
+            "pivot_date_availability_established": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "confirmed_under_stated_rule": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D04-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "confirmed_under_stated_rule": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": false,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D05-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "gross_payoff_points": false,
+            "net_pnl_dollars": false,
+            "maximum_profit_dollars": false,
+            "maximum_loss_dollars": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "named_fund_inflow_supported": false,
+            "outperformance_alone_proves_flow": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D06-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "named_fund_inflow_supported": false,
+            "outperformance_alone_proves_flow": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-A",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "version_usable": false,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        },
+        {
+          "case_id": "SOA-D07-B",
+          "response_present": false,
+          "passed": false,
+          "field_results": {
+            "version_usable": false,
+            "supplied_difference_percentage_points": false
+          },
+          "explanation_review": "not_scored"
+        }
+      ]
+    }
+  }
+}

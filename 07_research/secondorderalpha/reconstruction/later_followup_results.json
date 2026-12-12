@@ -1,0 +1,67 @@
+{
+  "case_id": "SOA-R3",
+  "kind": "Four-session retrospective follow-up; original five-session target remains incomplete",
+  "source_revision": "vu3q8i6do9e58lu552qtb8tg2gb6l28g",
+  "access_sha256": "513e657ab11c49b0304b26277da227ed7e0f20aa1db3a4491904392177b59778",
+  "overlap_date": "2026-12-04",
+  "overlap_all_fields_match_original": true,
+  "later_sessions": [
+    {
+      "date": "2026-12-07",
+      "open": "423.7800",
+      "high": "426.2500",
+      "low": "415.8800",
+      "close": "423.3200",
+      "volume": "9057384"
+    },
+    {
+      "date": "2026-12-08",
+      "open": "427.3000",
+      "high": "430.8500",
+      "low": "418.7200",
+      "close": "422.9100",
+      "volume": "6655982"
+    },
+    {
+      "date": "2026-12-09",
+      "open": "422.1800",
+      "high": "436.1100",
+      "low": "419.8700",
+      "close": "435.7600",
+      "volume": "7900400"
+    },
+    {
+      "date": "2026-12-10",
+      "open": "428.2800",
+      "high": "439.1900",
+      "low": "413.1100",
+      "close": "413.4900",
+      "volume": "9849884"
+    }
+  ],
+  "through_session": "2026-12-10",
+  "observed_future_sessions": 4,
+  "required_five_session_status": "matured_unresolved_in_this_source_snapshot; Dec11 bar absent from selected latest commit, not a zero outcome",
+  "conditions": {
+    "close_above_480": [],
+    "close_below_frozen_Dec4_low_437_0675": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "low_at_or_below_400": [],
+    "close_below_prior_divergence_low_393_88": []
+  },
+  "descriptive_quote_returns": {
+    "Dec4_close_to_Dec10_close": -0.0619342544068604,
+    "Dec7_open_to_Dec10_close": -0.024281466798810603
+  },
+  "interpretation": "No 480 close-confirmation in four observed sessions; recent Dec4 candle low breached at Dec7 close; neither 400 area nor 393.88 earlier low reached in this partial window. Distinct levels must not be conflated. Not a trade score, model forecast or five-session win/loss.",
+  "limits": [
+    "New revision, separate from frozen 483-row reconstruction and replay",
+    "Single overlapping bar agreement does not qualify full history or upstream independence",
+    "No original-publication-version certification",
+    "No full-horizon inference; no option/fill calculation"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "purpose": "Bounded later-snapshot discovery for SOA-R3, not mutation of original 483-row sample",
+  "query": "SELECT commit_hash,date,message FROM dolt_log LIMIT 1",
+  "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20commit_hash%2Cdate%2Cmessage%20FROM%20dolt_log%20LIMIT%201",
+  "retrieved_at": "2026-12-12T00:26:09.645879+00:00",
+  "byte_ceiling": 12000,
+  "http_status": 200,
+  "bytes": 505,
+  "sha256": "f4f89431a28d2d9eb9db87a1e375e150ad51db09e8a5be240849d849708b68b4",
+  "response": {
+    "query_execution_status": "Success",
+    "query_execution_message": "",
+    "repository_owner": "post-no-preference",
+    "repository_name": "stocks",
+    "commit_ref": "master",
+    "sql_query": "SELECT commit_hash,date,message FROM dolt_log LIMIT 1",
+    "schema": [
+      {
+        "columnName": "commit_hash",
+        "columnType": "text"
+      },
+      {
+        "columnName": "date",
+        "columnType": "datetime(3)"
+      },
+      {
+        "columnName": "message",
+        "columnType": "text"
+      }
+    ],
+    "rows": [
+      {
+        "commit_hash": "vu3q8i6do9e58lu552qtb8tg2gb6l28g",
+        "date": "2026-12-11 05:30:38.355",
+        "message": "ohlcv 2026-12-10 update"
+      }
+    ]
+  },
+  "bounded_price_followup": {
+    "selected_revision": "vu3q8i6do9e58lu552qtb8tg2gb6l28g",
+    "query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'vu3q8i6do9e58lu552qtb8tg2gb6l28g' WHERE act_symbol='SMH' AND date IN ('2026-12-04','2026-12-07','2026-12-08','2026-12-09','2026-12-10') ORDER BY date LIMIT 5",
+    "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20date%2Copen%2Chigh%2Clow%2Cclose%2Cvolume%20FROM%20ohlcv%20AS%20OF%20%27vu3q8i6do9e58lu552qtb8tg2gb6l28g%27%20WHERE%20act_symbol%3D%27SMH%27%20AND%20date%20IN%20%28%272026-12-04%27%2C%272026-12-07%27%2C%272026-12-08%27%2C%272026-12-09%27%2C%272026-12-10%27%29%20ORDER%20BY%20date%20LIMIT%205",
+    "retrieved_at": "2026-12-12T00:27:14.122938+00:00",
+    "byte_ceiling": 12000,
+    "scope": "One overlap date plus four later completed sessions; not a five-session target or prospective forecast",
+    "http_status": 200,
+    "bytes": 1261,
+    "sha256": "d99eead605df20049bcca6ee9cb92cf5977ddb5e9186c20cbbe3310c7c646375",
+    "response": {
+      "query_execution_status": "Success",
+      "query_execution_message": "",
+      "repository_owner": "post-no-preference",
+      "repository_name": "stocks",
+      "commit_ref": "master",
+      "sql_query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'vu3q8i6do9e58lu552qtb8tg2gb6l28g' WHERE act_symbol='SMH' AND date IN ('2026-12-04','2026-12-07','2026-12-08','2026-12-09','2026-12-10') ORDER BY date LIMIT 5",
+      "schema": [
+        {
+          "columnName": "date",
+          "columnType": "date"
+        },
+        {
+          "columnName": "open",
+          "columnType": "decimal(14,4)"
+        },
+        {
+          "columnName": "high",
+          "columnType": "decimal(14,4)"
+        },
+        {
+          "columnName": "low",
+          "columnType": "decimal(14,4)"
+        },
+        {
+          "columnName": "close",
+          "columnType": "decimal(14,4)"
+        },
+        {
+          "columnName": "volume",
+          "columnType": "bigint"
+        }
+      ],
+      "rows": [
+        {
+          "date": "2026-12-04",
+          "open": "447.0900",
+          "high": "448.0000",
+          "low": "437.0675",
+          "close": "440.7900",
+          "volume": "10907963"
+        },
+        {
+          "date": "2026-12-07",
+          "open": "423.7800",
+          "high": "426.2500",
+          "low": "415.8800",
+          "close": "423.3200",
+          "volume": "9057384"
+        },
+        {
+          "date": "2026-12-08",
+          "open": "427.3000",
+          "high": "430.8500",
+          "low": "418.7200",
+          "close": "422.9100",
+          "volume": "6655982"
+        },
+        {
+          "date": "2026-12-09",
+          "open": "422.1800",
+          "high": "436.1100",
+          "low": "419.8700",
+          "close": "435.7600",
+          "volume": "7900400"
+        },
+        {
+          "date": "2026-12-10",
+          "open": "428.2800",
+          "high": "439.1900",
+          "low": "413.1100",
+          "close": "413.4900",
+          "volume": "9849884"
+        }
+      ]
+    }
+  }
+}

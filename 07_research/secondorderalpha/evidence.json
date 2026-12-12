@@ -103,5 +103,14 @@
     "development_packets": 3,
     "model_inference": false,
     "original_vintage_accepted": false
+  },
+  "continuation": {
+    "causal_replay": "reconstruction/replay_results.json",
+    "paired_public_diagnostic": "reconstruction/diagnostic_inputs.jsonl",
+    "engineering_methods": 12,
+    "later_R3_four_session_followup": "reconstruction/later_followup_results.json",
+    "upstream_source_qualification": "S260 Ramp and FRED; see source notes in training_and_evaluation.md",
+    "model_inference_run": false,
+    "training_run": false
   }
 }

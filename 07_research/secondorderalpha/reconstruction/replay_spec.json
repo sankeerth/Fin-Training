@@ -1,0 +1,52 @@
+{
+  "id": "SOA-CAUSAL-DEV-001",
+  "status": "fixed before first execution on existing already-inspected development sample; not preregistered blind research",
+  "purpose": "Test timing, missingness and implementation mechanics; explore whether one transparent divergence rule merits a later independent comparison",
+  "author_identity": "Independent pedagogical rule; NOT recovered author system or a model output",
+  "instrument": "SMH",
+  "price_file": "smh_price_sample.json",
+  "warmup_sessions": 200,
+  "pivot_left": 5,
+  "pivot_right": 5,
+  "pivot_definition": "Strict low below each of five left and five right lows; equal lows are not pivots. Knowable only at right-window close.",
+  "prior_pivot": "Most recent confirmed pivot, 6 to 60 sessions before new pivot; no searching older alternatives for a favorable divergence",
+  "divergence": "New pivot low strictly lower; Wilder RSI14 at new pivot close strictly higher than prior pivot RSI14",
+  "activation": "Close strictly above maximum intraday high strictly between pivots; never before confirmation close",
+  "cancellation": "Close strictly below second pivot low; cancellation takes priority over activation",
+  "setup_expiry_sessions": 20,
+  "position": "One long unlevered position, no pyramiding; simultaneous/new setups while an order or position is active are logged but not traded",
+  "entry": "Next observed session open after close-confirmed activation; absent next open is pending, not zero return",
+  "exit": "Next observed open after first close below frozen second-pivot low OR after 20 complete holding-session closes including entry session; no intrabar stop. Missing next open remains pending.",
+  "terminal_policy": "Do not liquidate at arbitrary dataset boundary; report open/pending separately",
+  "cost_per_side_bps": [
+    0,
+    10,
+    25
+  ],
+  "cost_formula": "Net factor = exit_open*(1-c)/(entry_open*(1+c)), c=bps/10000; scenarios, not measured spreads/fees",
+  "capital": "All cash allocated to single position, fractional units, cash earns zero; no borrowing or shorting",
+  "passive_reference": "Same evaluation start open after 200 warmup rows through final sample close; price-only, dividends excluded",
+  "comparison_limits": "Strategy reference equity marked at final close with hypothetical exit cost; main closed-trade statistics exclude terminal position and show pending separately. No exposure-matched causal alpha claim.",
+  "inference": "No significance, Sharpe optimization or confidence claim from one selected ETF. Report count, exposure, drawdown, total marked return, closed trades and censoring. Preserve all trials.",
+  "trial_registry": [
+    {
+      "trial": 1,
+      "rule": "Only fixed 5/5 pivot, RSI14, 20-session expiry/holding rule",
+      "selection": "Engineering development choice after seeing three articles; no tuning based on replay results"
+    }
+  ],
+  "non_goals": [
+    "No trained-model performance",
+    "No original-vintage certification",
+    "No options P&L",
+    "No private indicator recovery",
+    "No broader horizon restriction",
+    "No parameter selection from best return"
+  ],
+  "warmup_policy": "Rows 0..199 initialize indicators only. Evaluation/detection begins at index200; earlier pivots do not seed a setup. First evaluation-window pivot is retained as a prior, not traded.",
+  "clarification_log": [
+    "After first execution, documented existing warmup-state implementation explicitly; no parameter, state or result changed.",
+    "Engineering review separated holding_sessions from setup_expiry_sessions in configuration; both remain20 and no replay result changes."
+  ],
+  "holding_sessions": 20
+}

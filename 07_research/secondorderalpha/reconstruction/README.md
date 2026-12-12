@@ -79,3 +79,53 @@ Four local numerical/leakage tests pass, covering hand-calculated smoothing, war
 These records are public development material, excluded from sealed comparisons and not automatically accepted into either training route. No language-model inference, SFT, paid access, portfolio replay or options return calculation ran.
 
 For a later baseline runner, expose only `development_packets.json` and an allowlisted numerical-tool interface. Keep keys, outcomes, full-sample future rows and unrestricted current web access outside the model's input boundary. Hash model responses before evaluating. These already-public reconstructed cases measure source/number/condition handling; they cannot become a sealed historical forecasting test merely by hiding the local key file.
+
+## Causal replay added December11
+
+`replay_spec.json` fixes one independent educational policy before its first run: strict5-left/5-right pivots, Wilder RSI14 divergence against the most recent confirmed pivot within6–60 sessions, close above the intervening intraday high, next-open entry, close-only cancellation or20-session holding limit followed by next-open exit. Setup expiry is20 sessions; one long position, no pyramiding. These parameters are development choices, **not recovered author settings**, and the20-session example does not narrow the project horizon. The200 warm-up bars initialize indicators; pivot state begins with the evaluation window. This warm-up behavior was explicitly documented after the first run without changing code or results.
+
+Every qualifying evaluation-window pivot is retained, including negative cases. Signals are stamped at the confirmation close rather than the earlier pivot candle. There is no optimized variant search. The483-row sample yields283 evaluation sessions, October21,2025–December4,2026:
+
+| Measure | Result |
+|---|---|
+| Confirmed pivot opportunities |17 |
+| Qualifying bullish divergences |3 |
+| Pre-entry cancellations |1 |
+| Completed trades |1 |
+| Unactivated setup at sample end |1; censored, not a loss or win |
+| Closed trade |September22 open591.67 → October19 open556.73; close-cancellation exit |
+| Price return before costs |−5.9053% |
+| Net return,10/25 basis points per side |−6.0933% / −6.3746% |
+| Invested sessions |19 of283 |
+| Marked maximum drawdown, zero-cost scenario |−14.8462% |
+| Passive same-window price return, zero-cost |+27.0069% |
+
+The passive reference has substantially different exposure and is not an alpha estimate. Cost assumptions are sensitivities, not measured spreads or actual fills. Cash earns zero; dividends are omitted; vendor and adjustment uncertainties remain. The daily-close cancellation is intentionally not an intraday stop. No terminal forced liquidation hides censoring. No Sharpe, significance or generalized success rate is asserted from one trade. **Keep this negative result; do not modify the rule to rescue it.** Any later rule is a new logged trial requiring new evidence.
+
+The November25 pivot becomes knowable December3 under this specific5/5 rule. Its prior confirmed pivot is November5, producing a516.65 activation level. This differs from the manually selected November20/25 pair and469.35 intervening high in the article reconstruction. November20 is not a strict5/5 low because the lower November25 low falls in its right window. This disagreement exposes a real method-definition gap; it does not establish which rule the author used or justify shortening windows to match a desired outcome.
+
+Run `python3 07_research/secondorderalpha/reconstruction/causal_replay.py`. `replay_results.json` contains the complete pivot ledger, setup transitions, trades, pending state, equity and input/spec/code hashes. The local suite now has12 test methods: the original4 plus8 replay controls, including every sample prefix preserving previously knowable events, decisions and completed trades, future-price poisoning, next-open fills, costs, cancellation priority, expiry and terminal censoring. These are engineering checks, not model or economic validation.
+
+## Original paired model diagnostic
+
+`diagnostic_inputs.jsonl` contains14 original supplied-data cases in7 related pairs. `diagnostic_keys.jsonl` is separate. Families test divergence, activation, delayed-marker availability, unfinished higher-timeframe bars, settlement payoff, flow attribution and macro-version timing. They are **public development material**, separate from the canonical28-case starter and excluded from sealed evaluations. Prompt fields intentionally name the requested output schema, not the answer.
+
+The existing `04_evaluation/starter/score.py` can score them without a new evaluation framework:
+
+```sh
+python3 04_evaluation/starter/score.py --keys 07_research/secondorderalpha/reconstruction/diagnostic_keys.jsonl --responses /absolute/path/to/frozen_responses.jsonl --output /absolute/path/to/report.json
+```
+
+Response rows use `{"case_id":"SOA-D01-A","answer":{"divergence_present":true}}` with the appropriate fields for each case. Do not show the key file to the model. Pin model revision, prompt, chat template, tool interface and inference settings; hash responses before scoring. Report family and expected-polarity results and paired consistency, rather than presenting the aggregate as reasoning quality. Extra unsupported prose is not checked by this field scorer and needs separate claim review. These14 simple cases diagnose elementary failures; they cannot demonstrate expert analysis or forecasting.
+
+`build_diagnostic.py` reproducibly builds these files and `diagnostic_engineering.json` using the existing scorer. Exact-key wiring passes14/14; always-true/zero-number answers pass2/14, always-false/zero-number answers5/14, omission0/14. These are synthetic scorer controls, **not model predictions**. The nonzero degenerate baselines are recorded so a weak model cannot be presented as impressive merely for cautious answers. No model inference or training has yet run.
+
+## Methodological source follow-up
+
+[Bailey, Borwein, López de Prado and Zhu, *The Probability of Backtest Overfitting*](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf), February2015 revision, was directly inspected for its treatment of repeated strategy selection. It motivates retaining all trials; it does not supply a meaningful PBO estimate for our one-rule/one-trade sample. CSCV is not implemented here and does not replace chronological, exposure-qualified and prospective controls. [Lo, Mamaysky and Wang's primary NBER abstract](https://www.nber.org/papers/w7613) provides a systematic technical-pattern research lead; search returned the abstract, but a subsequent direct page open failed. No paper-specific algorithm has been ported or its empirical results generalized to this module.
+
+## Later outcome check without changing the original sample
+
+`later_snapshot_access.json` records a separate head lookup and a five-row exact-key request at revision `vu3q8i6do9e58lu552qtb8tg2gb6l28g` (commit message reports December10 data). One overlap bar on December4 matches every original saved field. Four later bars cover December7–10; the original483-row sample, its inputs and the replay remain unchanged.
+
+`later_followup_results.json` retains those bars and the arithmetic. Through December10, there is no close above480; all four closes are below the frozen December4 candle low437.0675. Neither the400 support boundary nor393.88 earlier low is reached. December4-close to December10-close is−6.1934%; December7-open to December10-close is−2.4281%. These are descriptive partial-window quote ratios, not an executable forecast/trade score. The latest selected source lacks December11, so the originally described five-session follow-through is **matured but unresolved in this source**, not zero or a convenient four-session replacement. This illustrates why a near-term candle failure, deeper-support failure and trade loss are different targets.

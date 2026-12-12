@@ -1,0 +1,4841 @@
+{
+  "kind": "Selected-sample causal engineering replay, not trained-model/edge test",
+  "hashes": {
+    "replay_spec.json": "597264162928625af22b40bcc083e0675f3376e604819ee947d7825e41e486e7",
+    "smh_price_sample.json": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+    "causal_replay.py": "2a02b2af94e3f1e2744bdeee7ea19a744e7f0e7254cac500ba2df9e9b86d5e64"
+  },
+  "sample": {
+    "rows": 483,
+    "start": "2025-01-02",
+    "end": "2026-12-04",
+    "evaluation_start": "2025-10-21"
+  },
+  "pivot_opportunities": [
+    {
+      "id": "P-2025-10-22",
+      "pivot": {
+        "index": 201,
+        "session": "2025-10-22",
+        "known_index": 206,
+        "known_session": "2025-10-29",
+        "low": 332.4,
+        "rsi14": 56.10880553883343
+      },
+      "prior": null,
+      "eligible": false,
+      "reason": "no_prior_confirmed_pivot"
+    },
+    {
+      "id": "P-2025-11-21",
+      "pivot": {
+        "index": 223,
+        "session": "2025-11-21",
+        "known_index": 228,
+        "known_session": "2025-12-01",
+        "low": 315.05,
+        "rsi14": 39.309420290378554
+      },
+      "prior": {
+        "index": 201,
+        "session": "2025-10-22",
+        "known_index": 206,
+        "known_session": "2025-10-29",
+        "low": 332.4,
+        "rsi14": 56.10880553883343
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2025-12-17",
+      "pivot": {
+        "index": 240,
+        "session": "2025-12-17",
+        "known_index": 245,
+        "known_session": "2025-12-24",
+        "low": 338.062,
+        "rsi14": 40.40664379820931
+      },
+      "prior": {
+        "index": 223,
+        "session": "2025-11-21",
+        "known_index": 228,
+        "known_session": "2025-12-01",
+        "low": 315.05,
+        "rsi14": 39.309420290378554
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-02-04",
+      "pivot": {
+        "index": 272,
+        "session": "2026-02-04",
+        "known_index": 277,
+        "known_session": "2026-02-11",
+        "low": 374.24,
+        "rsi14": 45.0085376281675
+      },
+      "prior": {
+        "index": 240,
+        "session": "2025-12-17",
+        "known_index": 245,
+        "known_session": "2025-12-24",
+        "low": 338.062,
+        "rsi14": 40.40664379820931
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-03-09",
+      "pivot": {
+        "index": 294,
+        "session": "2026-03-09",
+        "known_index": 299,
+        "known_session": "2026-03-16",
+        "low": 374.1601,
+        "rsi14": 46.67811544238366
+      },
+      "prior": {
+        "index": 272,
+        "session": "2026-02-04",
+        "known_index": 277,
+        "known_session": "2026-02-11",
+        "low": 374.24,
+        "rsi14": 45.0085376281675
+      },
+      "eligible": true,
+      "reason": "bullish_divergence",
+      "level": 427.94,
+      "cancel_level": 374.1601
+    },
+    {
+      "id": "P-2026-03-30",
+      "pivot": {
+        "index": 309,
+        "session": "2026-03-30",
+        "known_index": 314,
+        "known_session": "2026-04-07",
+        "low": 359.862,
+        "rsi14": 34.370124533799284
+      },
+      "prior": {
+        "index": 294,
+        "session": "2026-03-09",
+        "known_index": 299,
+        "known_session": "2026-03-16",
+        "low": 374.1601,
+        "rsi14": 46.67811544238366
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-05-19",
+      "pivot": {
+        "index": 344,
+        "session": "2026-05-19",
+        "known_index": 349,
+        "known_session": "2026-05-27",
+        "low": 527.87,
+        "rsi14": 60.91096004276298
+      },
+      "prior": {
+        "index": 309,
+        "session": "2026-03-30",
+        "known_index": 314,
+        "known_session": "2026-04-07",
+        "low": 359.862,
+        "rsi14": 34.370124533799284
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-06-09",
+      "pivot": {
+        "index": 358,
+        "session": "2026-06-09",
+        "known_index": 363,
+        "known_session": "2026-06-16",
+        "low": 554.66,
+        "rsi14": 55.68160549857195
+      },
+      "prior": {
+        "index": 344,
+        "session": "2026-05-19",
+        "known_index": 349,
+        "known_session": "2026-05-27",
+        "low": 527.87,
+        "rsi14": 60.91096004276298
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-07-07",
+      "pivot": {
+        "index": 376,
+        "session": "2026-07-07",
+        "known_index": 381,
+        "known_session": "2026-07-14",
+        "low": 566.83,
+        "rsi14": 45.351704830270826
+      },
+      "prior": {
+        "index": 358,
+        "session": "2026-06-09",
+        "known_index": 363,
+        "known_session": "2026-06-16",
+        "low": 554.66,
+        "rsi14": 55.68160549857195
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-07-17",
+      "pivot": {
+        "index": 384,
+        "session": "2026-07-17",
+        "known_index": 389,
+        "known_session": "2026-07-24",
+        "low": 536.81,
+        "rsi14": 41.15129558429107
+      },
+      "prior": {
+        "index": 376,
+        "session": "2026-07-07",
+        "known_index": 381,
+        "known_session": "2026-07-14",
+        "low": 566.83,
+        "rsi14": 45.351704830270826
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-07-29",
+      "pivot": {
+        "index": 392,
+        "session": "2026-07-29",
+        "known_index": 397,
+        "known_session": "2026-08-05",
+        "low": 503.63,
+        "rsi14": 32.96453288815073
+      },
+      "prior": {
+        "index": 384,
+        "session": "2026-07-17",
+        "known_index": 389,
+        "known_session": "2026-07-24",
+        "low": 536.81,
+        "rsi14": 41.15129558429107
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-08-24",
+      "pivot": {
+        "index": 410,
+        "session": "2026-08-24",
+        "known_index": 415,
+        "known_session": "2026-08-31",
+        "low": 540.75,
+        "rsi14": 41.690795856513105
+      },
+      "prior": {
+        "index": 392,
+        "session": "2026-07-29",
+        "known_index": 397,
+        "known_session": "2026-08-05",
+        "low": 503.63,
+        "rsi14": 32.96453288815073
+      },
+      "eligible": false,
+      "reason": "no_lower_price_low"
+    },
+    {
+      "id": "P-2026-09-03",
+      "pivot": {
+        "index": 418,
+        "session": "2026-09-03",
+        "known_index": 423,
+        "known_session": "2026-09-11",
+        "low": 540.07,
+        "rsi14": 45.67806252061996
+      },
+      "prior": {
+        "index": 410,
+        "session": "2026-08-24",
+        "known_index": 415,
+        "known_session": "2026-08-31",
+        "low": 540.75,
+        "rsi14": 41.690795856513105
+      },
+      "eligible": true,
+      "reason": "bullish_divergence",
+      "level": 573.21,
+      "cancel_level": 540.07
+    },
+    {
+      "id": "P-2026-09-14",
+      "pivot": {
+        "index": 424,
+        "session": "2026-09-14",
+        "known_index": 429,
+        "known_session": "2026-09-21",
+        "low": 537.73,
+        "rsi14": 42.13615878974886
+      },
+      "prior": {
+        "index": 418,
+        "session": "2026-09-03",
+        "known_index": 423,
+        "known_session": "2026-09-11",
+        "low": 540.07,
+        "rsi14": 45.67806252061996
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-10-22",
+      "pivot": {
+        "index": 452,
+        "session": "2026-10-22",
+        "known_index": 457,
+        "known_session": "2026-10-29",
+        "low": 520.53,
+        "rsi14": 31.616267799248007
+      },
+      "prior": {
+        "index": 424,
+        "session": "2026-09-14",
+        "known_index": 429,
+        "known_session": "2026-09-21",
+        "low": 537.73,
+        "rsi14": 42.13615878974886
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-11-05",
+      "pivot": {
+        "index": 462,
+        "session": "2026-11-05",
+        "known_index": 467,
+        "known_session": "2026-11-12",
+        "low": 445.59,
+        "rsi14": 26.028037722787943
+      },
+      "prior": {
+        "index": 452,
+        "session": "2026-10-22",
+        "known_index": 457,
+        "known_session": "2026-10-29",
+        "low": 520.53,
+        "rsi14": 31.616267799248007
+      },
+      "eligible": false,
+      "reason": "no_higher_rsi"
+    },
+    {
+      "id": "P-2026-11-25",
+      "pivot": {
+        "index": 476,
+        "session": "2026-11-25",
+        "known_index": 481,
+        "known_session": "2026-12-03",
+        "low": 393.88,
+        "rsi14": 36.93499887147252
+      },
+      "prior": {
+        "index": 462,
+        "session": "2026-11-05",
+        "known_index": 467,
+        "known_session": "2026-11-12",
+        "low": 445.59,
+        "rsi14": 26.028037722787943
+      },
+      "eligible": true,
+      "reason": "bullish_divergence",
+      "level": 516.65,
+      "cancel_level": 393.88
+    }
+  ],
+  "opportunity_counts": {
+    "all": 17,
+    "eligible": 3
+  },
+  "scenarios": [
+    {
+      "cost_per_side_bps": 0,
+      "events": [
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-16",
+          "level": 427.94,
+          "cancel_level": 374.1601,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-30",
+          "state": "cancelled_before_entry"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-11",
+          "level": 573.21,
+          "cancel_level": 540.07,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-21",
+          "state": "activated"
+        },
+        {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "state": "forming"
+        }
+      ],
+      "closed_trades": [
+        {
+          "id": "P-2026-09-03",
+          "entry_session": "2026-09-22",
+          "entry_open": 591.67,
+          "exit_session": "2026-10-19",
+          "exit_open": 556.73,
+          "reason": "close_cancellation",
+          "return_net": -0.0590531884327411,
+          "holding_sessions": 19
+        }
+      ],
+      "pending": {
+        "setup": {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "known_index": 481
+        },
+        "position": null,
+        "next_open_order": null
+      },
+      "summary": {
+        "closed_trades": 1,
+        "wins": 0,
+        "marked_total_return": -0.05905318843274121,
+        "maximum_marked_drawdown": -0.14846190250828206,
+        "invested_sessions": 19,
+        "evaluation_sessions": 283,
+        "passive_same_window_price_return": 0.27006857603872536
+      },
+      "equity": [
+        {
+          "session": "2025-10-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-22",
+          "equity": 1.0266871735933882,
+          "invested": true
+        },
+        {
+          "session": "2026-09-23",
+          "equity": 1.0164618790880051,
+          "invested": true
+        },
+        {
+          "session": "2026-09-24",
+          "equity": 1.0149576622103538,
+          "invested": true
+        },
+        {
+          "session": "2026-09-25",
+          "equity": 1.0251660554025046,
+          "invested": true
+        },
+        {
+          "session": "2026-09-28",
+          "equity": 1.0140956952355198,
+          "invested": true
+        },
+        {
+          "session": "2026-09-29",
+          "equity": 1.0257407000523941,
+          "invested": true
+        },
+        {
+          "session": "2026-09-30",
+          "equity": 1.029289975831122,
+          "invested": true
+        },
+        {
+          "session": "2026-10-01",
+          "equity": 1.0441800327885475,
+          "invested": true
+        },
+        {
+          "session": "2026-10-02",
+          "equity": 1.0657968124123245,
+          "invested": true
+        },
+        {
+          "session": "2026-10-05",
+          "equity": 1.071374245778897,
+          "invested": true
+        },
+        {
+          "session": "2026-10-06",
+          "equity": 1.0690080619264117,
+          "invested": true
+        },
+        {
+          "session": "2026-10-07",
+          "equity": 1.0563827809420792,
+          "invested": true
+        },
+        {
+          "session": "2026-10-08",
+          "equity": 1.0263660486419794,
+          "invested": true
+        },
+        {
+          "session": "2026-10-09",
+          "equity": 1.0197069312285565,
+          "invested": true
+        },
+        {
+          "session": "2026-10-12",
+          "equity": 0.9988507107002215,
+          "invested": true
+        },
+        {
+          "session": "2026-10-13",
+          "equity": 0.9940000338026265,
+          "invested": true
+        },
+        {
+          "session": "2026-10-14",
+          "equity": 0.9544847634661213,
+          "invested": true
+        },
+        {
+          "session": "2026-10-15",
+          "equity": 0.944512988659219,
+          "invested": true
+        },
+        {
+          "session": "2026-10-16",
+          "equity": 0.9123159869521862,
+          "invested": true
+        },
+        {
+          "session": "2026-10-19",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-20",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-21",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-22",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-23",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-26",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-27",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-28",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-29",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-10-30",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-02",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-03",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-04",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-05",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-06",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-09",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-10",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-11",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-12",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-13",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-16",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-17",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-18",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-19",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-20",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-23",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-24",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-25",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-27",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-11-30",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-12-01",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-12-02",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-12-03",
+          "equity": 0.9409468115672588,
+          "invested": false
+        },
+        {
+          "session": "2026-12-04",
+          "equity": 0.9409468115672588,
+          "invested": false
+        }
+      ]
+    },
+    {
+      "cost_per_side_bps": 10,
+      "events": [
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-16",
+          "level": 427.94,
+          "cancel_level": 374.1601,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-30",
+          "state": "cancelled_before_entry"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-11",
+          "level": 573.21,
+          "cancel_level": 540.07,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-21",
+          "state": "activated"
+        },
+        {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "state": "forming"
+        }
+      ],
+      "closed_trades": [
+        {
+          "id": "P-2026-09-03",
+          "entry_session": "2026-09-22",
+          "entry_open": 591.67,
+          "exit_session": "2026-10-19",
+          "exit_open": 556.73,
+          "reason": "close_cancellation",
+          "return_net": -0.060933202042266044,
+          "holding_sessions": 19
+        }
+      ],
+      "pending": {
+        "setup": {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "known_index": 481
+        },
+        "position": null,
+        "next_open_order": null
+      },
+      "summary": {
+        "closed_trades": 1,
+        "wins": 0,
+        "marked_total_return": -0.060933202042266044,
+        "maximum_marked_drawdown": -0.14846190250828206,
+        "invested_sessions": 19,
+        "evaluation_sessions": 283,
+        "passive_same_window_price_return": 0.2675309764862006
+      },
+      "equity": [
+        {
+          "session": "2025-10-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-22",
+          "equity": 1.0246358505692257,
+          "invested": true
+        },
+        {
+          "session": "2026-09-23",
+          "equity": 1.0144309862226946,
+          "invested": true
+        },
+        {
+          "session": "2026-09-24",
+          "equity": 1.01292977477337,
+          "invested": true
+        },
+        {
+          "session": "2026-09-25",
+          "equity": 1.0231177715755266,
+          "invested": true
+        },
+        {
+          "session": "2026-09-28",
+          "equity": 1.0120695300102742,
+          "invested": true
+        },
+        {
+          "session": "2026-09-29",
+          "equity": 1.0236912680842576,
+          "invested": true
+        },
+        {
+          "session": "2026-09-30",
+          "equity": 1.027233452402888,
+          "invested": true
+        },
+        {
+          "session": "2026-10-01",
+          "equity": 1.0420937589967623,
+          "invested": true
+        },
+        {
+          "session": "2026-10-02",
+          "equity": 1.0636673482516605,
+          "invested": true
+        },
+        {
+          "session": "2026-10-05",
+          "equity": 1.069233637895223,
+          "invested": true
+        },
+        {
+          "session": "2026-10-06",
+          "equity": 1.0668721816828026,
+          "invested": true
+        },
+        {
+          "session": "2026-10-07",
+          "equity": 1.0542721260351022,
+          "invested": true
+        },
+        {
+          "session": "2026-10-08",
+          "equity": 1.0243153672261114,
+          "invested": true
+        },
+        {
+          "session": "2026-10-09",
+          "equity": 1.0176695547425854,
+          "invested": true
+        },
+        {
+          "session": "2026-10-12",
+          "equity": 0.9968550049845368,
+          "invested": true
+        },
+        {
+          "session": "2026-10-13",
+          "equity": 0.992014019749075,
+          "invested": true
+        },
+        {
+          "session": "2026-10-14",
+          "equity": 0.9525777010016537,
+          "invested": true
+        },
+        {
+          "session": "2026-10-15",
+          "equity": 0.942625849820739,
+          "invested": true
+        },
+        {
+          "session": "2026-10-16",
+          "equity": 0.9104931777874467,
+          "invested": true
+        },
+        {
+          "session": "2026-10-19",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-20",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-21",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-22",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-23",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-26",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-27",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-28",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-29",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-10-30",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-02",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-03",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-04",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-05",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-06",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-09",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-10",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-11",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-12",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-13",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-16",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-17",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-18",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-19",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-20",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-23",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-24",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-25",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-27",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-11-30",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-12-01",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-12-02",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-12-03",
+          "equity": 0.939066797957734,
+          "invested": false
+        },
+        {
+          "session": "2026-12-04",
+          "equity": 0.939066797957734,
+          "invested": false
+        }
+      ]
+    },
+    {
+      "cost_per_side_bps": 25,
+      "events": [
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-16",
+          "level": 427.94,
+          "cancel_level": 374.1601,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-03-09",
+          "known_session": "2026-03-30",
+          "state": "cancelled_before_entry"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-11",
+          "level": 573.21,
+          "cancel_level": 540.07,
+          "state": "forming"
+        },
+        {
+          "id": "P-2026-09-03",
+          "known_session": "2026-09-21",
+          "state": "activated"
+        },
+        {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "state": "forming"
+        }
+      ],
+      "closed_trades": [
+        {
+          "id": "P-2026-09-03",
+          "entry_session": "2026-09-22",
+          "entry_open": 591.67,
+          "exit_session": "2026-10-19",
+          "exit_open": 556.73,
+          "reason": "close_cancellation",
+          "return_net": -0.06374618998669235,
+          "holding_sessions": 19
+        }
+      ],
+      "pending": {
+        "setup": {
+          "id": "P-2026-11-25",
+          "known_session": "2026-12-03",
+          "level": 516.65,
+          "cancel_level": 393.88,
+          "known_index": 481
+        },
+        "position": null,
+        "next_open_order": null
+      },
+      "summary": {
+        "closed_trades": 1,
+        "wins": 0,
+        "marked_total_return": -0.06374618998669246,
+        "maximum_marked_drawdown": -0.14846190250828228,
+        "invested_sessions": 19,
+        "evaluation_sessions": 283,
+        "passive_same_window_price_return": 0.26373406942506605
+      },
+      "equity": [
+        {
+          "session": "2025-10-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-10-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-11-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2025-12-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-01-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-02-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-03-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-04-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-05-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-06-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-22",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-23",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-29",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-30",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-07-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-05",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-06",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-07",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-12",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-13",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-19",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-20",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-24",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-25",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-26",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-27",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-28",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-08-31",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-01",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-02",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-03",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-04",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-08",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-09",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-10",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-11",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-14",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-15",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-16",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-17",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-18",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-21",
+          "equity": 1.0,
+          "invested": false
+        },
+        {
+          "session": "2026-09-22",
+          "equity": 1.021566539311127,
+          "invested": true
+        },
+        {
+          "session": "2026-09-23",
+          "equity": 1.0113922437808331,
+          "invested": true
+        },
+        {
+          "session": "2026-09-24",
+          "equity": 1.0098955292317486,
+          "invested": true
+        },
+        {
+          "session": "2026-09-25",
+          "equity": 1.020053007744637,
+          "invested": true
+        },
+        {
+          "session": "2026-09-28",
+          "equity": 1.0090378613440711,
+          "invested": true
+        },
+        {
+          "session": "2026-09-29",
+          "equity": 1.0206247863364222,
+          "invested": true
+        },
+        {
+          "session": "2026-09-30",
+          "equity": 1.0241563599915655,
+          "invested": true
+        },
+        {
+          "session": "2026-10-01",
+          "equity": 1.038972152325762,
+          "invested": true
+        },
+        {
+          "session": "2026-10-02",
+          "equity": 1.0604811175873257,
+          "invested": true
+        },
+        {
+          "session": "2026-10-05",
+          "equity": 1.0660307333311223,
+          "invested": true
+        },
+        {
+          "session": "2026-10-06",
+          "equity": 1.0636763508943599,
+          "invested": true
+        },
+        {
+          "session": "2026-10-07",
+          "equity": 1.0511140388924929,
+          "invested": true
+        },
+        {
+          "session": "2026-10-08",
+          "equity": 1.0212470159804237,
+          "invested": true
+        },
+        {
+          "session": "2026-10-09",
+          "equity": 1.0146211111226786,
+          "invested": true
+        },
+        {
+          "session": "2026-10-12",
+          "equity": 0.9938689116443601,
+          "invested": true
+        },
+        {
+          "session": "2026-10-13",
+          "equity": 0.9890424276489976,
+          "invested": true
+        },
+        {
+          "session": "2026-10-14",
+          "equity": 0.9497242409550685,
+          "invested": true
+        },
+        {
+          "session": "2026-10-15",
+          "equity": 0.9398022006858564,
+          "invested": true
+        },
+        {
+          "session": "2026-10-16",
+          "equity": 0.9077657825284846,
+          "invested": true
+        },
+        {
+          "session": "2026-10-19",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-20",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-21",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-22",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-23",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-26",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-27",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-28",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-29",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-10-30",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-02",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-03",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-04",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-05",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-06",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-09",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-10",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-11",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-12",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-13",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-16",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-17",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-18",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-19",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-20",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-23",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-24",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-25",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-27",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-11-30",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-12-01",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-12-02",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-12-03",
+          "equity": 0.9362538100133075,
+          "invested": false
+        },
+        {
+          "session": "2026-12-04",
+          "equity": 0.9362538100133075,
+          "invested": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Already inspected single-instrument current-version development data",
+    "Independent rule, not the blogger system",
+    "No dividends, financing yield or empirically estimated execution costs",
+    "Daily open/close proxy fills; no intrabar stop or option valuation",
+    "Marked equity includes censored terminal holding; closed trades separate",
+    "No model inference, calibrated forecast score or out-of-sample trading edge"
+  ]
+}
