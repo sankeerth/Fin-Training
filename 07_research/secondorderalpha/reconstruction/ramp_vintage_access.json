@@ -1,0 +1,42 @@
+{
+  "purpose": "Two bounded official-host CSV feasibility probes; requested date label alone does not certify actual first-public clock",
+  "retrieved_at": "2026-12-12T00:30:13.410046+00:00",
+  "series": "RAMPAIALL",
+  "max_bytes_per_response": 8000,
+  "probes": [
+    {
+      "requested_vintage": "2026-12-06",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RAMPAIALL&cosd=2026-10-01&coed=2026-11-01&vintage_date=2026-12-06",
+      "http_status": 200,
+      "bytes": 61,
+      "sha256": "71b65a2d5ec15cf54d4589b85cba2b297bdb9b73ecefa3b0927567ba46060981",
+      "content_type": "application/csv",
+      "response_text": "observation_date,RAMPAIALL_20261206\n2026-10-01,56.7962743938\n",
+      "parsed_csv": [
+        {
+          "observation_date": "2026-10-01",
+          "RAMPAIALL_20261206": "56.7962743938"
+        }
+      ]
+    },
+    {
+      "requested_vintage": "2026-12-09",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RAMPAIALL&cosd=2026-10-01&coed=2026-11-01&vintage_date=2026-12-09",
+      "http_status": 200,
+      "bytes": 86,
+      "sha256": "4f288e171c3c5457c69617895ba69a7881a8d0864a68be3e7ec196017fc7c4f0",
+      "content_type": "application/csv",
+      "response_text": "observation_date,RAMPAIALL_20261209\n2026-10-01,56.7371466726\n2026-11-01,57.7617538453\n",
+      "parsed_csv": [
+        {
+          "observation_date": "2026-10-01",
+          "RAMPAIALL_20261209": "56.7371466726"
+        },
+        {
+          "observation_date": "2026-11-01",
+          "RAMPAIALL_20261209": "57.7617538453"
+        }
+      ]
+    }
+  ]
+}

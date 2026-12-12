@@ -45,3 +45,13 @@ Bluekurtic and ISABELNET are discovery/attribution routes with selected public p
 ## Return package and stop rules
 
 Return a concise inventory diff, provenance log, accepted/rejected/unresolved records with reasons, exact remaining questions and suggested next bounded job. Stop a route when access is blocked, historical timing cannot be established, a source condition disallows the proposed use, or the requested field does not exist. Keep useful timeless teaching separate from ineligible historical forecasting evidence. No external code execution, packages, full corpus, brokerage or training without a separate execution request.
+
+## Next model-diagnostic job (prepared, not executed)
+
+Use the pinned Qwen3-4B and Qwen3-8B references in `../access_probes/model_timelines_2026-12-06.json` as provisional parent controls; reverify artifact identity at execution. No weights are included. The current machine PATH check found no ollama, llama-cli, lms or vllm command; this does not prove no Python-hosted model exists. Do not install/download as part of this research handoff.
+
+Run the14 supplied-data diagnostics first with identical task wording and a fixed output budget/tool policy. Then run the three richer reconstruction packets separately. The14 elementary questions have direct field keys; episode explanation assessment uses the claim-level rubric in training_and_evaluation.md. Keep those denominators and difficulty levels separate. Freeze generated outputs before opening keys or future observations. Pin checkpoint and quantization identity, effective inference template, thinking mode, decoding/seed, context budget and tool access. If using stochastic decoding, register repetitions before running and group repeated outputs by case. No secret system output or hidden chain-of-thought target is required.
+
+A correct answer must change appropriately across paired counterfactuals; report both members and polarity, plus substantive unsupported claims. A high field score alone does not certify robust analysis. Replay/tool tests are reference implementation evidence, not the model's score. This job supplies measured failures for conditional SFT; it is not a protected forecast promotion run.
+
+Ramp follow-up now has actual December6/9 requested-vintage CSVs in `reconstruction/ramp_vintage_access.json`. Start from those tiny artifacts rather than redownloading history. Verify actual vintage/change-date and timing semantics before a historical forecasting input; current FRED values must not overwrite earlier available observations. No API credential request, new subscription or bulk archive collection occurred.
