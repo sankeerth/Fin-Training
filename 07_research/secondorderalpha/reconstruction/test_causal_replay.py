@@ -2,7 +2,7 @@ import copy
 import json
 import unittest
 from pathlib import Path
-from causal_replay import detect, run
+from causal_replay import detect, run, validate_rows
 
 ROOT = Path(__file__).resolve().parent
 
@@ -46,6 +46,18 @@ class ReplayControls(unittest.TestCase):
     def test_no_pivots_in_monotonic_series(self):
         spec = dict(self.spec, warmup_sessions=15)
         self.assertEqual(detect(bars(list(range(10, 40))), spec), [])
+
+    def test_malformed_market_rows_rejected(self):
+        for mutation in ('duplicate', 'nonfinite', 'bad_ohlc'):
+            rows = bars([9, 10, 11])
+            if mutation == 'duplicate':
+                rows[1]['date'] = rows[0]['date']
+            elif mutation == 'nonfinite':
+                rows[1]['close'] = float('nan')
+            else:
+                rows[1]['high'] = 2
+            with self.assertRaises(ValueError):
+                validate_rows(rows)
 
     def event(self, level=10, cancel=5):
         return dict(id='fixture', eligible=True, pivot={'known_index': 1},

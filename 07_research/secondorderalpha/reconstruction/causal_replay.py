@@ -1,5 +1,8 @@
 """Bounded causal development replay. Standard library only; no network/model."""
+import argparse
 import hashlib
+import math
+from datetime import date
 import json
 from pathlib import Path
 from reconstruct import rsi
@@ -119,13 +122,32 @@ def run(rows, spec, events, bps):
                              passive_same_window_price_return=passive), equity=equity)
 
 
-def build():
+def validate_rows(rows):
+    dates = [r['date'] for r in rows]
+    if dates != sorted(set(dates)):
+        raise ValueError('Duplicate or unordered sessions')
+    for row in rows:
+        date.fromisoformat(row['date'])
+        o, h, l, c = [float(row[k]) for k in ('open', 'high', 'low', 'close')]
+        if not all(math.isfinite(x) and x > 0 for x in (o, h, l, c)):
+            raise ValueError('Nonfinite or nonpositive OHLC')
+        if not l <= min(o, c) <= max(o, c) <= h or int(row['volume']) < 0:
+            raise ValueError('Invalid OHLCV')
+
+
+def build(instrument='SMH'):
     spec = json.loads((ROOT/'replay_spec.json').read_text())
-    rows = json.loads((ROOT/'smh_price_sample.json').read_text())['rows']
+    input_name = 'smh_price_sample.json' if instrument == 'SMH' else 'spy_transfer_sample.json'
+    rows = json.loads((ROOT/input_name).read_text())['rows']
+    validate_rows(rows)
+    if instrument == 'SPY':
+        reference = json.loads((ROOT/'smh_price_sample.json').read_text())['rows']
+        if [r['date'] for r in rows] != [r['date'] for r in reference]:
+            raise ValueError('Transfer requires exactly matching expected sessions')
     events = detect(rows, spec)
-    report = dict(kind='Selected-sample causal engineering replay, not trained-model/edge test',
+    report = dict(instrument=instrument, kind='Selected-sample causal engineering replay, not trained-model/edge test',
                   hashes={name: hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
-                          for name in ('replay_spec.json', 'smh_price_sample.json', 'causal_replay.py')},
+                          for name in ('replay_spec.json', input_name, 'causal_replay.py')},
                   sample=dict(rows=len(rows), start=rows[0]['date'], end=rows[-1]['date'],
                               evaluation_start=rows[spec['warmup_sessions']]['date']),
                   pivot_opportunities=events,
@@ -137,10 +159,12 @@ def build():
                                'Daily open/close proxy fills; no intrabar stop or option valuation',
                                'Marked equity includes censored terminal holding; closed trades separate',
                                'No model inference, calibrated forecast score or out-of-sample trading edge'])
-    (ROOT/'replay_results.json').write_text(json.dumps(report, indent=2)+'\n')
+    (ROOT/('replay_results.json' if instrument == 'SMH' else 'spy_transfer_results.json')).write_text(json.dumps(report, indent=2)+'\n')
     print(json.dumps(dict(sample=report['sample'], opportunities=report['opportunity_counts'],
                          summaries=[s['summary'] | {'cost_per_side_bps': s['cost_per_side_bps']} for s in report['scenarios']]), indent=2))
 
 
 if __name__ == '__main__':
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--instrument', choices=['SMH', 'SPY'], default='SMH')
+    build(parser.parse_args().instrument)

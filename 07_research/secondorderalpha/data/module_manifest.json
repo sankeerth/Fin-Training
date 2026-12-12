@@ -75,6 +75,8 @@
     "paired_diagnostic_inputs": "../reconstruction/diagnostic_inputs.jsonl",
     "paired_diagnostic_keys": "../reconstruction/diagnostic_keys.jsonl",
     "causal_policy_spec": "../reconstruction/replay_spec.json",
-    "causal_policy_results": "../reconstruction/replay_results.json"
+    "causal_policy_results": "../reconstruction/replay_results.json",
+    "cross_asset_transfer_prices": "../reconstruction/spy_transfer_sample.json",
+    "cross_asset_transfer_results": "../reconstruction/spy_transfer_results.json"
   }
 }

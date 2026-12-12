@@ -48,5 +48,17 @@
     "After first execution, documented existing warmup-state implementation explicitly; no parameter, state or result changed.",
     "Engineering review separated holding_sessions from setup_expiry_sessions in configuration; both remain20 and no replay result changes."
   ],
-  "holding_sessions": 20
+  "holding_sessions": 20,
+  "cross_asset_transfer": {
+    "instrument": "SPY",
+    "registered_after": "SMH result observed; before SPY483-row history acquisition",
+    "reason": "Broad-market transfer of unchanged independent rule, not search for profitable parameter variants",
+    "window": "Same2025-01-02 through2026-12-04 and warm-up rule",
+    "max_rows": 600,
+    "max_response_bytes": 120000,
+    "data_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+    "parameter_changes": null,
+    "selection_limits": "SPY chosen as broad-market reference; same upstream and correlated US market; not sealed independent promotion evidence",
+    "reporting": "Keep both assets and all cost scenarios, including failures or zero trades; no winner selection"
+  }
 }

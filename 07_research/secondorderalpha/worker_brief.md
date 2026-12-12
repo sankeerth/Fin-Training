@@ -4,7 +4,7 @@ No bulk execution is requested now. Read the folder README and the project's exi
 
 ## Reconstruction checkpoint and remaining priorities
 
-The user subsequently authorized bounded reconstruction, now implemented in [reconstruction](reconstruction/README.md). Three linked SMH contexts,483 dated bars, candidate indicators, separate development inputs/keys/outcomes and twelve local engineering controls,14 original paired diagnostics and a fixed-rule causal replay exist. Do not redo this collection as a new job or call it an accepted training corpus.
+The user subsequently authorized bounded reconstruction, now implemented in [reconstruction](reconstruction/README.md). Three linked SMH contexts,483 dated bars, candidate indicators, separate development inputs/keys/outcomes and thirteen local engineering controls,14 original paired diagnostics and a fixed-rule causal replay exist. Do not redo this collection as a new job or call it an accepted training corpus.
 
 | Priority | Work completed | Remaining execution dependency |
 |---|---|---|
@@ -13,7 +13,7 @@ The user subsequently authorized bounded reconstruction, now implemented in [rec
 | Balanced examples | Invalidated unactivated repair, partially confirmed/stalled bounce and pending later case | Independently sampled broader opportunity population, not more hand-picked chart winners |
 | Untouched-model diagnosis | Three reconstructed input packets plus14 original paired diagnostics and separate keys | Pin/run an available model and runner under an execution request; no weights/package installation or inference has run |
 | Controlled training | Standalone/additive manifest; failure-to-corrective-task mapping and mask/split gates | Measured failure and accepted corrective records; no SFT launched |
-| Independent evaluations | Twelve local controls including all-prefix decisions/trades;14 paired diagnostics using existing scorer; explicit ambiguities | Independently owned protected cases, model outputs, effect/sample settings and chronological qualification |
+| Independent evaluations | Thirteen local controls including all-prefix decisions/trades;14 paired diagnostics using existing scorer; explicit ambiguities | Independently owned protected cases, model outputs, effect/sample settings and chronological qualification |
 | Economic backtest | Condition audit plus fixed causal replay:17 pivots,3 divergences,1 losing trade,1 pending setup; costs and censoring retained | Independent broader opportunity sample; qualified execution/cost/actions data; model decisions and options lifecycle where applicable. Existing replay is engineering development, not edge evidence |
 
 For the immediate next source job, prioritize an exact original source/settings or source-version gap. A series that matches the same displayed values is useful identification evidence, but two outputs may share an upstream feed. A private indicator's failure to identify does not block independently specified standard-method diagnostics.
@@ -55,3 +55,5 @@ Run the14 supplied-data diagnostics first with identical task wording and a fixe
 A correct answer must change appropriately across paired counterfactuals; report both members and polarity, plus substantive unsupported claims. A high field score alone does not certify robust analysis. Replay/tool tests are reference implementation evidence, not the model's score. This job supplies measured failures for conditional SFT; it is not a protected forecast promotion run.
 
 Ramp follow-up now has actual December6/9 requested-vintage CSVs in `reconstruction/ramp_vintage_access.json`. Start from those tiny artifacts rather than redownloading history. Verify actual vintage/change-date and timing semantics before a historical forecasting input; current FRED values must not overwrite earlier available observations. No API credential request, new subscription or bulk archive collection occurred.
+
+The unchanged-rule SPY transfer is now complete:483 additional development rows on matching sessions,19 pivots,1 qualifying setup cancelled before entry and0 trades. Do not refetch or tune parameters to manufacture an edge. The two correlated assets still contain only one completed trade overall. Source-vintage, dividend and independent-feed limits remain.

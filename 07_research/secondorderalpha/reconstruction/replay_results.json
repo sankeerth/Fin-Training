@@ -1,9 +1,10 @@
 {
+  "instrument": "SMH",
   "kind": "Selected-sample causal engineering replay, not trained-model/edge test",
   "hashes": {
-    "replay_spec.json": "597264162928625af22b40bcc083e0675f3376e604819ee947d7825e41e486e7",
+    "replay_spec.json": "c71917e09728588dc92ac76cc5677a42d30431cc8889dc0afc419f4a482ee259",
     "smh_price_sample.json": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
-    "causal_replay.py": "2a02b2af94e3f1e2744bdeee7ea19a744e7f0e7254cac500ba2df9e9b86d5e64"
+    "causal_replay.py": "48e3e6f5f53cf46016141df79ea87ef03c5bfd25414962963f2be674a929e89f"
   },
   "sample": {
     "rows": 483,

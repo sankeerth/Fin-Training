@@ -107,10 +107,11 @@
   "continuation": {
     "causal_replay": "reconstruction/replay_results.json",
     "paired_public_diagnostic": "reconstruction/diagnostic_inputs.jsonl",
-    "engineering_methods": 12,
+    "engineering_methods": 13,
     "later_R3_four_session_followup": "reconstruction/later_followup_results.json",
-    "upstream_source_qualification": "S260 Ramp and FRED; see source notes in training_and_evaluation.md",
+    "upstream_source_qualification": "S260 Ramp/FRED plus two actual dated ALFRED CSV responses",
     "model_inference_run": false,
-    "training_run": false
+    "training_run": false,
+    "cross_asset_transfer": "SPY:483 rows,19 pivots,1 divergence cancelled before entry,0 trades; unchanged rule; same upstream/correlated asset"
   }
 }
