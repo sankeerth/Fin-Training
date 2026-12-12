@@ -1,0 +1,1242 @@
+{
+  "checked_at": "2026-12-12T01:22:06.977487+00:00",
+  "scope": "Public metadata/code/data samples only; repository claims not accepted membership truth",
+  "repositories": [
+    {
+      "repository": "fja05680/sp500",
+      "revision": "a2430f2af0c79ddf0748e91de11bdeb1616ab5a7",
+      "commit_date": "2026-09-07T14:56:49Z",
+      "tree_truncated": false,
+      "files": [
+        {
+          "path": ".gitignore",
+          "size": 816,
+          "sha": "e657f2c110b7e4fb8aa33b73e7621e372f2ee438"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1100,
+          "sha": "1702a4df51e2c2a0a96ede6b10afeb880b976bbd"
+        },
+        {
+          "path": "PIT to Ticker Delta.ipynb",
+          "size": 9868,
+          "sha": "50304417f01ec3f711445c4f32ef1a53291c9598"
+        },
+        {
+          "path": "README.md",
+          "size": 4847,
+          "sha": "43072b7901eaaedbc63a523a1040ac91b5c65dbb"
+        },
+        {
+          "path": "S&P 500 Historical Components & Changes (Updated).csv",
+          "size": 5530907,
+          "sha": "656b033be9418db272f1903f4f8e79a2a8664e6a"
+        },
+        {
+          "path": "S&P 500 Historical Components & Changes.csv",
+          "size": 7791584,
+          "sha": "2559bdc806035f09b1dea7c8e8bc59296728fadb"
+        },
+        {
+          "path": "sp500.csv",
+          "size": 53646,
+          "sha": "2274fd710c67e5c15efa881fe27924ca31a247c6"
+        },
+        {
+          "path": "sp500.ipynb",
+          "size": 358651,
+          "sha": "1411d26bf7edc0979c5857f30c20e78c2d63739f"
+        },
+        {
+          "path": "sp500_by_date.ipynb",
+          "size": 17383,
+          "sha": "f1061b54ce021188ef92a77a9084033834e6f89e"
+        },
+        {
+          "path": "sp500_changes_since_2019.csv",
+          "size": 3389,
+          "sha": "229e0d574400c79b1f4820968d287b05c57881b5"
+        },
+        {
+          "path": "sp500_historical.ipynb",
+          "size": 53395,
+          "sha": "1094d5d772c20924e9445fb7ae12b3fb1b00c5f9"
+        },
+        {
+          "path": "sp500_ticker_start_end.csv",
+          "size": 28058,
+          "sha": "3ed3b0e8d9e6e63730c153ee1f13ddaf6ed281bb"
+        }
+      ],
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/README.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 4847,
+          "truncated": false,
+          "sha256": "1b328209e11f1f02c27d1345cb078b0d147b47295fee36928cab59fef0b9df04",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/LICENSE",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 1100,
+          "truncated": false,
+          "sha256": "a0a71da320f7c856f189569ddb5c46a576cf02caae28ead6c40a27c0de006992",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/LICENSE"
+        },
+        {
+          "path": "sp500_historical.ipynb",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/sp500_historical.ipynb",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 53395,
+          "truncated": false,
+          "sha256": "515692b0a7c5ca1a2de920d297a2cbd6330b2b851b45f892acd10d93ae72d106",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/sp500_historical.ipynb"
+        },
+        {
+          "path": "sp500_by_date.ipynb",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/sp500_by_date.ipynb",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 17383,
+          "truncated": false,
+          "sha256": "e4c36356c7d8323982985066d72ad9e9d7adbdab2ac3c9ef97e91bef986baa98",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/sp500_by_date.ipynb"
+        },
+        {
+          "path": "sp500_ticker_start_end.csv",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/sp500_ticker_start_end.csv",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 28058,
+          "truncated": false,
+          "sha256": "b2f4fe2f2e4dce8eaf0eb4fbd3946a32a20c1ddfe69687dfca3b6b59a0b71f9f",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/sp500_ticker_start_end.csv"
+        },
+        {
+          "path": "sp500_changes_since_2019.csv",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/sp500_changes_since_2019.csv",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 3389,
+          "truncated": false,
+          "sha256": "1fb4ec6641324ca71153189ee18e2b4b13753e8f9296569717eaca802de882f1",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/sp500_changes_since_2019.csv"
+        },
+        {
+          "path": "S&P 500 Historical Components & Changes (Updated).csv",
+          "url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/S%26P%20500%20Historical%20Components%20%26%20Changes%20%28Updated%29.csv",
+          "byte_ceiling": 16384,
+          "http_status": 200,
+          "bytes_read": 16384,
+          "truncated": true,
+          "sha256": "d348b7da75a7453d8b2d99f95d22b98e395d597a512d8531253c9b9e9b18ddc5",
+          "review_copy": "/tmp/fin-training-membership-review/fja05680__sp500/S&P 500 Historical Components & Changes (Updated).csv"
+        }
+      ],
+      "csv_sample_summary": {
+        "scope": "Complete bounded prefix rows only",
+        "rows_parsed": 8,
+        "first": {
+          "date": "1996-01-02",
+          "members": 487,
+          "unique_members": 487
+        },
+        "last": {
+          "date": "1996-01-23",
+          "members": 487,
+          "unique_members": 487
+        },
+        "duplicate_date_count": 0,
+        "membership_count_min": 487,
+        "membership_count_max": 487
+      }
+    },
+    {
+      "repository": "thuningxu/sp500nq100",
+      "revision": "1cc1de2770874293597a418b41b079e5337b260c",
+      "commit_date": "2026-06-07T05:30:30Z",
+      "tree_truncated": false,
+      "files": [
+        {
+          "path": ".gitignore",
+          "size": 97,
+          "sha": "02f992f9bf5e3ee84c6e799c9bb059b682413502"
+        },
+        {
+          "path": "README.md",
+          "size": 4704,
+          "sha": "1dd9588eeb28c1796c8b7377b6c8712d3fe37cf0"
+        },
+        {
+          "path": "build.py",
+          "size": 19978,
+          "sha": "58b325a3ba2cc87757f6b73178f9b68b6a8503dd"
+        },
+        {
+          "path": "nasdaq100_components_history.csv",
+          "size": 57427,
+          "sha": "a14f3a229dd8ea12e724b7e32f283e0b1d0964d4"
+        },
+        {
+          "path": "sp500_components_history.csv",
+          "size": 5516648,
+          "sha": "8db9a3875270e7576b2ca70f69162888d89ec36d"
+        }
+      ],
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/thuningxu/sp500nq100/1cc1de2770874293597a418b41b079e5337b260c/README.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 4704,
+          "truncated": false,
+          "sha256": "f7f0c6ac55aaf103ed69b6cba83069b049523b62ae5e3d018e98882ef32c9e4d",
+          "review_copy": "/tmp/fin-training-membership-review/thuningxu__sp500nq100/README.md"
+        },
+        {
+          "path": "build.py",
+          "url": "https://raw.githubusercontent.com/thuningxu/sp500nq100/1cc1de2770874293597a418b41b079e5337b260c/build.py",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 19978,
+          "truncated": false,
+          "sha256": "c2e803849d06774ffc776b0dfde0262309c330510401fb760f87810d52cee1c2",
+          "review_copy": "/tmp/fin-training-membership-review/thuningxu__sp500nq100/build.py"
+        },
+        {
+          "path": "nasdaq100_components_history.csv",
+          "url": "https://raw.githubusercontent.com/thuningxu/sp500nq100/1cc1de2770874293597a418b41b079e5337b260c/nasdaq100_components_history.csv",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 57427,
+          "truncated": false,
+          "sha256": "c7de3905bfdd228eefbd3c7df1539a1178bee9006a04688fb319314a646e18e8",
+          "review_copy": "/tmp/fin-training-membership-review/thuningxu__sp500nq100/nasdaq100_components_history.csv"
+        }
+      ],
+      "csv_sample_summary": {
+        "scope": "Full small membership CSV inspected; not historical truth audit",
+        "rows_parsed": 112,
+        "first": {
+          "date": "2007-02-01",
+          "members": 102,
+          "unique_members": 102
+        },
+        "last": {
+          "date": "2026-05-18",
+          "members": 101,
+          "unique_members": 101
+        },
+        "duplicate_date_count": 0,
+        "membership_count_min": 100,
+        "membership_count_max": 108
+      }
+    },
+    {
+      "repository": "shardul0701/NQ100-Survivorship-bias-data-2004-2026",
+      "revision": "9cfb660dfdfa365bd8006a288d8e8d5804e660d6",
+      "commit_date": "2026-12-11T04:23:58Z",
+      "tree_truncated": false,
+      "files": [
+        {
+          "path": ".github/workflows/refresh_membership.yml",
+          "size": 8340,
+          "sha": "14a33755f8f28054c1eabc37e49c635f836706aa"
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "size": 1107,
+          "sha": "059f3e12dc0d7cb38f43465dc61eed0eb2c4e77d"
+        },
+        {
+          "path": ".gitignore",
+          "size": 91,
+          "sha": "4f4abd0ed1c4e45162df428c542c79f03a1af2a7"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1072,
+          "sha": "44ad56d0eec87eda54c09a0599098b8f18593eed"
+        },
+        {
+          "path": "MERGE_OR_REFRESH_SPEC.md",
+          "size": 7089,
+          "sha": "c1c6162ea29447c8a49e3c4e43548574f8e27b89"
+        },
+        {
+          "path": "PUSH_TO_GITHUB.md",
+          "size": 591,
+          "sha": "a0d1ba979913dd32ac36904f2dcb02ecf12fc075"
+        },
+        {
+          "path": "README.md",
+          "size": 4520,
+          "sha": "b080914587f7c31b142852aa6eb97dd8b62e2c81"
+        },
+        {
+          "path": "audit/backfilled_2015_anchor_copy.yaml",
+          "size": 1466,
+          "sha": "ff2d09778b6f542188916e9bf2380283723b66da"
+        },
+        {
+          "path": "audit/freshness_report.md",
+          "size": 817,
+          "sha": "d89ba6a63d4af147a23ea095c5a4b0200cb5350d"
+        },
+        {
+          "path": "audit/source_confidence_report.md",
+          "size": 224,
+          "sha": "b99568994ef567a4090ace6783b44053ca046e47"
+        },
+        {
+          "path": "audit/update_diff_report.md",
+          "size": 232,
+          "sha": "01302478dc3712eaf5290343f5562678c4b87ac6"
+        },
+        {
+          "path": "audit/validation_report.md",
+          "size": 11167,
+          "sha": "536a474313383e89c7b473871f175373dd7c2756"
+        },
+        {
+          "path": "licenses/jmccarrell_n100tickers_LICENSE",
+          "size": 1078,
+          "sha": "9a319014fc829ef24614b7b49ff84c7ea75f8d35"
+        },
+        {
+          "path": "metadata/data_freshness.json",
+          "size": 784,
+          "sha": "1515eaaa63f3c83df72b2312a44fc4bb4e2d9e5a"
+        },
+        {
+          "path": "metadata/live_check_state.json",
+          "size": 1104,
+          "sha": "5f37ffbf4e1f9a3c1833cbba97cbf681a784bc72"
+        },
+        {
+          "path": "metadata/manual_review_ack.yaml",
+          "size": 659,
+          "sha": "721e81c3fed77590dfe510fe411bcbc160449729"
+        },
+        {
+          "path": "metadata/nq100_fetch_state.json",
+          "size": 2670,
+          "sha": "3a79acc22d4d871cde2667ac665acac0236f165e"
+        },
+        {
+          "path": "metadata/source_registry.yaml",
+          "size": 1950,
+          "sha": "2d03c7c48f6edab4d133c3e1955e008c6aa8c335"
+        },
+        {
+          "path": "metadata/ticker_mapping.yaml",
+          "size": 302,
+          "sha": "5fd87c48e50ab2301f197410e1cede792b773b18"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 139,
+          "sha": "7bc943915ca992cf983d4bec6a1e7137f79528d2"
+        },
+        {
+          "path": "scripts/alert_manual_review.py",
+          "size": 4600,
+          "sha": "8cc43316c91c92b4bdfa8e80cca2aafb801d6e49"
+        },
+        {
+          "path": "scripts/audit_membership.py",
+          "size": 1401,
+          "sha": "f908b54f794df5f2999dabed8764600180556794"
+        },
+        {
+          "path": "scripts/audit_membership_update.py",
+          "size": 347,
+          "sha": "f42b2e75c417c61602fe50b18877aae11158ab1e"
+        },
+        {
+          "path": "scripts/build_universe.py",
+          "size": 3199,
+          "sha": "4f7e589e90917214cbcd259b6fb2fe15f4ebc484"
+        },
+        {
+          "path": "scripts/check_freshness.py",
+          "size": 1727,
+          "sha": "29a724d28ebb5d3f09cc966490adb00b042d0a66"
+        },
+        {
+          "path": "scripts/check_live_constituents.py",
+          "size": 3065,
+          "sha": "5e12f8e3ea4cf1afb36ec515ce5836a37ac03b4c"
+        },
+        {
+          "path": "scripts/fetch_official_nq100_announcements.py",
+          "size": 281,
+          "sha": "244e41ac874de31153918821cadbc2ff08c6de53"
+        },
+        {
+          "path": "scripts/fetch_official_sp500_announcements.py",
+          "size": 285,
+          "sha": "c111e7d6bfbaf1d5ab3c9fcc7f3a90dc300d23c5"
+        },
+        {
+          "path": "scripts/gate_freshness.py",
+          "size": 993,
+          "sha": "5f69abc05e46114740edbd266abbfe03f6adaf13"
+        },
+        {
+          "path": "scripts/github_alerts.py",
+          "size": 5490,
+          "sha": "90522fcdb81be852e225d3bd1f4eb4cdac4f7fb3"
+        },
+        {
+          "path": "scripts/live_check.py",
+          "size": 15524,
+          "sha": "6c3885be66020bfa3d097b5b308c301ec7cc3ae8"
+        },
+        {
+          "path": "scripts/parse_index_announcement.py",
+          "size": 1046,
+          "sha": "568973033bbff2948c6f2143460734296b692d8b"
+        },
+        {
+          "path": "scripts/refresh_lib.py",
+          "size": 62773,
+          "sha": "cd627863b6a06cf623c47b545c152d1297d91e7f"
+        },
+        {
+          "path": "scripts/rollover_year.py",
+          "size": 913,
+          "sha": "cc795c9059121f58f2289f9fd5bddc2c29da5be5"
+        },
+        {
+          "path": "scripts/update_membership_yaml.py",
+          "size": 1209,
+          "sha": "9a6d5e19fbcce4aceeb3c31c548132312063b473"
+        },
+        {
+          "path": "scripts/validate_membership.py",
+          "size": 717,
+          "sha": "466936bd0cdc7f6fdec3db6edc1a248abdfd6f86"
+        },
+        {
+          "path": "scripts/validate_yaml.py",
+          "size": 3871,
+          "sha": "d0dd4d68480358fe60b4295b76a6c21ab71bee9c"
+        },
+        {
+          "path": "source_notes.json",
+          "size": 2007,
+          "sha": "ee75670015e51f15fd00762381c6b8f0124d19f7"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/__init__.py",
+          "size": 52,
+          "sha": "80ced42aaaaa5d472e4dd1ebf886431fdaae2b3d"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2004.yaml",
+          "size": 1104,
+          "sha": "f66495100b6388b04ad1d0bc6a80ab359293c266"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2005.yaml",
+          "size": 1233,
+          "sha": "84b66b5e4cc429d91eb6535c2fe4c587d5a6a9f7"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2006.yaml",
+          "size": 1349,
+          "sha": "63349ad0ddc39707f1f90e16e7c2c83ecfad6d74"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2007.yaml",
+          "size": 1442,
+          "sha": "dbe43c553381785c2db1f0f935b1c662496dcde7"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2008.yaml",
+          "size": 1317,
+          "sha": "e2b7e7359490c0f0f045ba20903b03eda1c22347"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2009.yaml",
+          "size": 1186,
+          "sha": "03b5ab467b60781be9be13450a979ed9d7082a52"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2010.yaml",
+          "size": 1008,
+          "sha": "12dd667fe031a9076e615feef274aa063e195d92"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2011.yaml",
+          "size": 1200,
+          "sha": "0dff96ab0854af4aa25664f4739a1f18d633e660"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2012.yaml",
+          "size": 1397,
+          "sha": "8f3815f78ba4ad0a2ad98bd28cc128c1aaed90fb"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml",
+          "size": 1483,
+          "sha": "e21d098ab6c0950e75be2377438c333468456afc"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2014.yaml",
+          "size": 1006,
+          "sha": "c0174d348969c9871777e769da29846227e09686"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2015.yaml",
+          "size": 1983,
+          "sha": "552217f4b7e004ca82fab11c132624e012989c1c"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2016.yaml",
+          "size": 1809,
+          "sha": "b7d932a8438994d640588d472a4c70f4940afd3a"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2017.yaml",
+          "size": 1840,
+          "sha": "88003f504a3911b2622b2041654c0e2d852d06ce"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2018.yaml",
+          "size": 1353,
+          "sha": "a7302750a0d1aa4647c85c6dbe02eeee15bd7f68"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2019.yaml",
+          "size": 1285,
+          "sha": "d9ef23e97431a203114ca211d31ebf5a2687f4a1"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2020.yaml",
+          "size": 1576,
+          "sha": "2b9b733839c0045123a87383a64238a8f47fd59b"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2021.yaml",
+          "size": 1284,
+          "sha": "28d767dd3ee1bcf24435037a2278da773b625d66"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2022.yaml",
+          "size": 1453,
+          "sha": "227123a78643c48483a7607e8cb93cf60aa8e7df"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2023.yaml",
+          "size": 1395,
+          "sha": "a5a156a49872483b011ec0c89a15f146c3fd526f"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2024.yaml",
+          "size": 1324,
+          "sha": "1f69c17b5c522dc142b64db38af28f214131d5a9"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2025.yaml",
+          "size": 1340,
+          "sha": "89123b4565d76ba528a9e3f46f8e6f7dc56b3c32"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2026.yaml",
+          "size": 4765,
+          "sha": "e7905c427221be0ffd39ca67702ec5dfb8b50e14"
+        },
+        {
+          "path": "tests/fixtures/nq100_official_2026-10-01.txt",
+          "size": 617,
+          "sha": "516dde90169c2c9df405cbcc241c65aedd8c4a92"
+        },
+        {
+          "path": "tests/test_fetch_refusal_freshness.py",
+          "size": 5263,
+          "sha": "4d151ea65e277386b1541111b083f0b6005b1d46"
+        },
+        {
+          "path": "tests/test_freshness_gate.py",
+          "size": 1267,
+          "sha": "8579de7b9b177594e2f2455c035df2ddbc904d4c"
+        },
+        {
+          "path": "tests/test_live_check.py",
+          "size": 17311,
+          "sha": "60747be1e0252bc01e6848a28d177d83ab6ae89b"
+        },
+        {
+          "path": "tests/test_official_refresh.py",
+          "size": 5498,
+          "sha": "b9b8f8b5611875708528015114cb12cf4120c912"
+        },
+        {
+          "path": "tests/test_workflow_safety.py",
+          "size": 1131,
+          "sha": "739a1577f1a31f6c3115d6172d1ee18b266c9ccb"
+        }
+      ],
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/README.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 4520,
+          "truncated": false,
+          "sha256": "3e30a929a0589c82a715c654e41b06017d6f7d4d6a70963eec62ceba7fed0d51",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/README.md"
+        },
+        {
+          "path": "scripts/build_universe.py",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/scripts/build_universe.py",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 3199,
+          "truncated": false,
+          "sha256": "7bf6703f33174e1ca0840a6003244f08220bee4c5e046b59cc5cb83e3458409c",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/scripts/build_universe.py"
+        },
+        {
+          "path": "metadata/source_registry.yaml",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/metadata/source_registry.yaml",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 1950,
+          "truncated": false,
+          "sha256": "09ca4d3bc40b67afcbc61f9f9fdb906400fefd9b37b76d675fa1782cf757f0b1",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/metadata/source_registry.yaml"
+        },
+        {
+          "path": "audit/backfilled_2015_anchor_copy.yaml",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/audit/backfilled_2015_anchor_copy.yaml",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 1466,
+          "truncated": false,
+          "sha256": "d443998d420d594eac15594c0f3f86cad4b98108076e19d4f2587958a376a6c1",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/audit/backfilled_2015_anchor_copy.yaml"
+        },
+        {
+          "path": "audit/source_confidence_report.md",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/audit/source_confidence_report.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 224,
+          "truncated": false,
+          "sha256": "c4907103c440620f0f7d0ccbc61f151c997686a03d02d1d862bfd022e96a2518",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/audit/source_confidence_report.md"
+        },
+        {
+          "path": "audit/validation_report.md",
+          "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/audit/validation_report.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 11167,
+          "truncated": false,
+          "sha256": "4ecc7670122d465cb327cd65e83956d3fffff7eb619d1248529499afb88aa7be",
+          "review_copy": "/tmp/fin-training-membership-review/shardul0701__NQ100-Survivorship-bias-data-2004-2026/audit/validation_report.md"
+        }
+      ],
+      "license_check": {
+        "url": "https://raw.githubusercontent.com/shardul0701/NQ100-Survivorship-bias-data-2004-2026/9cfb660dfdfa365bd8006a288d8e8d5804e660d6/LICENSE",
+        "byte_ceiling": 4096,
+        "bytes": 1072,
+        "sha256": "bf8cfc9b8d8d2ea09b3df4f938f96aee9989ffa3d1a95c9ae6dda7828dc3e1d7",
+        "mit_header_present": true
+      }
+    },
+    {
+      "repository": "jmccarrell/n100tickers",
+      "revision": "4ce85254b67f27540abedbb93a109687eafe39f0",
+      "commit_date": "2026-11-20T15:20:36Z",
+      "tree_truncated": false,
+      "files": [
+        {
+          "path": ".github/workflows/pr-title.yml",
+          "size": 823,
+          "sha": "28b2a4c58b05bc6c1f9204eeed4c50109dc30da3"
+        },
+        {
+          "path": ".github/workflows/release.yml",
+          "size": 4486,
+          "sha": "64c8511f1088fe955d5fae2404acc3ce79a10171"
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "size": 628,
+          "sha": "ad3b124a74d4f1c0baa7e7426c62f56f664f59f1"
+        },
+        {
+          "path": ".gitignore",
+          "size": 2046,
+          "sha": "e702aef0314fac1fd6b7cf9fb11e79519b45e5c0"
+        },
+        {
+          "path": ".vscode/settings.json",
+          "size": 445,
+          "sha": "e7ec279a0756feebd3319efdd1b3aa0294b9e2fe"
+        },
+        {
+          "path": "AGENTS.md",
+          "size": 9547,
+          "sha": "0b2021082bc7841693b09f44ff659fdb164672e1"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "size": 6745,
+          "sha": "f8f37fb73e199a29b676c485135b40149ce3af94"
+        },
+        {
+          "path": "CONTEXT.md",
+          "size": 1552,
+          "sha": "26ab3188e688d1bd7a9655572960924ea3bcaf3d"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1078,
+          "sha": "9a319014fc829ef24614b7b49ff84c7ea75f8d35"
+        },
+        {
+          "path": "README.md",
+          "size": 2286,
+          "sha": "4fc636b2b99f22f59d5532f758e3dd62b8ec43d2"
+        },
+        {
+          "path": "docs/GEMINI.md",
+          "size": 174,
+          "sha": "538f47781b405c87184ae3cb2aa546b7abf3145f"
+        },
+        {
+          "path": "docs/adr/0001-bidirectional-membership-changes-api.md",
+          "size": 2835,
+          "sha": "ecc594722da5f0242401792af41c72e73c696c4f"
+        },
+        {
+          "path": "docs/adr/0002-membership-dates-follow-nasdaq-index-effective-date.md",
+          "size": 1470,
+          "sha": "fbfa8a5021b2a108fe7a985fb6155cc5b42111e3"
+        },
+        {
+          "path": "docs/adr/0003-knope-releases-only-user-visible-changes.md",
+          "size": 1602,
+          "sha": "56e9c38272896a8e8e0180cf612d2c863315d6b3"
+        },
+        {
+          "path": "docs/adr/0004-nasdaq-endpoint-is-the-membership-authority.md",
+          "size": 2118,
+          "sha": "a215afefe299d6b68955efceaeee97556fc582b7"
+        },
+        {
+          "path": "docs/agents/domain.md",
+          "size": 1986,
+          "sha": "c97d6a6db64bfe09b14345d69fdddea3f47cdc27"
+        },
+        {
+          "path": "docs/agents/issue-tracker.md",
+          "size": 1065,
+          "sha": "cce77ecbb26ae9cdd15b2a07a97f86528bb8bcc1"
+        },
+        {
+          "path": "docs/agents/triage-labels.md",
+          "size": 1045,
+          "sha": "b716855d485f3865f9dfde2a82141721f065b2e7"
+        },
+        {
+          "path": "docs/changelog.md",
+          "size": 15838,
+          "sha": "ddd1ab0201399975ee169c8e2ed2b7056154de2e"
+        },
+        {
+          "path": "justfile",
+          "size": 1183,
+          "sha": "caf6e8f4d408d6061730584b1fbacbc8c8297a00"
+        },
+        {
+          "path": "knope.toml",
+          "size": 1218,
+          "sha": "06fae7e944e089a12be523686962afea3324797c"
+        },
+        {
+          "path": "prompts/2015-prompt.md",
+          "size": 546,
+          "sha": "32630d9f3be0dad516808be239cf6f9e708aedce"
+        },
+        {
+          "path": "prompts/2025-dec-year-end-changes.md",
+          "size": 345,
+          "sha": "27e78f6dac932439625ecd0f1486cd9a04eff9e3"
+        },
+        {
+          "path": "prompts/README.md",
+          "size": 64,
+          "sha": "5a16c4a758e81c7f062da99a5309fef45bc3588f"
+        },
+        {
+          "path": "prompts/fix-CTRP-TCOM-2019.md",
+          "size": 427,
+          "sha": "d86c7679ec93d1aa979c1ea2bb3e3641636200f8"
+        },
+        {
+          "path": "prompts/new-release.md",
+          "size": 514,
+          "sha": "a71989985ba8777679b876bdf86ff71d3deea9d0"
+        },
+        {
+          "path": "pyproject.toml",
+          "size": 757,
+          "sha": "5651f8fff819499015b0a70d0b94a3d2399f4640"
+        },
+        {
+          "path": "ruff.toml",
+          "size": 838,
+          "sha": "ca12e0e2b70c0bbb7fdf8ddbdd786d1ff9caf9a3"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/__init__.py",
+          "size": 68,
+          "sha": "4dcd41c0e253be723dfb15bc9caf2e4dcefde8e4"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/changes.py",
+          "size": 6862,
+          "sha": "79f3bf8eb7ba11fc319fa59ce10e8f485ad8dd85"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2003.yaml",
+          "size": 2708,
+          "sha": "14054ca80212cb10d94f8db0ff6edbfa8178a179"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2004.yaml",
+          "size": 1978,
+          "sha": "8254696dec680f2bf1c78b5c78405d145c680d93"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2005.yaml",
+          "size": 2423,
+          "sha": "b828aa3e3227f5ce0725cc09848ce37cd9f35ec8"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2006.yaml",
+          "size": 3477,
+          "sha": "00374adeadb97d008db5cabb23aa5a753aabb094"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2007.yaml",
+          "size": 4111,
+          "sha": "cd3579e5a91e6d78151efbcb04b2088f4a48b619"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2008.yaml",
+          "size": 1736,
+          "sha": "1a87d00c4da513eb29db63b9f5427ae3c482f33e"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2009.yaml",
+          "size": 1558,
+          "sha": "f1e663d514c42084263125e5455782045d22416d"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2010.yaml",
+          "size": 1342,
+          "sha": "63d1d9d7a4d57ef566dec6f3e01d63593f5e192d"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2011.yaml",
+          "size": 1745,
+          "sha": "0d4c77fbbe4d2bffa44f8ed498e1ad9d31c15f36"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2012.yaml",
+          "size": 1986,
+          "sha": "502ced85a3dcca3648b46b84aaaa6e407a384fbd"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml",
+          "size": 2100,
+          "sha": "29f7b735dfdd5c56a92808227f704dab205cd0e9"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2014.yaml",
+          "size": 2013,
+          "sha": "ed1f86b301fcb477afcee0375a1e7f5aff5628f5"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2015.yaml",
+          "size": 2101,
+          "sha": "790ef3beaa2436bb564ed898380790a1e7257099"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2016.yaml",
+          "size": 2051,
+          "sha": "ba6231ca5cbe54664b7b62b06fe3d573e1e4148b"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2017.yaml",
+          "size": 1886,
+          "sha": "fd9651f42b8402302b33e8844c32df7cb9191fd9"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2018.yaml",
+          "size": 1618,
+          "sha": "71a67e2831b9432812db49e07400577db6504fcd"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2019.yaml",
+          "size": 1463,
+          "sha": "767b3dba7d64ac3c569b7239a2ca797538589c2d"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2020.yaml",
+          "size": 1576,
+          "sha": "2b9b733839c0045123a87383a64238a8f47fd59b"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2021.yaml",
+          "size": 1284,
+          "sha": "28d767dd3ee1bcf24435037a2278da773b625d66"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2022.yaml",
+          "size": 1453,
+          "sha": "227123a78643c48483a7607e8cb93cf60aa8e7df"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2023.yaml",
+          "size": 1393,
+          "sha": "34aac838b61b06c691c8bfcfa3ced18ac8070333"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2024.yaml",
+          "size": 1322,
+          "sha": "290b502723bb6254ed59e07f9c60406914f87ba3"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2025.yaml",
+          "size": 1336,
+          "sha": "928cd47dc91ee7b4927f14d1dc47071027ce8e28"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2026.yaml",
+          "size": 1693,
+          "sha": "fa193086e13cba3cea1118425132f6dd35bdb334"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100tickers.py",
+          "size": 2817,
+          "sha": "2ae0a9a37acaecf4559b24a3db0c3d16c0153b96"
+        },
+        {
+          "path": "tests/__init__.py",
+          "size": 0,
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "tests/helpers.py",
+          "size": 1490,
+          "sha": "bc5344ada2dabddcfd998d712b59ae8fc1cabcd6"
+        },
+        {
+          "path": "tests/test_basics.py",
+          "size": 177,
+          "sha": "45c7443d1575eafdd7f131e2fcc3a0794df298d0"
+        },
+        {
+          "path": "tests/test_changes.py",
+          "size": 3855,
+          "sha": "28333aa0a3ddbe7764e43bbb0b0186f3b636c8c6"
+        },
+        {
+          "path": "tests/test_n100_2003.py",
+          "size": 669,
+          "sha": "2244291f6bb8bedf086a6fcd4237bc0d4ba9d44f"
+        },
+        {
+          "path": "tests/test_n100_2004.py",
+          "size": 311,
+          "sha": "b7e46865e67a7b7e99732cf298ee74c0909ff673"
+        },
+        {
+          "path": "tests/test_n100_2005.py",
+          "size": 388,
+          "sha": "74a75b9b2cc57d9e21b2ca5c97f1a71726186993"
+        },
+        {
+          "path": "tests/test_n100_2006.py",
+          "size": 570,
+          "sha": "9003fa838d02a5b39cfbec4283a56b93022fa1df"
+        },
+        {
+          "path": "tests/test_n100_2007.py",
+          "size": 3069,
+          "sha": "aa125067f93cc226009ed8b1208b4d9d69474da1"
+        },
+        {
+          "path": "tests/test_n100_2008.py",
+          "size": 1434,
+          "sha": "81520b015ddb7988f20481bdf5c093fe24a7f8c8"
+        },
+        {
+          "path": "tests/test_n100_2009.py",
+          "size": 1242,
+          "sha": "6691294dc5c32bd46a8faaa6b3cb932933dd404f"
+        },
+        {
+          "path": "tests/test_n100_2010.py",
+          "size": 941,
+          "sha": "f940f86c6735a687885cef260cdd87dd4ff22be6"
+        },
+        {
+          "path": "tests/test_n100_2011.py",
+          "size": 1550,
+          "sha": "38537c7f09a4e9fc9fad090e8c6b1bbcc7345530"
+        },
+        {
+          "path": "tests/test_n100_2012.py",
+          "size": 1685,
+          "sha": "c55a2828de357e093d8eb261cffe30c9d2eb9f7a"
+        },
+        {
+          "path": "tests/test_n100_2013.py",
+          "size": 1966,
+          "sha": "d8a8cf9107cacf868e32afd86e1d3626437fc3aa"
+        },
+        {
+          "path": "tests/test_n100_2014.py",
+          "size": 1950,
+          "sha": "ab6eb3afdefb45265128260d91fcc52d931ab101"
+        },
+        {
+          "path": "tests/test_n100_2015.py",
+          "size": 3124,
+          "sha": "0116071cbf48b47287060e92978c1e2c4bcf10b1"
+        },
+        {
+          "path": "tests/test_n100_2016.py",
+          "size": 3520,
+          "sha": "ef5db863bb13cb665b8c82b3781fb67c6460149c"
+        },
+        {
+          "path": "tests/test_n100_2017.py",
+          "size": 1750,
+          "sha": "c79ccb34153fc9cce0a6d3845d518c5210632322"
+        },
+        {
+          "path": "tests/test_n100_2018.py",
+          "size": 2169,
+          "sha": "b35c345bff1f178c53af0cdd42abab782951034e"
+        },
+        {
+          "path": "tests/test_n100_2019.py",
+          "size": 1914,
+          "sha": "7ffd4522a080d0be39744195b0dedfde943b5be5"
+        },
+        {
+          "path": "tests/test_n100_2020.py",
+          "size": 2624,
+          "sha": "8125b616ff2bea03d6fd9c91a4669421ae8d67bb"
+        },
+        {
+          "path": "tests/test_n100_2021.py",
+          "size": 2041,
+          "sha": "4ff52f3c098917d40202bac521f9989424c90147"
+        },
+        {
+          "path": "tests/test_n100_2022.py",
+          "size": 2698,
+          "sha": "8a00f1b0a70e3426a107892f3ae88b5a46306b14"
+        },
+        {
+          "path": "tests/test_n100_2023.py",
+          "size": 2148,
+          "sha": "40878e83ea6841abb4b069c3744d1213dfb633a1"
+        },
+        {
+          "path": "tests/test_n100_2024.py",
+          "size": 2040,
+          "sha": "222e57713c9ca161f92d53472cc3ccd80e4c9b22"
+        },
+        {
+          "path": "tests/test_n100_2025.py",
+          "size": 2407,
+          "sha": "cc3d4e21fa7ca4a7732af8d2f244280e06d4019b"
+        },
+        {
+          "path": "tests/test_n100_2026.py",
+          "size": 5004,
+          "sha": "de58bee7d98b98bade330419c355717361172cfc"
+        },
+        {
+          "path": "tests/test_non_existent_year.py",
+          "size": 355,
+          "sha": "07a0dee8b6f458326bd9f1a80aa8e9d95e0a90d8"
+        },
+        {
+          "path": "uv.lock",
+          "size": 74484,
+          "sha": "63577e1c533b6ffc83a599d7c81e282d8a0121ac"
+        }
+      ],
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/README.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 2286,
+          "truncated": false,
+          "sha256": "a1345768510d763019707ac0c2bd380df706a83ef3fcb53bfcd10078d8eb845f",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/README.md"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/changes.py",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/src/nasdaq_100_ticker_history/changes.py",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 6862,
+          "truncated": false,
+          "sha256": "273574407702e64ab865d6a3074234765cc27fc958c8a7fe3132d1f7cc589bc8",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/src/nasdaq_100_ticker_history/changes.py"
+        },
+        {
+          "path": "docs/adr/0002-membership-dates-follow-nasdaq-index-effective-date.md",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/docs/adr/0002-membership-dates-follow-nasdaq-index-effective-date.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 1470,
+          "truncated": false,
+          "sha256": "5bdd4a4b3845fae766d15727398b867add0369f24d27f943f6a602e5ffa4ca94",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/docs/adr/0002-membership-dates-follow-nasdaq-index-effective-date.md"
+        },
+        {
+          "path": "docs/adr/0004-nasdaq-endpoint-is-the-membership-authority.md",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/docs/adr/0004-nasdaq-endpoint-is-the-membership-authority.md",
+          "byte_ceiling": 64000,
+          "http_status": 200,
+          "bytes_read": 2118,
+          "truncated": false,
+          "sha256": "93a8977915b9405d40c91ad881a363d188bbbda038a7f76c1620193ed12aba15",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/docs/adr/0004-nasdaq-endpoint-is-the-membership-authority.md"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100tickers.py",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/src/nasdaq_100_ticker_history/n100tickers.py",
+          "byte_ceiling": 24000,
+          "http_status": 200,
+          "bytes_read": 2817,
+          "sha256": "19f58e13d9e47efca46c70dd59d01a605ad6074caf649cee9f3723fdbb1d126e",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/src/nasdaq_100_ticker_history/n100tickers.py"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2003.yaml",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/src/nasdaq_100_ticker_history/n100-ticker-changes-2003.yaml",
+          "byte_ceiling": 24000,
+          "http_status": 200,
+          "bytes_read": 2708,
+          "sha256": "101ff542e9b3fafb3938b2a229a797ed6f1c73b7fd6b23b580e6a99ef85e73f9",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/src/nasdaq_100_ticker_history/n100-ticker-changes-2003.yaml"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml",
+          "byte_ceiling": 24000,
+          "http_status": 200,
+          "bytes_read": 2100,
+          "sha256": "1cf7e57e93ff731803b2fa1251baa52ff00de61b5515ccf6e9d926515a5b6add",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml"
+        },
+        {
+          "path": "src/nasdaq_100_ticker_history/n100-ticker-changes-2010.yaml",
+          "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/src/nasdaq_100_ticker_history/n100-ticker-changes-2010.yaml",
+          "byte_ceiling": 24000,
+          "http_status": 200,
+          "bytes_read": 1342,
+          "sha256": "6a1db537ed848a5d7867a72e0e90de7e5f34622595767a7706922fa86808dee2",
+          "review_copy": "/tmp/fin-training-membership-review/jmccarrell__n100tickers/src/nasdaq_100_ticker_history/n100-ticker-changes-2010.yaml"
+        }
+      ],
+      "license_check": {
+        "url": "https://raw.githubusercontent.com/jmccarrell/n100tickers/4ce85254b67f27540abedbb93a109687eafe39f0/LICENSE",
+        "byte_ceiling": 4096,
+        "bytes": 1078,
+        "sha256": "2bf6265216cbd3aa3bf3a4f336362c133590f096b4efe5025a3adedc3135073c",
+        "mit_header_present": true
+      }
+    },
+    {
+      "repository": "mcc-invest/ndx-ticker-fetch",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "primary_event_crosschecks": [
+    {
+      "security": "TSLA",
+      "index": "SP500",
+      "repository": "fja05680/sp500",
+      "observed_interval_start": "2020-12-21",
+      "primary_source": "https://press.spglobal.com/2020-11-16-Tesla-Set-to-Join-S-P-500",
+      "claimed_announcement_date": "2020-11-16",
+      "effective_date": "2020-12-21",
+      "result": "Date matches; one event only; original first-public clock not independently established"
+    },
+    {
+      "security": "TSLA replacing ORCL",
+      "index": "NDX",
+      "repository": "jmccarrell/n100tickers",
+      "file": "src/nasdaq_100_ticker_history/n100-ticker-changes-2013.yaml",
+      "observed_effective_date": "2013-07-15",
+      "primary_source": "https://ir.nasdaq.com/static-files/ce1c1755-34c2-49ba-81ff-29b63a795b1b",
+      "claimed_announcement_date": "2013-07-08",
+      "effective_date": "2013-07-15 before market open",
+      "result": "Selected YAML change matches; no full-history certification"
+    }
+  ],
+  "own_static_logic_counterexample": {
+    "external_code_executed": false,
+    "subject": "thuningxu build_nq100 current anchor with past --as-of",
+    "current_anchor": [
+      "C"
+    ],
+    "events": [
+      {
+        "date": "2020-01-01",
+        "add": [
+          "B"
+        ],
+        "remove": [
+          "A"
+        ]
+      },
+      {
+        "date": "2025-01-01",
+        "add": [
+          "C"
+        ],
+        "remove": [
+          "B"
+        ]
+      }
+    ],
+    "requested_as_of": "2021-01-01",
+    "first_emitted_membership_with_filtered_events": [
+      "C"
+    ],
+    "correct_membership_at_requested_cutoff": [
+      "B"
+    ],
+    "scope": "Demonstrates loss of post-cutoff reverse events; does not declare every distributed CSV row wrong"
+  }
+}

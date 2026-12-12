@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2026-12-12T01:23:57.835730+00:00",
+  "scope": "Tiny selected windows, not continuous-history audit; index closes, not constituent or ETF returns",
+  "probes": [
+    {
+      "series": "NASDAQCOM",
+      "start": "1971-02-05",
+      "end": "1971-02-12",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=1971-02-05&coed=1971-02-12",
+      "max_bytes": 12000,
+      "status": 200,
+      "content_type": "application/csv",
+      "bytes": 141,
+      "sha256": "e2a92d6a786dba511c2dd01c0bb7213e71a22b07f44ea229aa4db1057a2a1f80",
+      "response_text": "observation_date,NASDAQCOM\n1971-02-05,100.000\n1971-02-08,100.840\n1971-02-09,100.760\n1971-02-10,100.690\n1971-02-11,101.450\n1971-02-12,102.050\n",
+      "parsed_csv": [
+        {
+          "observation_date": "1971-02-05",
+          "NASDAQCOM": "100.000"
+        },
+        {
+          "observation_date": "1971-02-08",
+          "NASDAQCOM": "100.840"
+        },
+        {
+          "observation_date": "1971-02-09",
+          "NASDAQCOM": "100.760"
+        },
+        {
+          "observation_date": "1971-02-10",
+          "NASDAQCOM": "100.690"
+        },
+        {
+          "observation_date": "1971-02-11",
+          "NASDAQCOM": "101.450"
+        },
+        {
+          "observation_date": "1971-02-12",
+          "NASDAQCOM": "102.050"
+        }
+      ]
+    },
+    {
+      "series": "NASDAQ100",
+      "start": "1986-01-02",
+      "end": "1986-01-10",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100&cosd=1986-01-02&coed=1986-01-10",
+      "max_bytes": 12000,
+      "status": 200,
+      "content_type": "application/csv",
+      "bytes": 160,
+      "sha256": "db65fcffda204d02651a73983fb3e37043a5b2cf07755f744ca7b304e33016a4",
+      "response_text": "observation_date,NASDAQ100\n1986-01-02,131.250\n1986-01-03,130.550\n1986-01-06,130.350\n1986-01-07,132.790\n1986-01-08,131.160\n1986-01-09,128.800\n1986-01-10,129.560\n",
+      "parsed_csv": [
+        {
+          "observation_date": "1986-01-02",
+          "NASDAQ100": "131.250"
+        },
+        {
+          "observation_date": "1986-01-03",
+          "NASDAQ100": "130.550"
+        },
+        {
+          "observation_date": "1986-01-06",
+          "NASDAQ100": "130.350"
+        },
+        {
+          "observation_date": "1986-01-07",
+          "NASDAQ100": "132.790"
+        },
+        {
+          "observation_date": "1986-01-08",
+          "NASDAQ100": "131.160"
+        },
+        {
+          "observation_date": "1986-01-09",
+          "NASDAQ100": "128.800"
+        },
+        {
+          "observation_date": "1986-01-10",
+          "NASDAQ100": "129.560"
+        }
+      ]
+    },
+    {
+      "series": "SP500",
+      "start": "1987-10-19",
+      "end": "1987-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=1987-10-19&coed=1987-10-20",
+      "max_bytes": 12000,
+      "status": 200,
+      "content_type": "application/csv",
+      "bytes": 12001,
+      "sha256": "2a977ed8ec27d1e3226364834dcd0e72632fad1aa0d8f04de63e2f51b4b754ef"
+    },
+    {
+      "series": "SP500",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-12-01&coed=2026-12-04",
+      "max_bytes": 12000,
+      "status": 200,
+      "content_type": "application/csv",
+      "bytes": 99,
+      "sha256": "9d53cb84d7242240c261d543699642361a37eb56841ea423edda0d9896de1285",
+      "response_text": "observation_date,SP500\n2026-12-01,7404.20\n2026-12-02,7401.26\n2026-12-03,7405.98\n2026-12-04,7297.07\n",
+      "parsed_csv": [
+        {
+          "observation_date": "2026-12-01",
+          "SP500": "7404.20"
+        },
+        {
+          "observation_date": "2026-12-02",
+          "SP500": "7401.26"
+        },
+        {
+          "observation_date": "2026-12-03",
+          "SP500": "7405.98"
+        },
+        {
+          "observation_date": "2026-12-04",
+          "SP500": "7297.07"
+        }
+      ]
+    }
+  ],
+  "out_of_range_followup": {
+    "purpose": "Inspect a tiny prefix after out-of-range request exceeded cap; do not accept silently substituted dates",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=1987-10-19&coed=1987-10-20",
+    "max_bytes": 2048,
+    "status": 200,
+    "prefix_sha256": "0dc8ba8f50eef97daf0ac19ebf2bc8dc57b9c709986a64135cf20bf90a2c8d19",
+    "prefix_bytes": 2048,
+    "truncated": true,
+    "prefix_first_lines": [
+      "observation_date,SP500",
+      "2016-12-12,2256.96",
+      "2016-12-13,2271.72",
+      "2016-12-14,2253.28",
+      "2016-12-15,2262.03"
+    ]
+  }
+}

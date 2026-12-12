@@ -145,3 +145,6 @@ Longer-horizon expectation follow-through now includes S256 Livingston: official
 S010's formerly unreviewed rate entry now has primary FAQ evidence; S257 adds a distinct revisable fitted-curve reference. Current short-end rates, historical publication versions and actual discount-factor construction remain qualification tasks, not solved inputs. These support requested equity/options analytics only.
 
 Filing-event follow-through: discovered and pinned a free corrected submissions reference S258; manifest/license and4KiB audit-sample prefix only. Original SEC dissemination/availability guidance was also inspected. Exact acceptance-clock corrections and release-time bounds remain different jobs. Next: bounded accession evidence and selected runtime-code audit if needed, not a full warehouse download or a one-CIK timezone heuristic.
+
+
+December11 targeted US-history dependency: actual Nasdaq index1971/1986 CSV access and current SP500 range-substitution behavior recorded; four membership projects pinned/selected code reviewed (S262–S265), with two primary-event matches. See [history plan](../03_data/us_equity_history_plan.md). Next research should audit finite membership changes, aliases and ETF actions/terminal coverage, not add more undirected ticker-list repositories. Free Tiingo quota qualification is distinct from data access; no account created.

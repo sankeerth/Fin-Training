@@ -6,7 +6,7 @@ Latest review package: [December 11 project ZIP](../Fin-Training-research-review
 
 Develop an open-weight specialist for US stock, ETF, index and common options analysis, forecasting and swing/position trading over days to months or longer. Favor credible free sources and verified supervision, then test incremental value with rigorous evaluation, realistic replay and eventual paper trading.
 
-This repository contains research, proposed training/evaluation contracts, source catalogs and small development scorers. It does not contain trained weights, an accepted full training corpus, candidate-model scores or a completed market backtest. Source and repository counts measure discovery, not independent approval.
+This repository contains research, proposed training/evaluation contracts, source catalogs and small development scorers. It does not contain trained weights, an accepted full training corpus, candidate-model scores or a qualified economic backtest. A bounded price-only analyst-policy replay has run; it does not establish model skill or trading edge. Source and repository counts measure discovery, not independent approval.
 
 ## Read these first
 

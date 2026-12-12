@@ -45,3 +45,5 @@ For a fresh session or another model, read the [research handoff](07_research/ST
 Use the assistant as a research and strategy partner. Prefer concise decision memos, source metadata, reusable rubrics, and experiment designs. Do not download corpora, mass-label examples, generate large synthetic datasets, install training stacks, run training, or connect brokerage accounts unless requested. Broad research, actual repository code inspection, and small permitted feasibility samples are appropriate. Bulk preparation remains deferred.
 
 Current state: see [generated project status](07_research/PROJECT_STATUS.json) and the [ordered runbook](01_strategy/roadmap.md). Catalog counts are discovery records; no model training, inference or market backtest has run.
+
+While desktop setup is pending, follow the [pre-desktop work queue](01_strategy/roadmap.md#pre-desktop-work-queue--december11-user-request). The [US equity/index history plan](03_data/us_equity_history_plan.md) covers SPY/S&P500 and Nasdaq history, observed access, membership pitfalls and later collection instructions.

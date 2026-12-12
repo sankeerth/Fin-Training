@@ -122,3 +122,6 @@ December11 executable handoff preparation:17 supplied-evidence requests are prep
 
 
 Six-step planning clarification: the user requested that the six proposed priorities be documented with remaining work. The existing analyst training plan now records per-step status, available artifacts, remaining tasks, advancement evidence and parallel dependencies. This is a planning update, not authorization to skip the baseline/data/held-out training gate. All six retain work; runnable parent diagnosis, accepted records and protected evaluations are the immediate dependencies.
+
+
+December11 desktop-pending/history checkpoint: continue the roadmap pre-desktop queue rather than wait for training hardware. The [US history plan](../03_data/us_equity_history_plan.md) records actual bounded FRED Nasdaq Composite1971/Nasdaq1001986 CSV access, SP500 ten-year/range-substitution limits, S262–S265 immutable membership reviews and two primary event checks. A current-anchor historical-cutoff bug and unsafe symbol normalization block uncritical pipeline reuse. Tiingo free-plan access is a documented candidate, not an authenticated sample; Alpha Vantage full daily output is premium. Membership, prices/actions and all-Nasdaq listings remain distinct. No bulk backfill, accepted historical panel, model call, training, purchase or new edge evidence.
