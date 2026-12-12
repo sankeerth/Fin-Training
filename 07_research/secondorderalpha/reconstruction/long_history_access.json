@@ -1,0 +1,79 @@
+{
+  "purpose": "Bounded long-history reachability check for future regime evaluations; seven requested dates, not continuity or survivorship coverage",
+  "selected_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND date IN ('1995-01-03','2000-03-10','2008-09-15','2015-08-24','2020-03-16','2022-06-13','2024-08-05') ORDER BY date LIMIT 7",
+  "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT%20date%2Copen%2Chigh%2Clow%2Cclose%2Cvolume%20FROM%20ohlcv%20AS%20OF%20%27nt2anqhssk5t5u2k3f7t7rm1hdrqds3e%27%20WHERE%20act_symbol%3D%27SPY%27%20AND%20date%20IN%20%28%271995-01-03%27%2C%272000-03-10%27%2C%272008-09-15%27%2C%272015-08-24%27%2C%272020-03-16%27%2C%272022-06-13%27%2C%272024-08-05%27%29%20ORDER%20BY%20date%20LIMIT%207",
+  "retrieved_at": "2026-12-12T00:37:53.594820+00:00",
+  "byte_ceiling": 6000,
+  "http_status": 200,
+  "bytes": 1181,
+  "sha256": "ca9f45b0d1c196608bd7da0515394b87f6dcd2e6b355c24f7fa6ae44f3b9dbdc",
+  "response": {
+    "query_execution_status": "Success",
+    "query_execution_message": "",
+    "repository_owner": "post-no-preference",
+    "repository_name": "stocks",
+    "commit_ref": "master",
+    "sql_query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SPY' AND date IN ('1995-01-03','2000-03-10','2008-09-15','2015-08-24','2020-03-16','2022-06-13','2024-08-05') ORDER BY date LIMIT 7",
+    "schema": [
+      {
+        "columnName": "date",
+        "columnType": "date"
+      },
+      {
+        "columnName": "open",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "high",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "low",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "close",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "volume",
+        "columnType": "bigint"
+      }
+    ],
+    "rows": [
+      {
+        "date": "2015-08-24",
+        "open": "187.4900",
+        "high": "197.4772",
+        "low": "182.4000",
+        "close": "189.5500",
+        "volume": "507244333"
+      },
+      {
+        "date": "2020-03-16",
+        "open": "241.1800",
+        "high": "256.9000",
+        "low": "237.3600",
+        "close": "239.8500",
+        "volume": "297240027"
+      },
+      {
+        "date": "2022-06-13",
+        "open": "379.8500",
+        "high": "381.8100",
+        "low": "373.3000",
+        "close": "375.0000",
+        "volume": "170004861"
+      },
+      {
+        "date": "2024-08-05",
+        "open": "511.6400",
+        "high": "523.5800",
+        "low": "510.2700",
+        "close": "517.3800",
+        "volume": "146018265"
+      }
+    ]
+  }
+}

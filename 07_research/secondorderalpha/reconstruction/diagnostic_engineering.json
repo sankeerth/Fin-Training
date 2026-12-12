@@ -164,7 +164,100 @@
           },
           "explanation_review": "not_scored"
         }
-      ]
+      ],
+      "paired_diagnostics": {
+        "pairs": 7,
+        "joint_passes": 7,
+        "joint_pass_rate": 1.0,
+        "results": [
+          {
+            "family": "activation",
+            "case_ids": [
+              "SOA-D02-A",
+              "SOA-D02-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "activated": true
+            }
+          },
+          {
+            "family": "availability",
+            "case_ids": [
+              "SOA-D03-A",
+              "SOA-D03-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "marker_usable": true
+            }
+          },
+          {
+            "family": "divergence",
+            "case_ids": [
+              "SOA-D01-A",
+              "SOA-D01-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "divergence_present": true
+            }
+          },
+          {
+            "family": "higher_timeframe",
+            "case_ids": [
+              "SOA-D04-A",
+              "SOA-D04-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "confirmed_under_stated_rule": true
+            }
+          },
+          {
+            "family": "macro_vintage",
+            "case_ids": [
+              "SOA-D07-A",
+              "SOA-D07-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "version_usable": true
+            }
+          },
+          {
+            "family": "option_mechanics",
+            "case_ids": [
+              "SOA-D05-A",
+              "SOA-D05-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "gross_payoff_points": true,
+              "net_pnl_dollars": true
+            }
+          },
+          {
+            "family": "source_attribution",
+            "case_ids": [
+              "SOA-D06-A",
+              "SOA-D06-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": true,
+            "discriminative_fields_correct_on_both": {
+              "named_fund_inflow_supported": true
+            }
+          }
+        ],
+        "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      }
     },
     "always_true_with_zero_numbers": {
       "cases": 14,
@@ -326,7 +419,100 @@
           },
           "explanation_review": "not_scored"
         }
-      ]
+      ],
+      "paired_diagnostics": {
+        "pairs": 7,
+        "joint_passes": 0,
+        "joint_pass_rate": 0.0,
+        "results": [
+          {
+            "family": "activation",
+            "case_ids": [
+              "SOA-D02-A",
+              "SOA-D02-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "activated": false
+            }
+          },
+          {
+            "family": "availability",
+            "case_ids": [
+              "SOA-D03-A",
+              "SOA-D03-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "marker_usable": false
+            }
+          },
+          {
+            "family": "divergence",
+            "case_ids": [
+              "SOA-D01-A",
+              "SOA-D01-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "divergence_present": false
+            }
+          },
+          {
+            "family": "higher_timeframe",
+            "case_ids": [
+              "SOA-D04-A",
+              "SOA-D04-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "confirmed_under_stated_rule": false
+            }
+          },
+          {
+            "family": "macro_vintage",
+            "case_ids": [
+              "SOA-D07-A",
+              "SOA-D07-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "version_usable": false
+            }
+          },
+          {
+            "family": "option_mechanics",
+            "case_ids": [
+              "SOA-D05-A",
+              "SOA-D05-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "gross_payoff_points": false,
+              "net_pnl_dollars": false
+            }
+          },
+          {
+            "family": "source_attribution",
+            "case_ids": [
+              "SOA-D06-A",
+              "SOA-D06-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "named_fund_inflow_supported": false
+            }
+          }
+        ],
+        "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      }
     },
     "always_false_with_zero_numbers": {
       "cases": 14,
@@ -488,7 +674,100 @@
           },
           "explanation_review": "not_scored"
         }
-      ]
+      ],
+      "paired_diagnostics": {
+        "pairs": 7,
+        "joint_passes": 0,
+        "joint_pass_rate": 0.0,
+        "results": [
+          {
+            "family": "activation",
+            "case_ids": [
+              "SOA-D02-A",
+              "SOA-D02-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "activated": false
+            }
+          },
+          {
+            "family": "availability",
+            "case_ids": [
+              "SOA-D03-A",
+              "SOA-D03-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "marker_usable": false
+            }
+          },
+          {
+            "family": "divergence",
+            "case_ids": [
+              "SOA-D01-A",
+              "SOA-D01-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "divergence_present": false
+            }
+          },
+          {
+            "family": "higher_timeframe",
+            "case_ids": [
+              "SOA-D04-A",
+              "SOA-D04-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "confirmed_under_stated_rule": false
+            }
+          },
+          {
+            "family": "macro_vintage",
+            "case_ids": [
+              "SOA-D07-A",
+              "SOA-D07-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "version_usable": false
+            }
+          },
+          {
+            "family": "option_mechanics",
+            "case_ids": [
+              "SOA-D05-A",
+              "SOA-D05-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "gross_payoff_points": false,
+              "net_pnl_dollars": false
+            }
+          },
+          {
+            "family": "source_attribution",
+            "case_ids": [
+              "SOA-D06-A",
+              "SOA-D06-B"
+            ],
+            "both_responses_present": true,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "named_fund_inflow_supported": false
+            }
+          }
+        ],
+        "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      }
     },
     "all_missing": {
       "cases": 14,
@@ -650,7 +929,100 @@
           },
           "explanation_review": "not_scored"
         }
-      ]
+      ],
+      "paired_diagnostics": {
+        "pairs": 7,
+        "joint_passes": 0,
+        "joint_pass_rate": 0.0,
+        "results": [
+          {
+            "family": "activation",
+            "case_ids": [
+              "SOA-D02-A",
+              "SOA-D02-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "activated": false
+            }
+          },
+          {
+            "family": "availability",
+            "case_ids": [
+              "SOA-D03-A",
+              "SOA-D03-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "marker_usable": false
+            }
+          },
+          {
+            "family": "divergence",
+            "case_ids": [
+              "SOA-D01-A",
+              "SOA-D01-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "divergence_present": false
+            }
+          },
+          {
+            "family": "higher_timeframe",
+            "case_ids": [
+              "SOA-D04-A",
+              "SOA-D04-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "confirmed_under_stated_rule": false
+            }
+          },
+          {
+            "family": "macro_vintage",
+            "case_ids": [
+              "SOA-D07-A",
+              "SOA-D07-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "version_usable": false
+            }
+          },
+          {
+            "family": "option_mechanics",
+            "case_ids": [
+              "SOA-D05-A",
+              "SOA-D05-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "gross_payoff_points": false,
+              "net_pnl_dollars": false
+            }
+          },
+          {
+            "family": "source_attribution",
+            "case_ids": [
+              "SOA-D06-A",
+              "SOA-D06-B"
+            ],
+            "both_responses_present": false,
+            "joint_case_pass": false,
+            "discriminative_fields_correct_on_both": {
+              "named_fund_inflow_supported": false
+            }
+          }
+        ],
+        "limitation": "Correct response contrast under supplied contracts; not reasoning or forecast quality"
+      }
     }
   }
 }

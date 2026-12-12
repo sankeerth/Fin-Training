@@ -2,6 +2,7 @@
 import importlib.util
 import json
 from pathlib import Path
+from score_diagnostic import evaluate
 folder=Path(__file__).resolve().parent
 root=folder.parents[2]
 packets=[]; keys=[]
@@ -42,6 +43,6 @@ key_map={x['case_id']:x for x in keys}
 exact={x['case_id']:dict(answer={k:v['expected'] for k,v in x['checks'].items()}) for x in keys}
 all_true={x['case_id']:dict(answer={k:(True if type(v['expected']) is bool else 0) for k,v in x['checks'].items()}) for x in keys}
 all_false={x['case_id']:dict(answer={k:(False if type(v['expected']) is bool else 0) for k,v in x['checks'].items()}) for x in keys}
-reports={name:module.score(key_map,response) for name,response in [('exact_key_wiring',exact),('always_true_with_zero_numbers',all_true),('always_false_with_zero_numbers',all_false),('all_missing',{})]}
+reports={name:evaluate(key_map,response) for name,response in [('exact_key_wiring',exact),('always_true_with_zero_numbers',all_true),('always_false_with_zero_numbers',all_false),('all_missing',{})]}
 (folder/'diagnostic_engineering.json').write_text(json.dumps(dict(kind='Scorer wiring and degenerate-answer controls, NOT model results',cases=len(keys),families=7,scorer='04_evaluation/starter/score.py',reports=reports),indent=2)+'\n')
 print({k:dict(passed=v['passed'],cases=v['cases'],polarity=v['boolean_checks_by_expected_polarity']) for k,v in reports.items()})

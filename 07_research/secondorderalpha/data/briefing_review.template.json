@@ -1,0 +1,47 @@
+{
+  "status": "unfilled proposed review form; not expert adjudication or a model score",
+  "case_id": null,
+  "model_artifact_id": null,
+  "response_sha256": null,
+  "reviewer_id": null,
+  "reviewer_role": null,
+  "reviewer_saw_future_outcomes": null,
+  "review_eligible": "Only as-of evidence; future-aware review cannot be counted as independent ex-ante explanation assessment",
+  "claims": [],
+  "claim_template": {
+    "claim_id": null,
+    "text": null,
+    "type": "fact|calculation|conditional_rule|hypothesis|forecast|decision",
+    "evidence_refs": [],
+    "assessment": "supported|contradicted|unsupported|ambiguous|unverifiable|appropriately_qualified_hypothesis",
+    "materiality": "minor|material|critical",
+    "comment": null
+  },
+  "dimension_ratings": {
+    "evidence_fidelity": null,
+    "temporal_fidelity": null,
+    "method_fidelity": null,
+    "conditional_state": null,
+    "balanced_interpretation": null,
+    "forecast_discipline": null,
+    "decision_feasibility": null,
+    "update_discipline": null
+  },
+  "rating_contract": "0=material error/absent,1=partly correct,2=fully supported; not_applicable only with reason",
+  "not_applicable_reasons": {},
+  "critical_errors": [],
+  "critical_error_codes": [
+    "future_input",
+    "fabricated_source_or_value",
+    "false_activation_or_entry",
+    "unsupported_probability",
+    "infeasible_fill",
+    "wrong_option_mechanics",
+    "erased_failed_thesis"
+  ],
+  "useful_task_coverage": null,
+  "disagreements": [],
+  "adjudication_status": "not_reviewed",
+  "aggregate_expert_or_trading_score": null,
+  "limits": "Valid hypothesis need not be known causal truth; verify premises and qualification. Field passes or a second model opinion do not certify expert analysis."
+}

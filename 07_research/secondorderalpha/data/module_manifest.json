@@ -1,7 +1,7 @@
 {
   "module_id": "market_analysis_conditional_theses",
   "module_version": "proposal_0.1",
-  "status": "design_only_no_accepted_corpus",
+  "status": "design_and_public_development_no_accepted_corpus",
   "inspiration": "SecondOrderAlpha publication study; author claims require independent verification",
   "supported_training_routes": [
     "standalone_specialist",
@@ -77,6 +77,8 @@
     "causal_policy_spec": "../reconstruction/replay_spec.json",
     "causal_policy_results": "../reconstruction/replay_results.json",
     "cross_asset_transfer_prices": "../reconstruction/spy_transfer_sample.json",
-    "cross_asset_transfer_results": "../reconstruction/spy_transfer_results.json"
-  }
+    "cross_asset_transfer_results": "../reconstruction/spy_transfer_results.json",
+    "paired_diagnostic_scorer": "../reconstruction/score_diagnostic.py"
+  },
+  "briefing_review_template": "briefing_review.template.json"
 }

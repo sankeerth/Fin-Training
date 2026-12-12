@@ -1,6 +1,6 @@
 # Preliminary review of the financial specialist training plan
 
-Latest review package: [December 7 project ZIP](../Fin-Training-research-review-2026-12-07.zip). Read [START_HERE](../07_research/START_HERE.md) for current counts, findings and remaining work.
+Latest review package: [December 11 project ZIP](../Fin-Training-research-review-2026-12-11.zip). Read [START_HERE](../07_research/START_HERE.md) for current counts, findings and remaining work.
 
 ## Goal and current stage
 
