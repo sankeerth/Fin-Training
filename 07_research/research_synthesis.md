@@ -204,3 +204,6 @@ December11 relative-strength dependency test: four predeclared SPY-ratio/SMA can
 
 
 December11 status integrity: PROJECT_STATUS.json now derives module counts (3 reconstructed packets,14 paired questions/7 families,966 replay input rows,17 defined local test methods and1 completed trade) separately from the canonical28-case starter. Replay code/spec/input hashes are checked. The former market_backtest_run=false planning flag was stale after causal policy execution; it is now true with an explicit bounded price-only development scope, while model_run/training_run/qualified_predictive_edge_established remain false. This does not certify source chronology, expertise or economic validity.
+
+
+December11 source-comparability follow-up: S261/T14 adds a public Census BTOS methodology dependency to cross-check Ramp interpretation, not an asserted author feed. Method note inspected; current workbook HEAD403 and download-page JS shell retained as access limits. The training plan now specifies instrument/cohort/version comparability and a proposed definition-break task; no table parsed, new runnable case or model score.

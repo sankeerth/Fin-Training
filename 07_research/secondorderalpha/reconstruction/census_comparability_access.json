@@ -1,0 +1,19 @@
+{
+  "purpose": "HEAD-only availability check for one Census AI-data workbook route; no workbook downloaded/parsed",
+  "url": "https://www.census.gov/hfp/btos/downloads/AI%20Core%20Questions.xlsx",
+  "retrieved_at": "2026-12-12T00:46:02.871707+00:00",
+  "official_definition_note": "https://www.census.gov/hfp/btos/downloads/AI%20Question%20Wording%20Updates.pdf",
+  "download_page": "https://www.census.gov/hfp/btos/data_downloads",
+  "download_page_web_result": "JavaScript shell; no workbook listing extracted",
+  "verified_method_facts": [
+    "November17,2025 collection wording broadens scope beyond producing goods/services",
+    "December4,2025 release starts separate series due observed level shift",
+    "Official note says old series retained under historical AI Core Questions (Original) table"
+  ],
+  "limits": [
+    "Header availability is not workbook/schema/content verification",
+    "Current workbook is not an original-vintage archive",
+    "Exact pre/post versions and later instrument changes must be retained; no forecasting label or whole-population equivalence to Ramp"
+  ],
+  "error": "HTTP Error 403: Forbidden"
+}
