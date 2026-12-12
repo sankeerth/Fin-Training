@@ -1,0 +1,52 @@
+{
+  "kind": "Manually read development chart values; not OCR-certified gold or historical availability evidence",
+  "quote_rounding_tolerance": 0.011,
+  "indicator_display_tolerance": 0.02,
+  "basis": "Chart displays NASDAQ SMH daily candles in USD; corporate-action adjustment settings not visible",
+  "targets": [
+    {
+      "session": "2026-11-13",
+      "post_date": "2026-11-15",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/2a4bfbbe-51c5-4a1c-8f5a-93223d7bf46d_3266x1918.png",
+      "open": 499.93,
+      "high": 500.27,
+      "low": 473.26,
+      "close": 486.75,
+      "ma20_candidate": 518.14,
+      "ma50_candidate": 559.8,
+      "ma200_candidate": 523.89,
+      "rsi": null,
+      "note": "MA identity inferred from article/context and curve timescale; numbers read from right axis"
+    },
+    {
+      "session": "2026-11-27",
+      "post_date": "2026-11-29",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/13e270e5-006a-40cf-b788-8f0417e1a53a_3260x1928.png",
+      "open": 435.31,
+      "high": 440.27,
+      "low": 421.85,
+      "close": 440.06,
+      "ma20_candidate": 470.51,
+      "ma50_candidate": 538.7,
+      "ma200_candidate": 525.78,
+      "rsi": 41.09,
+      "relative_strength_panel": -0.1472,
+      "note": "Displayed postmarket437.50 is separate from regular440.06 close; source435.305 may round differently at half-cent"
+    },
+    {
+      "session": "2026-12-04",
+      "post_date": "2026-12-06",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/7203fbce-c4d5-4160-9a9d-5bf4970ab4bc_3260x1928.png",
+      "open": 447.09,
+      "high": 448.0,
+      "low": 437.07,
+      "close": 440.79,
+      "ma20_candidate": 459.54,
+      "ma50_candidate": 526.97,
+      "ma200_candidate": 524.77,
+      "rsi": 42.71,
+      "relative_strength_panel": -0.1398,
+      "note": "MA526.97 vs524.77 identity to test; new triangle markers appear but their algorithm unqualified"
+    }
+  ]
+}

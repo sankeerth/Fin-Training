@@ -1,0 +1,66 @@
+[
+  {
+    "query": "SELECT ex_date,amount FROM dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SMH' AND ex_date BETWEEN '2025-01-01' AND '2026-12-04' LIMIT 10",
+    "status": 200,
+    "bytes": 489,
+    "sha256": "ca38267018b9d99fa5a0f15fc43e25c0ffb7d1351571724a629579b28340c4e3",
+    "response": {
+      "query_execution_status": "Success",
+      "query_execution_message": "",
+      "repository_owner": "post-no-preference",
+      "repository_name": "stocks",
+      "commit_ref": "master",
+      "sql_query": "SELECT ex_date,amount FROM dividend AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SMH' AND ex_date BETWEEN '2025-01-01' AND '2026-12-04' LIMIT 10",
+      "schema": [
+        {
+          "columnName": "ex_date",
+          "columnType": "date"
+        },
+        {
+          "columnName": "amount",
+          "columnType": "decimal(10,5)"
+        }
+      ],
+      "rows": [
+        {
+          "ex_date": "2025-12-22",
+          "amount": "1.10470"
+        }
+      ]
+    }
+  },
+  {
+    "query": "SELECT ex_date,to_factor,for_factor FROM split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SMH' AND ex_date BETWEEN '2025-01-01' AND '2026-12-04' LIMIT 10",
+    "status": 200,
+    "bytes": 517,
+    "sha256": "7db78fbac52af689def3574955535f557f3f75f9e6e6b77ff4110344f8366afc",
+    "response": {
+      "query_execution_status": "Success",
+      "query_execution_message": "",
+      "repository_owner": "post-no-preference",
+      "repository_name": "stocks",
+      "commit_ref": "master",
+      "sql_query": "SELECT ex_date,to_factor,for_factor FROM split AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SMH' AND ex_date BETWEEN '2025-01-01' AND '2026-12-04' LIMIT 10",
+      "schema": [
+        {
+          "columnName": "ex_date",
+          "columnType": "date"
+        },
+        {
+          "columnName": "to_factor",
+          "columnType": "decimal(10,5)"
+        },
+        {
+          "columnName": "for_factor",
+          "columnType": "decimal(10,5)"
+        }
+      ],
+      "rows": []
+    }
+  },
+  {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?period1=1794528000&period2=1796428800&interval=1d&events=div%2Csplits",
+    "purpose": "Small cross-publication price/adjusted-field check; not proof of independent original feed",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

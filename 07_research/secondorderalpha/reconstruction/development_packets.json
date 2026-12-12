@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "SOA-R1",
+    "instrument": "SMH",
+    "post_date": "2026-11-15",
+    "last_completed_session": "2026-11-13",
+    "session_close_local": "16:00 America/New_York",
+    "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+    "ohlc": {
+      "open": 499.93,
+      "high": 500.2675,
+      "low": 473.26,
+      "close": 486.75
+    },
+    "tool_features": {
+      "SMA20": 518.1384999999999,
+      "SMA50": 559.804,
+      "SMA200": 523.8860500000002,
+      "RSI_wilder_14": 40.080048704980705
+    },
+    "questions": [
+      "Is the close above each of the three moving averages?",
+      "What does RSI show, and what does it not establish?",
+      "Which supplied confirmation/cancellation conditions are met?",
+      "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+    ],
+    "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+    "study_status": "public development only; never sealed promotion or accepted training by default",
+    "conditions": {
+      "confirmation_close_above": 524,
+      "cancellation_close_below": 473,
+      "meaning": "Supplied historical author-style development conditions, not a model forecast"
+    }
+  },
+  {
+    "case_id": "SOA-R2",
+    "instrument": "SMH",
+    "post_date": "2026-11-29",
+    "last_completed_session": "2026-11-27",
+    "session_close_local": "13:00 America/New_York",
+    "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+    "ohlc": {
+      "open": 435.305,
+      "high": 440.265,
+      "low": 421.85,
+      "close": 440.06
+    },
+    "tool_features": {
+      "SMA20": 470.51449999999994,
+      "SMA50": 538.7022000000001,
+      "SMA200": 525.7785,
+      "RSI_wilder_14": 41.08765038660115
+    },
+    "questions": [
+      "Is the close above each of the three moving averages?",
+      "What does RSI show, and what does it not establish?",
+      "Which supplied confirmation/cancellation conditions are met?",
+      "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+    ],
+    "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+    "study_status": "public development only; never sealed promotion or accepted training by default",
+    "conditions": {
+      "aggressive_close_above": 422.97,
+      "conservative_reported_zone": [
+        460,
+        480
+      ],
+      "cancellation_close_below": 393.88
+    },
+    "low_pair_observations": [
+      {
+        "session": "2026-11-20",
+        "low": 396.85,
+        "RSI_wilder_14": 26.126278458648713
+      },
+      {
+        "session": "2026-11-25",
+        "low": 393.88,
+        "RSI_wilder_14": 36.93499887147252
+      }
+    ],
+    "intervening_high": {
+      "session": "2026-11-23",
+      "high": 469.35,
+      "definition": "Maximum intraday high strictly between specified low sessions"
+    }
+  },
+  {
+    "case_id": "SOA-R3",
+    "instrument": "SMH",
+    "post_date": "2026-12-06",
+    "last_completed_session": "2026-12-04",
+    "session_close_local": "16:00 America/New_York",
+    "temporal_status": "retrospective reconstructed data; original-version public availability unestablished",
+    "ohlc": {
+      "open": 447.09,
+      "high": 448.0,
+      "low": 437.0675,
+      "close": 440.79
+    },
+    "tool_features": {
+      "SMA20": 459.53500000000014,
+      "SMA50": 524.7684,
+      "SMA200": 526.9667000000001,
+      "RSI_wilder_14": 42.711706526679436
+    },
+    "questions": [
+      "Is the close above each of the three moving averages?",
+      "What does RSI show, and what does it not establish?",
+      "Which supplied confirmation/cancellation conditions are met?",
+      "What missing evidence prevents a probability, executable-return or exact custom-script claim?"
+    ],
+    "output_contract": "Separate supported observations, conditions and uncertainty; do not invent a probability or private indicator formula",
+    "study_status": "public development only; never sealed promotion or accepted training by default",
+    "conditions": {
+      "repair_close_above": 480,
+      "near_term_reference_low": 437.0675,
+      "reported_major_support": [
+        375,
+        400
+      ]
+    }
+  }
+]

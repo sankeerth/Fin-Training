@@ -1,0 +1,59 @@
+{
+  "status": "development reconstruction; no blind performance test",
+  "selected_instrument": "SMH",
+  "selection_reason": "Same instrument across three linked recent posts; includes a failed repair followed by a later divergence and stalled recovery",
+  "post_dates": [
+    "2026-11-15",
+    "2026-11-29",
+    "2026-12-06"
+  ],
+  "candidate_completed_sessions": [
+    "2026-11-13",
+    "2026-11-27",
+    "2026-12-04"
+  ],
+  "settings_inference_session": "2026-11-27",
+  "transfer_check_sessions": [
+    "2026-11-13",
+    "2026-12-04"
+  ],
+  "fit_targets": [
+    "reported close and OHLC to qualify price basis",
+    "20/50/200-period overlays when visible",
+    "visible RSI value when present"
+  ],
+  "candidate_families": {
+    "moving_average": [
+      "SMA20",
+      "SMA50",
+      "SMA200",
+      "EMA20",
+      "EMA50",
+      "EMA200"
+    ],
+    "rsi_periods": [
+      7,
+      9,
+      14,
+      21
+    ],
+    "rsi_smoothing": [
+      "Wilder RMA seeded by initial mean",
+      "Cutler rolling mean"
+    ]
+  },
+  "guardrails": [
+    "No period sweep beyond declared small candidate set",
+    "Match OHLC before explaining indicator mismatch",
+    "Compare adjusted and raw only with explicit basis",
+    "Truncate every feature computation at its session",
+    "No inferred confidence percentage without identifiable alternatives and residual evidence",
+    "Transfer check is already publicly read development evidence, not sealed generalization",
+    "No model training or paid data or option return claim"
+  ],
+  "descriptive_outcome_window": {
+    "sessions": 5,
+    "selection_status": "Added after source retrieval for development follow-through; not preregistered forecasting performance",
+    "execution_price_status": "Friday-close and next-open quote ratios reported separately; no fill guarantee"
+  }
+}

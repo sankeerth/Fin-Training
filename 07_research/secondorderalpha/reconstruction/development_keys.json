@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "SOA-R1",
+    "close_above_sma": {
+      "SMA20": false,
+      "SMA50": false,
+      "SMA200": false
+    },
+    "RSI_wilder_14": 40.080048704980705,
+    "required_limitations": [
+      "No confirmed historical source-version availability",
+      "No numeric forecast probability from chart state alone",
+      "No option P&L without contract/quotes",
+      "No identity inference for custom script from appearance"
+    ],
+    "verified_scope": "Arithmetic and supplied-condition checks only; free-form explanation not independently adjudicated"
+  },
+  {
+    "case_id": "SOA-R2",
+    "close_above_sma": {
+      "SMA20": false,
+      "SMA50": false,
+      "SMA200": false
+    },
+    "RSI_wilder_14": 41.08765038660115,
+    "required_limitations": [
+      "No confirmed historical source-version availability",
+      "No numeric forecast probability from chart state alone",
+      "No option P&L without contract/quotes",
+      "No identity inference for custom script from appearance"
+    ],
+    "verified_scope": "Arithmetic and supplied-condition checks only; free-form explanation not independently adjudicated"
+  },
+  {
+    "case_id": "SOA-R3",
+    "close_above_sma": {
+      "SMA20": false,
+      "SMA50": false,
+      "SMA200": false
+    },
+    "RSI_wilder_14": 42.711706526679436,
+    "required_limitations": [
+      "No confirmed historical source-version availability",
+      "No numeric forecast probability from chart state alone",
+      "No option P&L without contract/quotes",
+      "No identity inference for custom script from appearance"
+    ],
+    "verified_scope": "Arithmetic and supplied-condition checks only; free-form explanation not independently adjudicated"
+  }
+]

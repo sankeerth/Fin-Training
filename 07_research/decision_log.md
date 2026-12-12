@@ -92,3 +92,6 @@ Clarification: S046 noncommercial research can be assessed under the narrower in
 
 
 December11 confirmed clarification: the SecondOrderAlpha-inspired analyst capability must be independently trainable as a standalone specialist with required general-market foundations, or additive to the broader specialist. Its [data package](secondorderalpha/data/README.md) declares reusable tasks, dependency manifests and a shared cross-route split registry; no corpus is accepted yet. Joint versus staged training remains a proposal, and shared records must not be duplicated or leak into sealed tests.
+
+
+December11 reconstruction checkpoint: the user authorized two-to-three linked analyses and likely-setting validation. The [SMH reconstruction](secondorderalpha/reconstruction/README.md) now has483 bounded pinned rows, a matching483-session date set, three development packets with separate keys/outcomes and four local engineering tests. SMA20/50/200 and Wilder RSI14 match selected display values closely. A50/200 chart-label pairing was corrected transparently; exact custom scripts remain unknown. An untriggered repair invalidated and a later divergence/bounce stalled; quote-return origins differ from executable returns. This is not a model result, accepted historical training panel or strategy backtest. No SFT launched.

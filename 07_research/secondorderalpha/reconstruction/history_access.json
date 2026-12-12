@@ -1,0 +1,9 @@
+{
+  "query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE act_symbol='SMH' AND date BETWEEN '2025-01-01' AND '2026-12-04' ORDER BY date LIMIT 600",
+  "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT+date%2Copen%2Chigh%2Clow%2Cclose%2Cvolume+FROM+ohlcv+AS+OF+%27nt2anqhssk5t5u2k3f7t7rm1hdrqds3e%27+WHERE+act_symbol%3D%27SMH%27+AND+date+BETWEEN+%272025-01-01%27+AND+%272026-12-04%27+ORDER+BY+date+LIMIT+600",
+  "max_bytes": 200000,
+  "max_rows": 600,
+  "purpose": "User-authorized single-instrument development reconstruction, not whole-market collection",
+  "selected_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "error": "The read operation timed out"
+}

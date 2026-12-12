@@ -1,0 +1,250 @@
+{
+  "kind": "development indicator reconstruction and descriptive outcomes",
+  "instrument": "SMH",
+  "source_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "code_sha256": "775ee7a4f1b08f5c7e2674470fa7ae34614b0a2ece70d39c81946fcf3a1655a0",
+  "input_sha256": "427556903ab55a04219cd5b75da3a5b1abccb85578d17af698ce278255f9af8b",
+  "chart_target_sha256": "7aec567a62e2073bb8bbb8f49968217db7a0541119af02b1bf46cb4d0ececa3a",
+  "results": [
+    {
+      "session": "2026-11-13",
+      "rows_available": 469,
+      "last_input_date": "2026-11-13",
+      "values": {
+        "SMA20": 518.1384999999999,
+        "SMA50": 559.804,
+        "SMA200": 523.8860500000002,
+        "EMA20": 516.4442783699204,
+        "EMA50": 544.2095656279075,
+        "EMA200": 515.253790794184,
+        "RSI_wilder_7": 41.253479213237206,
+        "RSI_wilder_9": 40.5517680271256,
+        "RSI_wilder_14": 40.080048704980705,
+        "RSI_wilder_21": 40.79793621494856,
+        "RSI_cutler_7": 43.89717152013377,
+        "RSI_cutler_9": 43.58333333333333,
+        "RSI_cutler_14": 39.173671125843484,
+        "RSI_cutler_21": 39.55792462122309
+      },
+      "quote_residuals": {
+        "open": 0.0,
+        "high": -0.0024999999999977263,
+        "low": 0.0,
+        "close": 0.0
+      },
+      "ma_residuals": {
+        "SMA20": -0.0015000000000782165,
+        "SMA50": 0.004000000000019099,
+        "SMA200": -0.003949999999804277,
+        "EMA20": -1.6957216300795608,
+        "EMA50": -15.590434372092432,
+        "EMA200": -8.63620920581593
+      },
+      "sma_nearest_displayed_value": {
+        "SMA20": {
+          "display_field": "ma20_candidate",
+          "residual": -0.0015000000000782165
+        },
+        "SMA50": {
+          "display_field": "ma50_candidate",
+          "residual": 0.004000000000019099
+        },
+        "SMA200": {
+          "display_field": "ma200_candidate",
+          "residual": -0.003949999999804277
+        }
+      },
+      "rsi_residuals": {},
+      "outcome_5_observed_sessions": {
+        "status": "available_in_sample",
+        "end_session": "2026-11-20",
+        "price_return": -0.1780996404725218,
+        "next_open_session": "2026-11-16",
+        "next_open": 468.71,
+        "maximum_high": 479.96,
+        "minimum_low": 396.85,
+        "closes": [
+          {
+            "date": "2026-11-16",
+            "close": 461.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 460.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 459.54
+          },
+          {
+            "date": "2026-11-19",
+            "close": 447.48
+          },
+          {
+            "date": "2026-11-20",
+            "close": 400.06
+          }
+        ]
+      }
+    },
+    {
+      "session": "2026-11-27",
+      "rows_available": 478,
+      "last_input_date": "2026-11-27",
+      "values": {
+        "SMA20": 470.51449999999994,
+        "SMA50": 538.7022000000001,
+        "SMA200": 525.7785,
+        "EMA20": 470.7317371592564,
+        "EMA50": 512.9923262630135,
+        "EMA200": 508.9298805829966,
+        "RSI_wilder_7": 44.37428557734578,
+        "RSI_wilder_9": 42.80133728799788,
+        "RSI_wilder_14": 41.08765038660115,
+        "RSI_wilder_21": 40.74347258419876,
+        "RSI_cutler_7": 44.28994757237291,
+        "RSI_cutler_9": 38.450502152080354,
+        "RSI_cutler_14": 45.621106632466116,
+        "RSI_cutler_21": 35.14400800949964
+      },
+      "quote_residuals": {
+        "open": -0.0049999999999954525,
+        "high": -0.0049999999999954525,
+        "low": 0.0,
+        "close": 0.0
+      },
+      "ma_residuals": {
+        "SMA20": 0.0044999999999504325,
+        "SMA50": 0.002200000000016189,
+        "SMA200": -0.0014999999999645297,
+        "EMA20": 0.22173715925640636,
+        "EMA50": -25.70767373698652,
+        "EMA200": -16.850119417003384
+      },
+      "sma_nearest_displayed_value": {
+        "SMA20": {
+          "display_field": "ma20_candidate",
+          "residual": 0.0044999999999504325
+        },
+        "SMA50": {
+          "display_field": "ma50_candidate",
+          "residual": 0.002200000000016189
+        },
+        "SMA200": {
+          "display_field": "ma200_candidate",
+          "residual": -0.0014999999999645297
+        }
+      },
+      "rsi_residuals": {
+        "RSI_wilder_7": 3.284285577345777,
+        "RSI_wilder_9": 1.7113372879978783,
+        "RSI_wilder_14": -0.0023496133988558654,
+        "RSI_wilder_21": -0.3465274158012406,
+        "RSI_cutler_7": 3.1999475723729063,
+        "RSI_cutler_9": -2.6394978479196496,
+        "RSI_cutler_14": 4.531106632466113,
+        "RSI_cutler_21": -5.94599199050036
+      },
+      "outcome_5_observed_sessions": {
+        "status": "available_in_sample",
+        "end_session": "2026-12-04",
+        "price_return": 0.0016588647002682144,
+        "next_open_session": "2026-11-30",
+        "next_open": 446.12,
+        "maximum_high": 473.9282,
+        "minimum_low": 437.0675,
+        "closes": [
+          {
+            "date": "2026-11-30",
+            "close": 449.22
+          },
+          {
+            "date": "2026-12-01",
+            "close": 467.13
+          },
+          {
+            "date": "2026-12-02",
+            "close": 455.42
+          },
+          {
+            "date": "2026-12-03",
+            "close": 469.17
+          },
+          {
+            "date": "2026-12-04",
+            "close": 440.79
+          }
+        ]
+      }
+    },
+    {
+      "session": "2026-12-04",
+      "rows_available": 483,
+      "last_input_date": "2026-12-04",
+      "values": {
+        "SMA20": 459.53500000000014,
+        "SMA50": 524.7684,
+        "SMA200": 526.9667000000001,
+        "EMA20": 464.92494331268927,
+        "EMA50": 502.6994190477206,
+        "EMA200": 506.3638353441363,
+        "RSI_wilder_7": 43.75986551798673,
+        "RSI_wilder_9": 43.58391625509531,
+        "RSI_wilder_14": 42.711706526679436,
+        "RSI_wilder_21": 42.27252560163521,
+        "RSI_cutler_7": 56.82879377431908,
+        "RSI_cutler_9": 60.37178507766744,
+        "RSI_cutler_14": 41.88100621820238,
+        "RSI_cutler_21": 42.55942613343336
+      },
+      "quote_residuals": {
+        "open": 0.0,
+        "high": 0.0,
+        "low": -0.0024999999999977263,
+        "close": 0.0
+      },
+      "ma_residuals": {
+        "SMA20": -0.004999999999881766,
+        "SMA50": -2.201599999999985,
+        "SMA200": 2.196700000000078,
+        "EMA20": 5.384943312689245,
+        "EMA50": -24.27058095227943,
+        "EMA200": -18.406164655863677
+      },
+      "sma_nearest_displayed_value": {
+        "SMA20": {
+          "display_field": "ma20_candidate",
+          "residual": -0.004999999999881766
+        },
+        "SMA50": {
+          "display_field": "ma200_candidate",
+          "residual": -0.0015999999999394277
+        },
+        "SMA200": {
+          "display_field": "ma50_candidate",
+          "residual": -0.00329999999996744
+        }
+      },
+      "rsi_residuals": {
+        "RSI_wilder_7": 1.0498655179867313,
+        "RSI_wilder_9": 0.8739162550953097,
+        "RSI_wilder_14": 0.0017065266794347167,
+        "RSI_wilder_21": -0.43747439836479174,
+        "RSI_cutler_7": 14.11879377431908,
+        "RSI_cutler_9": 17.66178507766744,
+        "RSI_cutler_14": -0.828993781797621,
+        "RSI_cutler_21": -0.15057386656663851
+      },
+      "outcome_5_observed_sessions": {
+        "status": "not_available_in_selected_snapshot",
+        "observed_future_rows": 0
+      }
+    }
+  ],
+  "limits": [
+    "Selected current source revision is not original-vintage evidence",
+    "Adjustment/source lineage unresolved; bounded date-set check exists, not a general calendar/feed audit",
+    "Observed-session outcomes do not silently certify no missing sessions",
+    "No model, policy backtest, fills, options returns or edge estimate"
+  ]
+}

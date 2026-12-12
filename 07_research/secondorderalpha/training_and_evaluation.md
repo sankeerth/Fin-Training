@@ -2,6 +2,8 @@
 
 This is our proposed design, not a claim about the author's training or a demonstrated trading strategy. It extends the existing capability curriculum. Preserve the [roadmap](../../01_strategy/roadmap.md) order: untouched-model development and applied knowledge diagnostics precede conditional SFT. The broader US stock/ETF/index/options and days-to-months scope remains intact.
 
+The subsequent [bounded reconstruction](reconstruction/README.md) now supplies actual indicator values and three separated development packets. Use them to diagnose temporal, arithmetic and condition-handling failures before choosing corrective SFT. Standard settings are supported by display matches; no model inference or training is implied. Both training routes share their development/contamination status.
+
 ## Two confirmed training paths
 
 The user requires an independently usable skill package, whether or not the broader specialist is trained. Preserve these alternatives:

@@ -2,6 +2,22 @@
 
 No bulk execution is requested now. Read the folder README and the project's existing worker specs before implementing these jobs. Return evidence and missingness, not invented completeness.
 
+## Reconstruction checkpoint and remaining priorities
+
+The user subsequently authorized bounded reconstruction, now implemented in [reconstruction](reconstruction/README.md). Three linked SMH contexts,483 dated bars, candidate indicators, separate development inputs/keys/outcomes and four local controls exist. Do not redo this collection as a new job or call it an accepted training corpus.
+
+| Priority | Work completed | Remaining execution dependency |
+|---|---|---|
+| Reliable inputs | Bounded pinned SMH sample; displayed OHLC agreement;483-session date-set check; action-table sample; Yahoo429 logged | Original vendor/adjustment semantics, original source/article versions and independent series/action confirmation |
+| Reproducible methods | Strong SMA20/50/200 and Wilder RSI14 display matches; specified low-pair divergence reconstructed | Exact Mansfield settings, custom scripts, pivot rules and separate source attribution |
+| Balanced examples | Invalidated unactivated repair, partially confirmed/stalled bounce and pending later case | Independently sampled broader opportunity population, not more hand-picked chart winners |
+| Untouched-model diagnosis | Three input packets and separately stored checkable keys | Pin/run an available model and runner under an execution request; no weights/package installation or inference has run |
+| Controlled training | Standalone/additive manifest; failure-to-corrective-task mapping and mask/split gates | Measured failure and accepted corrective records; no SFT launched |
+| Independent evaluations | Four additional numerical/leakage tests; explicit temporal/label ambiguities; existing evaluator contract retained | Independently owned protected cases, model outputs, effect/sample settings and chronological qualification |
+| Economic backtest | Condition audit and publication-origin versus next-open quote-return comparison | Fully specified policy, qualified execution/cost data, option series/lifecycle data where applicable; no profitable-strategy claim |
+
+For the immediate next source job, prioritize an exact original source/settings or source-version gap. A series that matches the same displayed values is useful identification evidence, but two outputs may share an upstream feed. A private indicator's failure to identify does not block independently specified standard-method diagnostics.
+
 ## Job A — complete the accessible publication inventory
 
 Start from the observed profile Posts tab and normal publication navigation. Compare against article_index.csv. Follow actual links, paginate until an observed terminal state, and report whether more posts could remain behind login/paywall or failed loading. Direct HTTP archive API, feed and about routes returned403 in our sample; do not interpret this as an empty archive or retry aggressively. Do not submit an email, create an account or subscribe.

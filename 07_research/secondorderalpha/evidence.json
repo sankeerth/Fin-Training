@@ -5,7 +5,7 @@
   "inventory": {
     "discovered_articles": 16,
     "text_inspected": 16,
-    "charts_visually_inspected": 2,
+    "charts_visually_inspected": 4,
     "complete_archive_established": false
   },
   "access": {
@@ -63,7 +63,7 @@
   ],
   "unresolved": [
     "Full inventory",
-    "Exact indicator settings/custom formulas",
+    "Exact custom formulas and Mansfield/pivot settings; standard SMA/RSI settings numerically supported",
     "Archive version bounds",
     "Market data provenance",
     "Historical consensus",
@@ -71,12 +71,12 @@
     "Training-use permission"
   ],
   "no_execution": [
-    "No article corpus retained",
-    "No market/backtest or model execution",
+    "No article corpus or image dataset retained",
+    "No language-model inference/training or trading-policy backtest",
     "No subscriptions or purchases",
-    "No external code run"
+    "No external repository code run"
   ],
-  "evidence_limit": "Observational record from returned page text and one browser image; not raw-response hash provenance or historical availability certification",
+  "evidence_limit": "Observational article/chart record plus bounded hashed-query price data and local calculations; historical source-version availability remains unestablished",
   "additional_chart_observation": {
     "article": "https://secondorderalpha.substack.com/p/special-edition-a-historic-selloff",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/46bff336-de6e-49c5-9023-df3bdcd5e63d_3054x1922.png",
@@ -87,5 +87,21 @@
   "confirmed_training_routes": [
     "standalone specialist with necessary general-market foundations",
     "additive capability for broader financial specialist"
-  ]
+  ],
+  "reconstruction": {
+    "report": "reconstruction/README.md",
+    "instrument": "SMH",
+    "rows": 483,
+    "dates": "2025-01-02 through2026-12-04",
+    "data_revision": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+    "methods": "SMA/EMA20/50/200; Wilder/Cutler RSI7/9/14/21",
+    "strong_display_matches": [
+      "SMA20/50/200",
+      "Wilder RSI14-close"
+    ],
+    "local_engineering_tests": 4,
+    "development_packets": 3,
+    "model_inference": false,
+    "original_vintage_accepted": false
+  }
 }

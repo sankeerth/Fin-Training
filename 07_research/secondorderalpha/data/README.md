@@ -2,6 +2,8 @@
 
 Confirmed user requirement: prepare one reusable capability dataset that can train a standalone analyst specialist or augment the broader financial specialist. This directory holds its preparation contract and manifest, not downloaded articles or an accepted training dataset.
 
+The [reconstruction](../reconstruction/README.md) supplies three public development packets plus separate arithmetic keys and later observations. The483-row bounded price sample is development evidence, not an accepted general market panel. Reference those files; do not copy them into a second standalone/additive corpus or a sealed test. Their original-vintage limitations and already-public status travel with every derivative task.
+
 ## Package components
 
 | Component | Purpose | Independence requirement |

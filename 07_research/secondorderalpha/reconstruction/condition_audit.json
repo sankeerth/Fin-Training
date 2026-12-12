@@ -1,0 +1,42 @@
+{
+  "case_SOA_R1": {
+    "first_observed_cancellation_close": "2026-11-16",
+    "close": 461.9,
+    "confirmation_524_reached_in_next_5_sessions": false,
+    "interpretation": "Attempted repair invalidated; not a losing long trade because confirmation never activated"
+  },
+  "case_SOA_R2": {
+    "first_low": {
+      "date": "2026-11-20",
+      "low": 396.85,
+      "rsi14": 26.126278458648713
+    },
+    "second_low": {
+      "date": "2026-11-25",
+      "low": 393.88,
+      "rsi14": 36.93499887147252
+    },
+    "aggressive_confirmation_by_last_input": true,
+    "next_5_closes_above_460": [
+      "2026-12-01",
+      "2026-12-03"
+    ],
+    "next_5_closes_above_480": [],
+    "intervening_intraday_high_for_this_low_pair": 469.35,
+    "next_5_closes_above_intervening_high": [],
+    "December6_Monday_claim_under_this_definition": {
+      "Monday_close": 449.22,
+      "clears_469_35": false,
+      "disposition": "Different pivot pair or high/close definition may explain wording; do not import as unambiguous verified training label"
+    }
+  },
+  "case_SOA_R3": {
+    "post_cutoff_outcome": "Not in selected Dec6 source snapshot; retain pending, not failure or zero return"
+  },
+  "evaluation_limits": [
+    "Conditions selected for development reconstruction, not preregistered strategy",
+    "Eight RSI candidates inspected; display match is settings identification, not economic model selection",
+    "All three posts were publicly inspected; no sealed holdout",
+    "No model inference or strategy backtest performed"
+  ]
+}

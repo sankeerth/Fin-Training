@@ -1,0 +1,29 @@
+[
+  {
+    "case_id": "SOA-R1",
+    "query_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsecondorderalpha.substack.com%2Fp%2Fare-ai-stocks-bottoming-a-framework&output=json&filter=statuscode%3A200&from=20261115&to=20261116&limit=3&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+    "purpose": "Exact-URL first-decision-window availability-bound discovery; no archive completeness claim",
+    "status": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "response": []
+  },
+  {
+    "case_id": "SOA-R2",
+    "query_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsecondorderalpha.substack.com%2Fp%2Fsellers-are-getting-tired&output=json&filter=statuscode%3A200&from=20261129&to=20261130&limit=3&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+    "purpose": "Exact-URL first-decision-window availability-bound discovery; no archive completeness claim",
+    "status": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "response": []
+  },
+  {
+    "case_id": "SOA-R3",
+    "query_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsecondorderalpha.substack.com%2Fp%2Fhealthy-pullback-or-something-bigger&output=json&filter=statuscode%3A200&from=20261206&to=20261207&limit=3&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength",
+    "purpose": "Exact-URL first-decision-window availability-bound discovery; no archive completeness claim",
+    "status": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "response": []
+  }
+]

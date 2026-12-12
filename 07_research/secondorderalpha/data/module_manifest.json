@@ -3,25 +3,45 @@
   "module_version": "proposal_0.1",
   "status": "design_only_no_accepted_corpus",
   "inspiration": "SecondOrderAlpha publication study; author claims require independent verification",
-  "supported_training_routes": ["standalone_specialist", "additive_to_broader_finance"],
+  "supported_training_routes": [
+    "standalone_specialist",
+    "additive_to_broader_finance"
+  ],
   "standalone_start": "Existing selected general open-weight checkpoint; not base pretraining from scratch",
   "scope": {
-    "markets": ["US stocks", "US ETFs", "US indexes", "commonly used options on these underlyings"],
+    "markets": [
+      "US stocks",
+      "US ETFs",
+      "US indexes",
+      "commonly used options on these underlyings"
+    ],
     "holding_periods": "days to months; retain separately registered longer-horizon studies",
     "commodity_and_rates_commentary": "Contextual evidence where relevant; no automatic expansion to trading those instruments"
   },
   "task_types": [
-    "evidence_extraction", "indicator_tool_use", "causal_chart_state",
-    "conditional_thesis", "macro_event_interpretation", "thesis_update",
-    "calibrated_forecast", "instrument_and_options_mechanics", "grounded_briefing"
+    "evidence_extraction",
+    "indicator_tool_use",
+    "causal_chart_state",
+    "conditional_thesis",
+    "macro_event_interpretation",
+    "thesis_update",
+    "calibrated_forecast",
+    "instrument_and_options_mechanics",
+    "grounded_briefing"
   ],
   "required_foundations": [
-    "instrument_and_session_conventions", "prices_and_corporate_actions",
-    "indicator_formula_contracts", "macro_release_and_revision_reading",
-    "source_provenance_and_availability", "probability_and_numerical_tools",
+    "instrument_and_session_conventions",
+    "prices_and_corporate_actions",
+    "indicator_formula_contracts",
+    "macro_release_and_revision_reading",
+    "source_provenance_and_availability",
+    "probability_and_numerical_tools",
     "options_mechanics_for_options_tasks"
   ],
-  "discovery_indexes": ["../article_index.csv", "../source_tracking.csv"],
+  "discovery_indexes": [
+    "../article_index.csv",
+    "../source_tracking.csv"
+  ],
   "canonical_record_template": "../../../03_data/post_training_record.template.json",
   "accepted_source_manifest": null,
   "accepted_foundation_manifest": null,
@@ -34,12 +54,23 @@
   "shared_data_policy": "One canonical record identity; reference shared dependencies; no duplicate mixture counts",
   "split_policy": "Group related source versions/events/charts/paraphrases before generation; exclude sealed groups from every training route",
   "comparisons_proposed": [
-    "untouched_parent", "standalone_module_adaptation",
-    "broader_finance_without_module", "broader_finance_with_module"
+    "untouched_parent",
+    "standalone_module_adaptation",
+    "broader_finance_without_module",
+    "broader_finance_with_module"
   ],
   "additive_training_order": "Unresolved: conditional staged versus joint mixture",
   "mixture_weights": null,
   "data_quantities": null,
   "adapter_composability_established": false,
-  "forecast_or_trading_edge_established": false
+  "forecast_or_trading_edge_established": false,
+  "public_development_reconstruction": {
+    "design": "../reconstruction/design.json",
+    "model_inputs": "../reconstruction/development_packets.json",
+    "arithmetic_keys": "../reconstruction/development_keys.json",
+    "later_observations": "../reconstruction/development_outcomes.json",
+    "report": "../reconstruction/README.md",
+    "accepted_for_training": false,
+    "eligible_for_sealed_test": false
+  }
 }

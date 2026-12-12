@@ -1,0 +1,68 @@
+{
+  "kind": "Three-row independent price-basis qualification before history",
+  "query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE date IN ('2026-11-13','2026-11-27','2026-12-04') AND act_symbol='SMH' ORDER BY date LIMIT 3",
+  "url": "https://www.dolthub.com/api/v1alpha1/post-no-preference/stocks/master?q=SELECT+date%2Copen%2Chigh%2Clow%2Cclose%2Cvolume+FROM+ohlcv+AS+OF+%27nt2anqhssk5t5u2k3f7t7rm1hdrqds3e%27+WHERE+date+IN+%28%272026-11-13%27%2C%272026-11-27%27%2C%272026-12-04%27%29+AND+act_symbol%3D%27SMH%27+ORDER+BY+date+LIMIT+3",
+  "status": 200,
+  "bytes": 1010,
+  "sha256": "38e2cc3cb0aac89bf7cfc7ae38fcb6473e96182fa08464453e7d17ad5e0ad023",
+  "response": {
+    "query_execution_status": "Success",
+    "query_execution_message": "",
+    "repository_owner": "post-no-preference",
+    "repository_name": "stocks",
+    "commit_ref": "master",
+    "sql_query": "SELECT date,open,high,low,close,volume FROM ohlcv AS OF 'nt2anqhssk5t5u2k3f7t7rm1hdrqds3e' WHERE date IN ('2026-11-13','2026-11-27','2026-12-04') AND act_symbol='SMH' ORDER BY date LIMIT 3",
+    "schema": [
+      {
+        "columnName": "date",
+        "columnType": "date"
+      },
+      {
+        "columnName": "open",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "high",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "low",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "close",
+        "columnType": "decimal(14,4)"
+      },
+      {
+        "columnName": "volume",
+        "columnType": "bigint"
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-13",
+        "open": "499.9300",
+        "high": "500.2675",
+        "low": "473.2600",
+        "close": "486.7500",
+        "volume": "12400180"
+      },
+      {
+        "date": "2026-11-27",
+        "open": "435.3050",
+        "high": "440.2650",
+        "low": "421.8500",
+        "close": "440.0600",
+        "volume": "7695406"
+      },
+      {
+        "date": "2026-12-04",
+        "open": "447.0900",
+        "high": "448.0000",
+        "low": "437.0675",
+        "close": "440.7900",
+        "volume": "10907963"
+      }
+    ]
+  }
+}
