@@ -94,6 +94,39 @@ def build():
                         publication_groups=len({c['publication_group'] for c in starter_cases}),
                         report='09_untuned_analyst_benchmark/README.md',
                         scope='Separate public retrospective convenience starter; not canonical/protected cases; no model outputs or accepted labels registered')
+    harness_path=starter_root/'evaluation/harness_development_summary.json'
+    harness_status={'registered_provider_calls':0,'scope':'No external harness development summary registered'}
+    if harness_path.exists():
+        harness=json.loads(harness_path.read_text())
+        calls=sum(r['model_calls'] or 0 for r in harness['records'])
+        if calls!=harness['actual_provider_calls'] or calls!=harness['provider_receipt_files_count']:
+            raise ValueError('Harness provider-call summary mismatch')
+        checked=0
+        for record in harness['records']:
+            path=Path(record['result_path'])
+            if path.exists():
+                if hashlib.sha256(path.read_bytes()).hexdigest()!=record['result_sha256']:
+                    raise ValueError('Stale external harness result fingerprint')
+                checked+=1
+        harness_status=dict(registered_provider_calls=calls,registered_attempts=len(harness['records']),
+                            locally_verified_result_files=checked,comparison=harness['comparison'],
+                            report=str(harness_path.relative_to(ROOT)),scope=harness['scope'])
+    final_path=starter_root/'evaluation/inkling_results_summary.json'
+    final_status=None
+    if final_path.exists():
+        final=json.loads(final_path.read_text())
+        for filename,want in final.get('artifacts',{}).items():
+            path=Path(filename)
+            if path.exists() and hashlib.sha256(path.read_bytes()).hexdigest()!=want:
+                raise ValueError('Stale registered Inkling evaluation artifact: '+filename)
+        final_status=dict(attempts=sum(h['attempts'] for h in final['harnesses'].values()),
+                          registered_provider_calls=sum(h['usage']['forwarded_model_calls'] for h in final['harnesses'].values()),
+                          context_tokens=final['context_tokens'],harnesses={k:v['status_counts'] for k,v in final['harnesses'].items()},
+                          diagnostic_labels=final['qualified_labels'],pending_labels=final['pending_labels'],
+                          clean_input_audited_forecasts=final['clean_input_audited_forecasts'],
+                          report=final['report_path'],scope=final['scope'])
+        starter_status['scope']='Two completed15-case Inkling price-only retrospective runs registered; no protected generalization or trading-edge claim'
+        starter_status['executed_evaluation']=final_status
     result={'generated_at':datetime.now(timezone.utc).isoformat(),
             'counts':dict(sources=len(sources),books=len(rows('03_data/book_index.csv')),
                           repositories=len(rows('07_research/repository_inventory.csv')),
@@ -106,11 +139,14 @@ def build():
                           experiment_hypotheses=len(rows('05_experiments/experiment_register.csv'))),
             'development_boolean_checks':{'expected_true':booleans.count(True),'expected_false':booleans.count(False)},
             'active_order':'01_strategy/roadmap.md',
-            'model_run':False,'training_run':False,'market_backtest_run':True,
+            'model_run':harness_status['registered_provider_calls']>0,
+            'model_run_scope':'Harness development plus completed Inkling two-harness price-only analyst diagnostic; no trained-model or clean-history edge claim' if final_status else 'Registered harness-development inference; no final15 analyst forecast scores yet',
+            'training_run':False,'market_backtest_run':True,
             'market_backtest_scope':'Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test',
             'qualified_predictive_edge_established':False,
             'analyst_module_development':module_status,
             'separate_untuned_analyst_starter':starter_status,
+            'harness_development':harness_status,
             'execution_status_scope':'Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.',
             'readiness':'Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending',
             'counts_mean':'Indexed records and development designs, not qualified corpora or demonstrated skill'}

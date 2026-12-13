@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_utc": "2026-12-13T07:35:06.801674+00:00",
-  "readiness_status": "language_model_ready; research_tools_missing",
+  "updated_utc": "2026-12-13T20:25:55.315472+00:00",
+  "readiness_status": "language_model_ready; both supplied-price/calculator diagnostic batches frozen; coordinator scoring pending",
   "startup_verified": true,
   "ordinary_response_verified": true,
-  "benchmark_started_by_setup_chat": false,
+  "benchmark_started_by_setup_chat": true,
   "model": {
     "provider_id": "thinkingmachines/Inkling-2-Mini",
     "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
@@ -34,7 +34,7 @@
     "mac_tunnel_verified_with_models_endpoint": true,
     "tunnel_reopen_command": "ssh -N -L 127.0.0.1:18000:127.0.0.1:8000 ai-4000",
     "tunnel_control_socket": "/Users/sy/.ssh/ai-4000-model/tunnel.sock",
-    "exposure": "Loopback only on workstation and Mac; no public or LAN listener",
+    "exposure": "Inference HTTP API and Mac tunnel loopback. Essential framework distributed-communication sockets include LAN-address/wildcard listeners per inventory; networking unchanged.",
     "service": "ai-4000-inkling.service (enabled/running)"
   },
   "effective_configuration": {
@@ -78,15 +78,15 @@
       "HTTP failures and tool logs"
     ],
     "length_finish_reason": "Record as truncation; do not convert to completed answer or silently retry",
-    "retry_policy_for_prepared_diagnostic": "No answer-aware retries; setup chat did not run any diagnostic requests",
-    "fresh_context": "Forward only each prepared request messages; no chat-client history or repository/evaluator files"
+    "retry_policy_for_prepared_diagnostic": "No operator/provider-error retries or answer repair. Explicit loop stops at length. Pinned OpenCode natively adds length-continuation instructions within same case budgets; actual raw behavior retained and flagged for coordinator protocol qualification.",
+    "fresh_context": "New original prepared messages plus identical supplied-price wrapper for each case; OpenCode adds native model/date/platform/anonymous-cwd system suffix and intra-case continuation. No prior-case/client history/repo/evaluator files."
   },
   "tools": {
     "web": null,
     "historical_market_data": null,
-    "calculator": null,
-    "execution_interface": null,
-    "note": "Tool-call syntax parsing is enabled but no tool executor/server is connected. A healthy language endpoint does not qualify tool-dependent historical research cases."
+    "calculator": "Bounded AST calculator via benchmark-only gateway; 12action budget per case",
+    "execution_interface": "Frozen explicit Python loop and pinned OpenCode2.5.1; same local SGLang endpoint, sequential batches",
+    "note": "Supplied original full-history reconstructed price packets; no independent web/news/filings/macro/options-chain executor. Parsing alone is not research capability."
   },
   "verification": {
     "scope": "Startup, metadata readback and one short ordinary chat response; not a finance capability evaluation",
@@ -113,11 +113,15 @@
     "hardware_stress_tests_run": false,
     "smoke_request_local": "/Users/sy/.ssh/ai-4000-model/smoke-request.json",
     "smoke_raw_response_local": "/Users/sy/.ssh/ai-4000-model/smoke-response.json",
-    "remote_startup_log": "/home/sankeerth/.local/state/ai-4000-model/server.log"
+    "remote_startup_log": "/home/sankeerth/.local/state/ai-4000-model/server.log",
+    "latest_capacity_receipt": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/context-capacity-verification.json",
+    "final_runtime_readback": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/final-runtime-readback.json"
   },
   "coordination": {
     "execution_owner_chat": "01a24356-6320-7222-af74-2a8ba5cdb2f6",
-    "setup_chat_role": "Readiness handoff only; no benchmark launch",
-    "evaluator_only_read_by_setup_runner": false
+    "setup_chat_role": "Authorized execution runner:inventory/removal/freeze/token-only preflight/final15perharness. Coordinator owns input prep, protocol approval, evaluator-only labels and scoring.",
+    "evaluator_only_read_by_setup_runner": false,
+    "benchmark_status_path": "/Users/sy/Documents/Fin Training/09_untuned_analyst_benchmark/orchestration_status.json",
+    "execution_handoff_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/execution_handoff.json"
   }
 }

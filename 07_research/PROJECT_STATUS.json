@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:15:16.496017+00:00",
+  "generated_at": "2026-12-13T20:35:05.693804+00:00",
   "counts": {
     "sources": 265,
     "books": 66,
@@ -18,7 +18,8 @@
     "expected_false": 22
   },
   "active_order": "01_strategy/roadmap.md",
-  "model_run": false,
+  "model_run": true,
+  "model_run_scope": "Harness development plus completed Inkling two-harness price-only analyst diagnostic; no trained-model or clean-history edge claim",
   "training_run": false,
   "market_backtest_run": true,
   "market_backtest_scope": "Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test",
@@ -47,7 +48,57 @@
     "instruments": 10,
     "publication_groups": 9,
     "report": "09_untuned_analyst_benchmark/README.md",
-    "scope": "Separate public retrospective convenience starter; not canonical/protected cases; no model outputs or accepted labels registered"
+    "scope": "Two completed15-case Inkling price-only retrospective runs registered; no protected generalization or trading-edge claim",
+    "executed_evaluation": {
+      "attempts": 30,
+      "registered_provider_calls": 98,
+      "context_tokens": 262144,
+      "harnesses": {
+        "explicit": {
+          "truncated_or_unknown_finish": 10,
+          "adapter_error": 4,
+          "valid_contract_self_report_not_source_certification": 1
+        },
+        "opencode": {
+          "adapter_error": 8,
+          "valid_contract_self_report_not_source_certification": 5,
+          "parse_or_contract_failure: Invalid control character at: line 2 column 3373 (char 3374)": 1,
+          "post_cutoff_source": 1
+        }
+      },
+      "diagnostic_labels": 22,
+      "pending_labels": 23,
+      "clean_input_audited_forecasts": 0,
+      "report": "/Users/sy/Documents/Fin Training Runs/inkling-evaluation-20261213/REPORT.md",
+      "scope": "30retained attempts; one model, two harnesses, one run each; non-independent retrospective price-only diagnostics. No useful trading edge established."
+    }
+  },
+  "harness_development": {
+    "registered_provider_calls": 66,
+    "registered_attempts": 16,
+    "locally_verified_result_files": 16,
+    "comparison": {
+      "explicit": {
+        "expected_development_tasks": 5,
+        "latest_recorded_tasks": 5,
+        "json_contract_complete": 5,
+        "process_success": 5
+      },
+      "opencode": {
+        "expected_development_tasks": 5,
+        "latest_recorded_tasks": 5,
+        "json_contract_complete": 4,
+        "process_success": 5
+      },
+      "smolagents": {
+        "expected_development_tasks": 5,
+        "latest_recorded_tasks": 5,
+        "json_contract_complete": 0,
+        "process_success": 5
+      }
+    },
+    "report": "09_untuned_analyst_benchmark/evaluation/harness_development_summary.json",
+    "scope": "Tool/format engineering development only; not final15 analyst tasks, financial expertise, forecast skill or profitability"
   },
   "execution_status_scope": "Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.",
   "readiness": "Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending",

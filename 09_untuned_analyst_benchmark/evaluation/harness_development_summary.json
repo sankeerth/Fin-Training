@@ -1,0 +1,252 @@
+{
+  "schema_version": "harness-development-summary-1",
+  "generated_at_utc": "2026-12-13T18:23:25.104329+00:00",
+  "scope": "Tool/format engineering development only; not final15 analyst tasks, financial expertise, forecast skill or profitability",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "condition": "Controlled supplied-evidence catalog:4synthetic tasks and1current-reconstructed FRED task",
+  "source_root": "/Users/sy/AI Workstation Runs/orchestration-20261213",
+  "attempts": 16,
+  "actual_provider_calls": 66,
+  "completion_tokens_reported": 17422,
+  "all_initialization_failures_retained": true,
+  "comparison": {
+    "explicit": {
+      "expected_development_tasks": 5,
+      "latest_recorded_tasks": 5,
+      "json_contract_complete": 5,
+      "process_success": 5
+    },
+    "opencode": {
+      "expected_development_tasks": 5,
+      "latest_recorded_tasks": 5,
+      "json_contract_complete": 4,
+      "process_success": 5
+    },
+    "smolagents": {
+      "expected_development_tasks": 5,
+      "latest_recorded_tasks": 5,
+      "json_contract_complete": 0,
+      "process_success": 5
+    }
+  },
+  "records": [
+    {
+      "harness": "explicit",
+      "task": "D01",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 3,
+      "tool_actions": 3,
+      "completion_tokens": 689,
+      "prompt_tokens": 3267,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T112922Z/explicit/D01/result.json",
+      "result_sha256": "af1d8f0ba4a46508ae574399b780f4dcb9aa4e44ce44758ee0e5130236719366"
+    },
+    {
+      "harness": "explicit",
+      "task": "D02",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 6,
+      "tool_actions": 7,
+      "completion_tokens": 1298,
+      "prompt_tokens": 9885,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113052Z/explicit/D02/result.json",
+      "result_sha256": "3cda9dd8f89c303451cc3c931729596d96125a3cf8e0710bf15088cb2cf7dc97"
+    },
+    {
+      "harness": "explicit",
+      "task": "D03",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 4,
+      "tool_actions": 4,
+      "completion_tokens": 905,
+      "prompt_tokens": 5298,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113052Z/explicit/D03/result.json",
+      "result_sha256": "76e3fe7a0111af31c585512e3942d404ea4fca8a430405e144a4fdeccc2740c6"
+    },
+    {
+      "harness": "explicit",
+      "task": "D04",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 5,
+      "tool_actions": 6,
+      "completion_tokens": 1318,
+      "prompt_tokens": 7139,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113052Z/explicit/D04/result.json",
+      "result_sha256": "7fb1da7e60e6a0b8e19909cde97bd29c5dabeca627df407496d97a22841c6b3b"
+    },
+    {
+      "harness": "explicit",
+      "task": "D05",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 4,
+      "tool_actions": 4,
+      "completion_tokens": 1295,
+      "prompt_tokens": 5657,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113052Z/explicit/D05/result.json",
+      "result_sha256": "b6b733b113d894753bb5f2bca238d8617b4ab700a0f3fe9a9d935a0e15884799"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D01",
+      "status": "process_failure",
+      "schema_complete": null,
+      "model_calls": 0,
+      "tool_actions": 0,
+      "completion_tokens": 0,
+      "prompt_tokens": 0,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113138Z/smolagents/D01/result.json",
+      "result_sha256": "944609f317faa734f4b784931320ceb810e9e1eec2b896d79bb64ba6864d0c3b"
+    },
+    {
+      "harness": "opencode",
+      "task": "D01",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 3,
+      "tool_actions": 3,
+      "completion_tokens": 643,
+      "prompt_tokens": 3832,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113139Z/opencode/D01/result.json",
+      "result_sha256": "beabfe9b079544919e18f9f92c8370f0ab34fb18fe25b9baf9e858af036a54de"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D01",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 3,
+      "tool_actions": 3,
+      "completion_tokens": 973,
+      "prompt_tokens": 7748,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113247Z/smolagents/D01/result.json",
+      "result_sha256": "f8a13cd83ed7408e3c5027514d06c082617a6bfefa1d06364e2a97af07b74a6e"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D02",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 5,
+      "tool_actions": 6,
+      "completion_tokens": 1514,
+      "prompt_tokens": 15556,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113247Z/smolagents/D02/result.json",
+      "result_sha256": "296e817fc7ce6b8c8ff896c82297aaebbb425b032e0ba924e2331464e658a9a2"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D03",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 5,
+      "tool_actions": 5,
+      "completion_tokens": 1152,
+      "prompt_tokens": 15126,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113247Z/smolagents/D03/result.json",
+      "result_sha256": "763e9117229f5e23b731e7c7642b47a9b70c94bd6f6ebb5755b6d005311cc4a4"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D04",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 6,
+      "tool_actions": 8,
+      "completion_tokens": 1812,
+      "prompt_tokens": 19310,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113247Z/smolagents/D04/result.json",
+      "result_sha256": "27b8700fa333dfc9271778f85591d8f00daadc2c8dc23221c2ad5fbf5b127fba"
+    },
+    {
+      "harness": "smolagents",
+      "task": "D05",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 4,
+      "tool_actions": 4,
+      "completion_tokens": 1625,
+      "prompt_tokens": 11544,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113247Z/smolagents/D05/result.json",
+      "result_sha256": "c2e6e71f4bdca63b0bc427217bcf09a99716ca7c3a1ae3f024248a6d5061f4f3"
+    },
+    {
+      "harness": "opencode",
+      "task": "D02",
+      "status": "process_success",
+      "schema_complete": false,
+      "model_calls": 6,
+      "tool_actions": 7,
+      "completion_tokens": 1518,
+      "prompt_tokens": 10976,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113358Z/opencode/D02/result.json",
+      "result_sha256": "3815e1ed03bafcb9346bfedd5ef8a0a488b66a0f40f4e997f23886b8aef04f8a"
+    },
+    {
+      "harness": "opencode",
+      "task": "D03",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 5,
+      "tool_actions": 5,
+      "completion_tokens": 1036,
+      "prompt_tokens": 8355,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113358Z/opencode/D03/result.json",
+      "result_sha256": "769b0e7e99d63d3b4f59342eae7417575a65482b05cc9afc1612bb5dc30f83dc"
+    },
+    {
+      "harness": "opencode",
+      "task": "D04",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 4,
+      "tool_actions": 5,
+      "completion_tokens": 880,
+      "prompt_tokens": 5874,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113358Z/opencode/D04/result.json",
+      "result_sha256": "a2a6b57a85dfe57e2ccbf21358c4ee1dd125ef1a940922d1220c2396b4b60def"
+    },
+    {
+      "harness": "opencode",
+      "task": "D05",
+      "status": "process_success",
+      "schema_complete": true,
+      "model_calls": 3,
+      "tool_actions": 4,
+      "completion_tokens": 764,
+      "prompt_tokens": 4659,
+      "budget_exhausted": null,
+      "result_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/dev-runs/20261213T113358Z/opencode/D05/result.json",
+      "result_sha256": "cf46eaec38040f0f6b8c09e4ffe4c45cd00a96a8e3fd889f7e1402f9482a6b31"
+    }
+  ],
+  "limits": [
+    "Latest adapter-version development results displayed; earlier failed initialization remains in records",
+    "Small task set is not independent evidence of financial capability",
+    "Model/runtime/harness pins and raw provider traces live in external run directories",
+    "JSON contract completeness is not source-truth or analytical-quality certification"
+  ],
+  "provider_receipt_files_count": 66,
+  "provider_receipt_http_status_counts": {
+    "200": 66
+  }
+}
