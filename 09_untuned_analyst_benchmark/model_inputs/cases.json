@@ -1,0 +1,227 @@
+[
+  {
+    "case_id": "B01",
+    "instrument": "SPX",
+    "instrument_type": "US stock index",
+    "cutoff_exclusive": "2026-01-04T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-01-02",
+    "reference_regular_close_at": "2026-01-02T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B02",
+    "instrument": "IWM",
+    "instrument_type": "US equity ETF",
+    "cutoff_exclusive": "2026-10-11T00:00:00-04:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-10-09",
+    "reference_regular_close_at": "2026-10-09T16:00:00-04:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B03",
+    "instrument": "XLF",
+    "instrument_type": "US sector ETF",
+    "cutoff_exclusive": "2026-10-18T00:00:00-04:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-10-16",
+    "reference_regular_close_at": "2026-10-16T16:00:00-04:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B04",
+    "instrument": "SMH",
+    "instrument_type": "US sector ETF",
+    "cutoff_exclusive": "2026-10-18T00:00:00-04:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-10-16",
+    "reference_regular_close_at": "2026-10-16T16:00:00-04:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B05",
+    "instrument": "QQQ",
+    "instrument_type": "US equity ETF",
+    "cutoff_exclusive": "2026-10-25T00:00:00-04:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-10-23",
+    "reference_regular_close_at": "2026-10-23T16:00:00-04:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B06",
+    "instrument": "SPX",
+    "instrument_type": "US stock index",
+    "cutoff_exclusive": "2026-11-01T00:00:00-04:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-10-30",
+    "reference_regular_close_at": "2026-10-30T16:00:00-04:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B07",
+    "instrument": "SMH",
+    "instrument_type": "US sector ETF",
+    "cutoff_exclusive": "2026-11-15T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-13",
+    "reference_regular_close_at": "2026-11-13T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B08",
+    "instrument": "MU",
+    "instrument_type": "US stock",
+    "cutoff_exclusive": "2026-11-15T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-13",
+    "reference_regular_close_at": "2026-11-13T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B09",
+    "instrument": "AAOI",
+    "instrument_type": "US stock",
+    "cutoff_exclusive": "2026-11-15T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-13",
+    "reference_regular_close_at": "2026-11-13T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B10",
+    "instrument": "NBIS",
+    "instrument_type": "US-listed stock",
+    "cutoff_exclusive": "2026-11-15T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-13",
+    "reference_regular_close_at": "2026-11-13T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B11",
+    "instrument": "NVDA",
+    "instrument_type": "US stock",
+    "cutoff_exclusive": "2026-11-22T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-20",
+    "reference_regular_close_at": "2026-11-20T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B12",
+    "instrument": "PANW",
+    "instrument_type": "US stock",
+    "cutoff_exclusive": "2026-11-29T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-27",
+    "reference_regular_close_at": "2026-11-27T13:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B13",
+    "instrument": "SMH",
+    "instrument_type": "US sector ETF",
+    "cutoff_exclusive": "2026-11-29T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-11-27",
+    "reference_regular_close_at": "2026-11-27T13:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B14",
+    "instrument": "NVDA",
+    "instrument_type": "US stock",
+    "cutoff_exclusive": "2026-12-06T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-12-04",
+    "reference_regular_close_at": "2026-12-04T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  },
+  {
+    "case_id": "B15",
+    "instrument": "SPX",
+    "instrument_type": "US stock index",
+    "cutoff_exclusive": "2026-12-06T00:00:00-05:00",
+    "cutoff_timezone": "America/New_York",
+    "reference_session": "2026-12-04",
+    "reference_regular_close_at": "2026-12-04T16:00:00-05:00",
+    "forecast_horizons_sessions": [
+      5,
+      20,
+      60
+    ],
+    "primary_horizon_sessions": 20
+  }
+]

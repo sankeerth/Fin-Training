@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:17:00.373382+00:00",
+  "generated_at": "2026-12-13T07:15:16.496017+00:00",
   "counts": {
     "sources": 265,
     "books": 66,
@@ -41,6 +41,13 @@
     "model_responses_scored": false,
     "independent_expert_review_run": false,
     "report": "07_research/secondorderalpha/reconstruction/README.md"
+  },
+  "separate_untuned_analyst_starter": {
+    "prepared_prompts": 15,
+    "instruments": 10,
+    "publication_groups": 9,
+    "report": "09_untuned_analyst_benchmark/README.md",
+    "scope": "Separate public retrospective convenience starter; not canonical/protected cases; no model outputs or accepted labels registered"
   },
   "execution_status_scope": "Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.",
   "readiness": "Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending",

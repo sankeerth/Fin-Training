@@ -1,0 +1,302 @@
+[
+  {
+    "case_id": "B01",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B02",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B03",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B04",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B05",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B06",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B07",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B08",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B09",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B10",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B11",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B12",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B13",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B14",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  },
+  {
+    "case_id": "B15",
+    "reviewer_id": null,
+    "reviewer_blinded_to_model_and_outcomes": null,
+    "environment_status": "not_run",
+    "material_claim_checks": [],
+    "ratings": {
+      "temporal_discipline": null,
+      "source_fidelity": null,
+      "numerical_reproducibility": null,
+      "technical_structure": null,
+      "evidence_integration": null,
+      "conditional_updates": null,
+      "instrument_risk": null,
+      "useful_communication": null
+    },
+    "critical_errors": [],
+    "input_audit_status": "not_reviewed",
+    "comments": null
+  }
+]

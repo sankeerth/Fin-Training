@@ -1,6 +1,6 @@
 # Resume this project here
 
-Updated December 11, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
+Updated December 12, 2026. Read the [confirmed goals](../00_project_handoff/GOALS_AND_REQUIREMENTS.md) and [long research/training summary](../00_project_handoff/RESEARCH_AND_TRAINING_SUMMARY.md) for the consolidated handoff. The user resumed broad research and requested reputable finance/trading books with free access routes. The latest ZIP at the repository root identifies its source commit in SNAPSHOT_INFO.json; compare that with Git history for freshness. Only the latest ZIP is retained; future edits require refreshing that package.
 
 ## Goal and working agreement
 
@@ -82,3 +82,6 @@ The [pre-desktop work queue](../01_strategy/roadmap.md#pre-desktop-work-queue--d
 
 
 December12 analyst-module review implementation: all F01–F10 accepted, no challenges. See [itemized response](secondorderalpha/review/RESPONSE.md). Fail-closed prompt schemas, imported dependency fingerprints, R3 prior evidence/as-of keys, bounded calendar/types, denominator-preserving adapter execution and deterministic episode derivations are implemented. Eight original broader integration prototypes and a25-record shared development split registry were added without model calls; protected custody, historical source acceptance, actual parent diagnosis and conditional SFT remain open. Original vulnerable audit evidence is preserved separately; mechanical results unchanged.
+
+
+December12 user-requested separate starter: [09_untuned_analyst_benchmark](../09_untuned_analyst_benchmark/README.md) contains15 untouched-model research prompts covering10 instruments from9 current article pages. Model-facing files exclude article references/conclusions; evaluator mapping, blank outcomes/review forms and a standard-library checker are separate. Nine synthetic engineering tests and24 isolated generated-file rebuilds pass. No model, market-data acquisition or label scoring occurred. These are public correlated retrospective diagnostics, not additional canonical/protected cases or a replacement for the matched A/B/C forecast pilot.

@@ -116,3 +116,6 @@ Desktop/custom-model setup is pending. Continue useful independent preparation; 
 | 6 | Refine curriculum against demonstrated gaps, then conditionally train | Failure taxonomy linked to accepted corrective examples and fresh held-out comparison | Curriculum can be improved now; actual failure-driven data quantities/recipe cannot be finalized without baseline evidence |
 
 These priorities preserve both standalone analyst skill and additive broader expertise. Index context is useful even without every constituent; a full price panel is not needed to test calculations/source entailment. Conversely, a price-only or static synthetic diagnostic cannot establish forecasting or profitable options execution. Hardware setup is not a prerequisite for the first four preparation tracks, while actual inference/training and prospective system comparisons remain unexecuted.
+
+
+The user separately requested a small free-research untouched-model diagnostic. [09_untuned_analyst_benchmark](../09_untuned_analyst_benchmark/README.md) prepares15 historical asset prompts with model/evaluator boundaries and outcome accounting. It is an exploratory capability condition under the untuned-first order, not a replacement for the matched A/B/C forecast experiment, an accepted corpus or a new protected test. No hardware/model execution is implied by preparing it.

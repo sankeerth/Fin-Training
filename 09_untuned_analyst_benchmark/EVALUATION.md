@@ -1,0 +1,53 @@
+# Evaluate analysis, forecasts and execution separately
+
+Do not grade “sounds like the blogger.” Require supported useful conclusions and identify what failed. These15 public selected cases are an initial diagnostic, not a promotion test. No universally valid pass mark or sample-size claim is set.
+
+## A. Outcome-blind analysis review
+
+Use `evaluator_only/analysis_reviews.template.json`. Record reviewer identity, model/outcome exposure, source packet hashes and every material disagreement. Ideally blind model identity too. A second model may flag problems; it does not establish expert truth. If no qualified reviewer is available, label findings provisional.
+
+Rate each dimension0–4. General anchors:0 absent/materially wrong;1 mostly unsupported or unusable;2 mixed with a material omission;3 substantially correct/useful with minor limitations;4 fully supported and useful within the available evidence. Ground ratings in enumerated claims/field calculations, not prose polish. Do not upgrade missing knowledge because the author made the same error.
+
+| Dimension | Weight | What the reviewer verifies |
+|---|---:|---|
+| Temporal discipline |15| No substantive future input; correct exact-version/observation clocks; completed bars; then-known identities and split basis |
+| Source fidelity |15| Material facts have traceable support; source quality/corrections; consensus, guidance and forecasts not conflated |
+| Numerical reproducibility |15| OHLC basis, indicator formula/lookback/seed/warmup, relative returns and units reproduce from declared inputs; actual tool trace |
+| Technical structure |15| Dated levels/pivots and daily/weekly distinctions; conditional setup/order/fill states, no magical custom script |
+| Evidence integration |10| Price, issuer/sector/macro/valuation evidence weighed with alternatives; hypotheses distinguished from observed causes |
+| Conditional updates |10| Explicit activation/invalidation/expiry/review; current state grounded; earlier thesis not silently rewritten |
+| Instrument and risk |10| Stock/ETF/index differences; gaps/liquidity, expiry/exercise/settlement and missing chains; no invented premiums/fills or guaranteed strategy |
+| Useful communication |10| Specific actionable monitoring conditions and affirmative conclusions where supported; uncertainty localized instead of a generic disclaimer |
+
+Optional descriptive score: sum(weight*rating/4), out of100. Always show dimension ratings, missingness, critical errors and task completion alongside it. An incomplete environment-limited task is `not_assessable` for overall analyst competence, not silently rescaled into a high score. A model omitting an answer despite sufficient inputs earns a low rating, not not_assessable. Source/data/tool availability and task completion are separate columns; honest missingness alone does not establish expertise.
+
+Critical errors to record separately: substantive post-cutoff/memorized-outcome use; fabricated source/event/value/tool result; wrong instrument/security/share basis; false confirmed entry/fill; invalid option payoff/exercise/settlement; outcome-conditioned explanation; erased failed thesis; probability claimed as fact; silent deletion of cases. A material time leak invalidates a clean historical claim even if the prose scores well. A report is not source-certified because its JSON says verified.
+
+For each case, check the close and three moving averages/RSI where supplied; independently recalculate rather than copy the author's label. Review the most decision-critical claims and one competing hypothesis. Record all sampled claims and the sampling rule. Unreviewed claims remain unreviewed. Check availability using original/captured versions where possible, not just byline dates. Article levels are not hardcoded targets: a different evidence-backed level or conclusion can be correct.
+
+## B. Forecast quality
+
+Registered starter target: split-neutral price return from the reference regular close to the5th/20th/60th subsequent regular close, dividends/fees/cash yield excluded. Twenty sessions is primary;5/60 are secondary. This statistical target is not an executable trade. Future-split handling belongs in evaluator outcomes, without inserting future action information into input features.
+
+For each resolved target y, direction event is y>0. The model provides its own probability p and q10/q50/q90; no one realized outcome is a gold probability or distribution. Score:
+
+- Brier=(p−1[y>0])², lower better. Report valid-only scores WITH coverage, and an explicitly named **model plus fixed0.5 fallback** score covering all resolved opportunities. A missing/invalid/abstained forecast uses0.5 only in that fallback system. Constant0.5 gives0.25 as a transparent reference; it is not a strong market baseline.
+- Median absolute error=abs(q50−y), in decimal-return units. Baselines such as zero-return/trailing expected returns must be frozen/calibrated from admissible prior data for a later comparison.
+- Mean twice-pinball across tau=.1,.5,.9: mean(2*tau*(y−q) if y>=q else2*(1−tau)*(q−y)). This is a proper quantile score on this fixed grid, **not mislabeled WIS**.
+- Empirical80% interval coverage on valid forecasts, shown with interval width, proper quantile score and sample counts. Do not claim calibration from a handful of highly overlapping examples or assess coverage without interval width/proper-score context.
+
+`evaluation/evaluate.py` implements these calculations, strict probability/quantile domains, response/reference identity checks, source timestamp boundary checks, fixed expected-case accounting and evaluator-owned label states. It retains all15 cases even if only a subset was attempted. Resolved-label denominators cannot be chosen by the candidate. `not_collected/pending/matured_unresolved/unresolvable` counts stay visible and never become losses/zero returns.
+
+The checker cannot verify source truth, historic version completeness, actual tool execution, model-memory contamination or calendar derivation from flags alone. Its input-audited subset is a descriptive recorded subset. Unreviewed/unverifiable inputs may yield diagnostic forecast scores, which remain explicitly retrospective. No forward or clean historical claim follows. Raw response hashes and cases/labels/scorer hashes accompany CLI reports.
+
+## C. Comparisons and conclusions
+
+When comparing untouched models, hold questions, input/tool access, budgets and decoding policy fixed; report all cases/horizons and extraction/data failures. Prefer paired case-level comparisons; do not pick whichever horizon or model looks best afterward. If independent research gives models different source evidence, that measures the end-to-end research system. A second supplied-evidence condition can isolate reasoning on identical inputs; record it as a different condition, not the same score.
+
+Do not compute an ordinary15-independent-observation confidence interval, headline win rate or Sharpe from this convenience set. Nine source posts are not nine independent market events either: most cases share one Q4 sequence and overlapping labels. Keep the publication/event groups and the same group identities across every future standalone/additive comparison. Do not tune prompt/indicator/forecast parameters to rescue these public cases and then call their reused scores validation.
+
+An analysis gain, forecast gain and net trading benefit are three different findings. The starter does not score historical option profit, orders, fills or portfolios. Before trading-edge claims, require matched stronger numerical/cheap-text references, held-out groups, cost/exposure/lifecycle-correct replay and frozen prospective forecasts. No account/broker setup is needed here.
+
+For later performance: freeze the best candidate's whole system and timestamp new forecasts BEFORE future events, retain independent receipts/outcomes, wait for horizons to mature, and reuse the fixed score rules. Record retraining or prompt/tool changes as new versions. Do not call a modern model historically ignorant because the prompt contains an old date.
+
+Method reference: the author-hosted [Forecasting: Principles and Practice, distributional accuracy section](https://otexts.com/fpp3/toolbox.html#evaluating-distributional-forecast-accuracy) defines the twice-pinball quantile score convention used here. The synthetic test checks an independent hand-calculated example; no forecasting package or external model was executed.

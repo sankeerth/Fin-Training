@@ -84,6 +84,16 @@ def build():
                        completed_trades_zero_cost=sum(len(r['scenarios'][0]['closed_trades']) for r in reports),
                        model_responses_scored=False,independent_expert_review_run=False,
                        report='07_research/secondorderalpha/reconstruction/README.md')
+    starter_root=ROOT/'09_untuned_analyst_benchmark'
+    starter_manifest=json.loads((starter_root/'manifest.json').read_text())
+    for filename,expected in starter_manifest['model_input_hashes'].items():
+        if hashlib.sha256((starter_root/filename).read_bytes()).hexdigest()!=expected:
+            raise ValueError('Stale standalone starter prompt hash: '+filename)
+    starter_cases=json.loads((starter_root/'evaluator_only/case_registry.json').read_text())['cases']
+    starter_status=dict(prepared_prompts=len(starter_cases),instruments=len({c['instrument'] for c in starter_cases}),
+                        publication_groups=len({c['publication_group'] for c in starter_cases}),
+                        report='09_untuned_analyst_benchmark/README.md',
+                        scope='Separate public retrospective convenience starter; not canonical/protected cases; no model outputs or accepted labels registered')
     result={'generated_at':datetime.now(timezone.utc).isoformat(),
             'counts':dict(sources=len(sources),books=len(rows('03_data/book_index.csv')),
                           repositories=len(rows('07_research/repository_inventory.csv')),
@@ -100,6 +110,7 @@ def build():
             'market_backtest_scope':'Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test',
             'qualified_predictive_edge_established':False,
             'analyst_module_development':module_status,
+            'separate_untuned_analyst_starter':starter_status,
             'execution_status_scope':'Local replay manifests and code/spec/input hashes are checked; model/training status reflects registered project work only. This generator cannot detect outside runs or certify data provenance, independent custody or economic validity.',
             'readiness':'Engineering checks exist; qualified pilot data, development-derived thresholds and accepted corrective training records remain pending',
             'counts_mean':'Indexed records and development designs, not qualified corpora or demonstrated skill'}

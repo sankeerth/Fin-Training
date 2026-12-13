@@ -47,3 +47,5 @@ Use the assistant as a research and strategy partner. Prefer concise decision me
 Current state: see [generated project status](07_research/PROJECT_STATUS.json) and the [ordered runbook](01_strategy/roadmap.md). Catalog counts are discovery records; no model training, inference or market backtest has run.
 
 While desktop setup is pending, follow the [pre-desktop work queue](01_strategy/roadmap.md#pre-desktop-work-queue--december11-user-request). The [US equity/index history plan](03_data/us_equity_history_plan.md) covers SPY/S&P500 and Nasdaq history, observed access, membership pitfalls and later collection instructions.
+
+[Separate15-case untuned analyst starter](09_untuned_analyst_benchmark/README.md): independent historical research prompts, blinded model-input files, evaluator-only mapping/rubrics and a small forecast checker. No model run/training or accepted outcomes.

@@ -1,0 +1,557 @@
+[
+  {
+    "case_id": "B01",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B02",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B03",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B04",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B05",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B06",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B07",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B08",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B09",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B10",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B11",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B12",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B13",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B14",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  },
+  {
+    "case_id": "B15",
+    "reference_close": null,
+    "reference_price_basis": "split_neutral_price_ex_dividends",
+    "reference_tolerance": 0.01,
+    "input_audit_status": "not_reviewed",
+    "source_manifest_id": null,
+    "horizons": [
+      {
+        "horizon_sessions": 5,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 20,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      },
+      {
+        "horizon_sessions": 60,
+        "status": "not_collected",
+        "expected_target_session": null,
+        "target_session": null,
+        "return_decimal": null,
+        "label_qualified": false,
+        "label_source_ref": null
+      }
+    ]
+  }
+]

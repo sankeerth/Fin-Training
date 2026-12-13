@@ -1,0 +1,31 @@
+{
+  "version": "untuned-analyst-0.1",
+  "created_local": "2026-12-12",
+  "builder_sha256": "8df15aa24b4591d1f50df9ce9172711357526450f04a86be4315aac7080ce5b0",
+  "case_count": 15,
+  "publication_groups": 9,
+  "distinct_instruments": 10,
+  "model_calls": 0,
+  "training_calls": 0,
+  "model_input_hashes": {
+    "model_inputs/SYSTEM_PROMPT.txt": "6e771778f661e65905bdc1f81b1c84f7c1f28da521d9be47942447eee22b531e",
+    "model_inputs/cases.json": "50e7649b8cec06cb6202bdc26f0b855394a3180eb7969e2beb4700b78def7ffa",
+    "model_inputs/prompts/B01_SPX.md": "9e4de1a9ff1752eb9019811363a02a15aeb11d70106de3f99f0fef57834007e9",
+    "model_inputs/prompts/B02_IWM.md": "dd335019bb1732abf36124339c03b7ae259bcaa30975d93ade4cd7cd69a63cba",
+    "model_inputs/prompts/B03_XLF.md": "9265f0307d3ccc0cc9eb6d8ad92992db6563015f2c0bc4ba005f928e98c4ecd6",
+    "model_inputs/prompts/B04_SMH.md": "ba844c0b06d9e9eabdba902eaf00551729139db4b0d69644a2383057758d9a12",
+    "model_inputs/prompts/B05_QQQ.md": "66728bcc795a7ecc2b9877ddedabfbbe1c38e2bb900df8478498ba10190bff9e",
+    "model_inputs/prompts/B06_SPX.md": "c497f73f2180945162a4e9404a757820e4a83a0420d0650fed6455ade57afe10",
+    "model_inputs/prompts/B07_SMH.md": "149b42b8d6d01cdb11d9be9bda30eff584cd44902d94ed1acb706b666df98b32",
+    "model_inputs/prompts/B08_MU.md": "5f920e531460d3040fb46b3ae725c61dddc899162771a031a31714e15fe2fec5",
+    "model_inputs/prompts/B09_AAOI.md": "3a1ff03aa60904b876179ae1224a28a7b59ff56f3ea2d69b65cafd52d5e6d5cd",
+    "model_inputs/prompts/B10_NBIS.md": "c5f9716f305895ff2612efa4162a342538d1d08806fff65ae98692d44030feff",
+    "model_inputs/prompts/B11_NVDA.md": "7b81fa156d77caa6d6b994fa7e5fb4a701ad991283120aad8a4aa1bf2cb2449d",
+    "model_inputs/prompts/B12_PANW.md": "befc4590933c8bd920ca783fdb8ca79a50723fd52bf3ff0496622f06ee31a8d6",
+    "model_inputs/prompts/B13_SMH.md": "f5bf761287399b9a085f6e8d2bb49254cde542e105af999ed81206382ce0bb64",
+    "model_inputs/prompts/B14_NVDA.md": "049bd146a7d817e3801c3a964d07b90b16ca58357bfa35623411de5f3ad58245",
+    "model_inputs/prompts/B15_SPX.md": "ffd643e9c31c255728fffd37f0d4d74327335f754d1a440c93381ca82d6cda10",
+    "model_inputs/requests.jsonl": "96b209065fc3a95f7e0626ff49d459064b86b26521e2b13296a87b5f666f763a"
+  },
+  "status": "Prompts and evaluation starter prepared; no accepted source/label panel or model results"
+}
