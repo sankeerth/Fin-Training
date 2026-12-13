@@ -1,7 +1,7 @@
 {
   "scope": "Synthetic engineering and packaging only; no model/market-performance result",
   "local_date": "2026-12-13",
-  "unit_test_methods": 13,
+  "unit_test_methods": 15,
   "unit_test_result": "passed",
   "isolated_generated_files_reproduced": 24,
   "model_calls": 0,
@@ -10,14 +10,14 @@
   "source_note": "Nine current posts selected; original first-public/version clocks unestablished",
   "code_hashes": {
     "record_response.py": "b30e25821a9fb4a76968d561a4f7963f246bdc4465a637e1c6726f88ac593f2d",
-    "test_evaluate.py": "a34e8942a82a41993f8cc578e424ff742f1cef21871fc1f442bdfec79e09a37a",
+    "test_evaluate.py": "ed96d685ad2900e68eada72441de49dcdd584ac50e202b8f70c904847881a733",
     "build_starter.py": "8df15aa24b4591d1f50df9ce9172711357526450f04a86be4315aac7080ce5b0",
-    "evaluate.py": "553c63089d60765ed0d4754fcb8d58b59648452bee9276b4dfad719dcff8fd34",
+    "evaluate.py": "df966feddc469d8766ea52f8c9e5c02022f15bacab45377372cf719fe95f125a",
     "prepare_calendar.py": "8a56704a8e794b4f8fdf68b33d9633288f88227169f34104ee7a74c77d957d1d",
     "test_calendar.py": "9a004db6b4fa0ccf24cde402bd4c83fc762a6fcc58a4b4da7c99847d0372fdb3"
   },
   "unit_test_scope": {
-    "original_scorer_packaging": 9,
+    "scorer_packaging_and_nested_chronology": 11,
     "scheduled_calendar_and_scorer_link": 4
   },
   "isolated_generated_files_reproduced_date": "2026-12-12",

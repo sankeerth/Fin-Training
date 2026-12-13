@@ -14,3 +14,16 @@ The model can use other relevant pre-cutoff sources. This is a starting menu, no
 | Constituent/breadth context | Dated original index/issuer/exchange notices and qualified effective-dated membership | Do not project current membership backward or silently remove missing/failed names |
 
 For clock fields in the output, `observation_end` is the latest actually observed data used, not the date of a scheduled future event. If only a byline date is visible, record unknown exact-version availability rather than invent an intraday timestamp. A present-day mutable page and a genuine archived/captured version are different evidence classes. Keep concise source/use notes for this noncommercial research.
+
+## Concrete next-condition release leads, December13 discovery
+
+These primary routes were located for a later earnings/macro evidence condition. They are **not in the initial price-only packets**, and are not accepted historical-version records merely because search returned a matching date. Qualify raw bytes, core-content extraction, corrections and original availability before exposing them. Do not add them selectively after inspecting a model's forecast outcomes.
+
+| Primary source route | Displayed release date / potential use | Required qualification |
+|---|---|---|
+| [NVIDIA fiscal2027 Q3 release](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) | Nov17,2026; possible B11/B14 company evidence | Release is not the later10-Q. Prefer separately timestamped SEC exhibit/original publisher copy; check exact version. Never import December follow-up reporting into November inputs. |
+| [Palo Alto fiscal2027 Q1 release](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial) and [publisher PDF](https://investors.paloaltonetworks.com/node/21041/pdf) | Nov18,2026; possible B12 | GAAP versus non-GAAP, acquisitions/share basis and guidance versus consensus; independently establish release/version clock. |
+| [Micron fiscal2026 Q4 release exhibit](https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm) | Sept30,2026; possible B08 and earlier sector context | Confirm accession acceptance/public release clock, fiscal period, guidance and units. Do not use the subsequent December earnings release for November analysis. |
+| [Federal Reserve2026 FOMC release index](https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm) | Locate Oct28 statement for B06 onward; earlier cases require earlier meetings | A current index also lists later meetings: it must not be handed wholesale to the candidate. Fetch eligible statement directly, distinguish statement/minutes/projections/transcript clocks, and preserve any access failure. |
+
+General web discovery during curation exposes the coordinator to later reporting. This is an additional reason to disclose reviewer exposure and freeze candidate evidence/configurations independently of outcomes. Candidate tools must not inherit the curator's search snippets or broader browser state.

@@ -4,7 +4,7 @@ Analysis requires separate outcome-blind claim review. Labels are evaluator-owne
 Missing/invalid predictions stay visible; pending labels never become zero returns.
 """
 import argparse
-from datetime import datetime
+from datetime import date, datetime
 import hashlib
 import json
 import math
@@ -51,17 +51,39 @@ def parse_attempt(attempt,case):
         if type(p['analysis_markdown']) is not str or p['data_status'] not in ('sufficient','partial','unavailable') or p['time_integrity'] not in ('verified','unverified','contaminated'):raise ValueError('Invalid status/prose')
         for field in ('sources','calculations','conditions','forecasts','limitations'):
             if type(p[field]) is not list:raise ValueError('Expected list: '+field)
+        if not all(type(x) is str for x in p['limitations']):raise ValueError('Limitations must be strings')
         ref=p['reference']
         if type(ref) is not dict or set(ref)!={'session','close','price_basis'} or ref['session']!=case['reference_session'] or ref['price_basis']!=BASIS:raise ValueError('Reference identity/basis mismatch')
         if ref['close'] is not None and (not numeric(ref['close']) or ref['close']<=0):raise ValueError('Invalid reference price')
         cutoff=aware(case['cutoff_exclusive'])
+        source_ids=set()
         for source in p['sources']:
             fields={'source_id','url','published_at','version_available_at','observation_end','timing_status','usage'}
             if type(source) is not dict or set(source)!=fields:raise ValueError('Invalid source contract')
+            if not all(type(source[k]) is str for k in ('source_id','url','usage')) or not source['source_id'] or source['source_id'] in source_ids:raise ValueError('Invalid/duplicate source identity')
+            source_ids.add(source['source_id'])
             if source['timing_status'] not in ('verified_pre_cutoff','reconstructed_history','unknown'):raise ValueError('Invalid timing status')
             for key in ('published_at','version_available_at','observation_end'):
                 if source[key] is not None and aware(source[key])>=cutoff:return None,'post_cutoff_source'
             if source['timing_status']=='verified_pre_cutoff' and source['version_available_at'] is None:raise ValueError('Verified source requires availability evidence')
+        for calculation in p['calculations']:
+            fields={'name','formula','parameters','input_source_ids','input_end','value','status'}
+            if type(calculation) is not dict or set(calculation)!=fields:raise ValueError('Invalid calculation contract')
+            if type(calculation['name']) is not str or calculation['status'] not in ('computed','unavailable'):raise ValueError('Invalid calculation identity/status')
+            if type(calculation['formula']) is not str and not (calculation['status']=='unavailable' and calculation['formula'] is None):raise ValueError('Invalid calculation formula')
+            refs=calculation['input_source_ids']
+            if type(refs) is not list or any(type(x) is not str or x not in source_ids for x in refs):raise ValueError('Unknown calculation input source')
+            end=calculation['input_end']
+            if end is not None:
+                if type(end) is not str:raise ValueError('Calculation input end must be ISO date/timestamp or null')
+                if len(end)==10:
+                    if date.fromisoformat(end)>=cutoff.date():return None,'post_cutoff_calculation_input'
+                elif aware(end)>=cutoff:return None,'post_cutoff_calculation_input'
+        for condition in p['conditions']:
+            fields={'name','trigger','invalidation','review_or_expiry','state','evidence_refs'}
+            if type(condition) is not dict or set(condition)!=fields:raise ValueError('Invalid condition contract')
+            if type(condition['name']) is not str or condition['state'] not in ('active','forming','cancelled','expired','unknown'):raise ValueError('Invalid condition name/state')
+            if type(condition['evidence_refs']) is not list or any(type(x) is not str for x in condition['evidence_refs']):raise ValueError('Invalid condition evidence references')
         if p['time_integrity']=='contaminated':return None,'declared_time_contamination'
         forecasts={}
         for f in p['forecasts']:

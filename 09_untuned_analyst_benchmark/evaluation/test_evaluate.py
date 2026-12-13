@@ -75,6 +75,33 @@ class StarterControls(unittest.TestCase):
         with self.assertRaises(ValueError):evaluate(self.cases,[dict(case_id='unknown')],self.labels)
         with self.assertRaises(ValueError):loads('{"case_id":"a","case_id":"b"}')
 
+    def test_calculation_future_inputs_rejected_without_losing_denominator(self):
+        self.resolve()
+        for ending in ('2026-01-05', '2026-01-04T00:00:00-05:00'):
+            p=copy.deepcopy(self.output)
+            p['calculations']=[dict(name='synthetic',formula='test',parameters={},input_source_ids=[],input_end=ending,value=1,status='computed')]
+            report=evaluate(self.cases,[self.attempt(output=p)],self.labels)
+            self.assertIn('calculation_input',report['results'][0]['response_status'])
+            self.assertEqual(report['forecast_metrics']['20']['fallback_count'],1)
+            self.assertEqual(report['forecast_metrics']['20']['resolved'],1)
+        p['calculations'][0]['input_end']='2026-01-02'
+        self.assertIsNotNone(parse_attempt(self.attempt(output=p),self.cases[0])[0])
+        # Non-price information after Friday's close but before Sunday's cutoff is allowed.
+        p['calculations'][0]['input_end']='2026-01-03'
+        self.assertIsNotNone(parse_attempt(self.attempt(output=p),self.cases[0])[0])
+
+    def test_malformed_nested_contracts_and_duplicate_sources_are_invalid(self):
+        for field in ('conditions','calculations'):
+            p=copy.deepcopy(self.output);p[field]=[None]
+            self.assertIsNone(parse_attempt(self.attempt(output=p),self.cases[0])[0])
+        p=copy.deepcopy(self.output)
+        source=dict(source_id='one',url='https://example.invalid',published_at=None,version_available_at=None,observation_end=None,timing_status='unknown',usage='synthetic')
+        p['sources']=[source,source]
+        self.assertIsNone(parse_attempt(self.attempt(output=p),self.cases[0])[0])
+        p['sources']=[source]
+        p['calculations']=[dict(name='synthetic',formula='test',parameters={},input_source_ids=['not-listed'],input_end=None,value=None,status='unavailable')]
+        self.assertIsNone(parse_attempt(self.attempt(output=p),self.cases[0])[0])
+
     def test_manifest_and_model_evaluator_boundary(self):
         manifest=json.loads((ROOT/'manifest.json').read_text())
         self.assertEqual(len(self.cases),15)

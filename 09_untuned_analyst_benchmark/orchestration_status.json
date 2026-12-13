@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-13T11:17:52.556500+00:00",
-  "phase": "Harness qualification before final cases",
+  "updated_utc": "2026-12-13T11:31:47.183332+00:00",
+  "phase": "Bounded development qualification underway",
   "run_root": "/Users/sy/AI Workstation Runs/orchestration-20261213",
   "harness_candidates": [
     "anomalyco/opencode",
@@ -26,5 +26,39 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "Researching pinned harness code and model metadata; no development or final benchmark calls yet"
+  "status": "Researching pinned harness code and model metadata; no development or final benchmark calls yet",
+  "engineering_checks": {
+    "test_file": "/Users/sy/AI Workstation Runs/orchestration-20261213/code/test_boundaries.py",
+    "methods_passed": 13,
+    "scope": "Finite calculator leaves/unary, malformed arguments, date/availability boundaries, source-path rejection, unknown quotes, action budgets; not model finance skill"
+  },
+  "rendered_context_guard": "Backend /v1/tokenize with same messages/tools/template; preflight input+output <=32768 and cumulative prompt budget; hard reject, no truncation/compaction",
+  "development_results": [
+    {
+      "harness": "explicit",
+      "task": "D01",
+      "model_calls": 3,
+      "tool_actions": 3,
+      "completion_tokens": 689,
+      "schema_complete": true,
+      "result_path": "/home/sankeerth/ai-research-harness/dev-runs/20261213T112922Z/explicit/D01"
+    }
+  ],
+  "active_job": {
+    "exec_session": 57441,
+    "sequence": "explicit D02-D05, then smolagents D01, then OpenCode D01, sequential",
+    "run_root_remote": "/home/sankeerth/ai-research-harness/dev-runs/"
+  },
+  "tool_condition": "Controlled supplied-evidence catalog. Synthetic availability/version/price fixtures plus real70-byte FRED DGS2 current reconstructed historical snapshot; NOT independent historical web research.",
+  "source_access": {
+    "FederalReserve_archived_release": "HTTP403 preserved; not bypassed",
+    "FRED_DGS2": "HTTP200, three bounded observations; current reconstructed snapshot, original vintage unknown"
+  },
+  "model_queue_findings": {
+    "Fin-R1": "Original BF16, native32768; no publisher FP8 variant found. Need documented supported data-free weight conversion/runtime qualification.",
+    "OVH_finance": "Original and publisher FP8 gated=auto; config401; no workstation HF token. Explicit authentication/license-access dependency, no mirror bypass.",
+    "Qwen4_FP8": "Publisher FP8 revision96ea0a8503cae69ab63ba4710bce595e50d2998e;60.17GB weights,56.82B stored parameters including extra tables. Exceeds total GPU VRAM before cache; require supported CPU-table/offload config or explicit blocker. No load yet.",
+    "Qwen3.8_FP8": "Publisher FP8 variant exists; revision/weight details stored externally; no load yet."
+  },
+  "final_benchmark_started": false
 }

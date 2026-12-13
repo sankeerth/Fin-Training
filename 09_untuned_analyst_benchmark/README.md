@@ -2,7 +2,7 @@
 
 Prepared December12,2026. Goal: give an **untouched open-weight model**15 historical research questions and measure whether it can produce useful, grounded market analysis before any financial post-training. This is a separate top-level folder and runs without imports from the larger training project. No benchmark candidate answers or outcomes have been collected/scored at the preparation checkpoint; a later workstation startup smoke response is recorded separately below.
 
-December13 execution update: the [harness-first orchestration plan](ORCHESTRATION.md) records the requested Inkling development comparison and sequential four-model FP8 queue. Inkling has passed a workstation smoke response; this is not a completed analyst benchmark. Live setup state is recorded separately in workstation_readiness.json and orchestration_status.json. The starter now also has four calendar-control tests in addition to its nine original scorer tests. Actual model runs and labels stay outside this repository.
+December13 execution update: the [harness-first orchestration plan](ORCHESTRATION.md) records the requested Inkling development comparison and sequential four-model FP8 queue. Inkling has passed a workstation smoke response; this is not a completed analyst benchmark. Live setup state is recorded separately in workstation_readiness.json and orchestration_status.json. The starter now also has 15 engineering tests: eleven scorer/packaging/nested-chronology tests and four calendar-control tests. Actual model runs and labels stay outside this repository.
 
 ## Start here
 
@@ -60,7 +60,7 @@ Useful first result: which source/timing/numerical/conditional reasoning failure
 - `evaluator_only/case_registry.json`: article mapping, grouping and process checks; never candidate input.
 - `evaluator_only/*.template.json`: blank separate analysis-review/outcome stores.
 - `evaluation/evaluate.py`: forecast/failure-accounting checker, standard library only.
-- `evaluation/test_evaluate.py`: nine synthetic engineering tests, not model results.
+- `evaluation/test_evaluate.py`: eleven synthetic scorer/packaging/nested-chronology tests plus four calendar controls, not model results.
 - `evaluation/build_starter.py`: reproducible authored prompt/template builder; does not fetch data or generate answers.
 - `manifest.json`: model-input fingerprints. No trained weights, accepted price panel or completed run is included.
 
