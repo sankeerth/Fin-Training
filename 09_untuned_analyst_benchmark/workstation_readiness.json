@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "updated_utc": "2026-12-13T07:35:06.801674+00:00",
+  "readiness_status": "language_model_ready; research_tools_missing",
+  "startup_verified": true,
+  "ordinary_response_verified": true,
+  "benchmark_started_by_setup_chat": false,
+  "model": {
+    "provider_id": "thinkingmachines/Inkling-2-Mini",
+    "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+    "served_id": "inkling-2-mini",
+    "main_weights_sha256": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1",
+    "weights_hash_verified": true,
+    "weights_precision": "Publisher mixed NVFP4 (expert layers 0-19) / MXFP8 (20-23), other parameters BF16/FP32 as checkpoint specifies",
+    "adapters": [],
+    "training_or_weight_modifications": false
+  },
+  "engine": {
+    "name": "SGLang",
+    "version": "0.0.0.dev1+gf157ba0e4",
+    "container_image": "lmsysorg/sglang@sha256:d628c932b11d904d08400615f80539adf3c394e2aea5fd8e3a6b317c27979948",
+    "source_revision": "f157ba0e4b71e0dee7111c76929485cccfb77adb",
+    "torch": "2.15.0+cu134",
+    "transformers": "5.19.0",
+    "tensor_parallel_size": 2,
+    "expert_parallel_size": 2,
+    "attention_backend": "fa4",
+    "nonquantized_dtype": "bfloat16"
+  },
+  "access": {
+    "workstation_ssh_alias": "ai-4000",
+    "workstation_api_base": "http://127.0.0.1:8000/v1",
+    "mac_api_base": "http://127.0.0.1:18000/v1",
+    "mac_tunnel_verified_with_models_endpoint": true,
+    "tunnel_reopen_command": "ssh -N -L 127.0.0.1:18000:127.0.0.1:8000 ai-4000",
+    "tunnel_control_socket": "/Users/sy/.ssh/ai-4000-model/tunnel.sock",
+    "exposure": "Loopback only on workstation and Mac; no public or LAN listener",
+    "service": "ai-4000-inkling.service (enabled/running)"
+  },
+  "effective_configuration": {
+    "context_tokens": 262144,
+    "context_budget_includes": "Prompt + prior messages + reasoning + final output",
+    "kv_cache": "mxfp8 (E4M3 values, UE8M0 block-32 scales; reusable BF16 prefill conversion buffers on SM120)",
+    "full_cache_tokens": 262144,
+    "swa_cache_tokens": 16384,
+    "swa_full_tokens_ratio": 0.0625,
+    "chunked_prefill_tokens": 4096,
+    "max_running_requests": 1,
+    "static_memory_fraction": 0.8,
+    "template": "Unmodified checkpoint Hugging Face chat_template.jinja",
+    "template_sha256": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+    "trust_remote_code": false,
+    "reasoning_parser": "inkling",
+    "tool_call_parser": "inkling2",
+    "reasoning_effort": "Template default 0.9; no override",
+    "loop_passes": 3,
+    "loop_cache_shared": false,
+    "speculative_decoding": false,
+    "sampling_defaults": "Model generation_config.json (temperature 1.0); runner must record its own explicit choices",
+    "automatic_context_truncation": false
+  },
+  "completion_handling": {
+    "endpoint": "POST /v1/chat/completions",
+    "explicit_output_budget_required_for_diagnostic": true,
+    "setup_smoke_max_tokens": 1024,
+    "setup_smoke_native_finish_reason": "stop",
+    "setup_smoke_prompt_tokens": 46,
+    "setup_smoke_completion_tokens": 245,
+    "setup_smoke_reasoning_tokens": 181,
+    "fields_to_preserve": [
+      "raw HTTP response/body",
+      "choices[].message.content",
+      "choices[].message.reasoning_content",
+      "choices[].message.tool_calls if present",
+      "choices[].finish_reason",
+      "choices[].matched_stop if present",
+      "usage",
+      "HTTP failures and tool logs"
+    ],
+    "length_finish_reason": "Record as truncation; do not convert to completed answer or silently retry",
+    "retry_policy_for_prepared_diagnostic": "No answer-aware retries; setup chat did not run any diagnostic requests",
+    "fresh_context": "Forward only each prepared request messages; no chat-client history or repository/evaluator files"
+  },
+  "tools": {
+    "web": null,
+    "historical_market_data": null,
+    "calculator": null,
+    "execution_interface": null,
+    "note": "Tool-call syntax parsing is enabled but no tool executor/server is connected. A healthy language endpoint does not qualify tool-dependent historical research cases."
+  },
+  "verification": {
+    "scope": "Startup, metadata readback and one short ordinary chat response; not a finance capability evaluation",
+    "v1_models_max_model_len": 262144,
+    "kv_pool_gib_per_gpu": 3.24,
+    "vram_used_mib_each": [
+      17583,
+      17535
+    ],
+    "vram_free_mib_each": [
+      6466,
+      6514
+    ],
+    "power_requested_and_enforced_w_each": [
+      115,
+      115
+    ],
+    "ecc_enabled_each": [
+      true,
+      true
+    ],
+    "full_256k_prompt_tested": false,
+    "quantization_accuracy_comparison_run": false,
+    "hardware_stress_tests_run": false,
+    "smoke_request_local": "/Users/sy/.ssh/ai-4000-model/smoke-request.json",
+    "smoke_raw_response_local": "/Users/sy/.ssh/ai-4000-model/smoke-response.json",
+    "remote_startup_log": "/home/sankeerth/.local/state/ai-4000-model/server.log"
+  },
+  "coordination": {
+    "execution_owner_chat": "01a24356-6320-7222-af74-2a8ba5cdb2f6",
+    "setup_chat_role": "Readiness handoff only; no benchmark launch",
+    "evaluator_only_read_by_setup_runner": false
+  }
+}

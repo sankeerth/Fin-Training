@@ -40,6 +40,8 @@ For each resolved target y, direction event is y>0. The model provides its own p
 
 The checker cannot verify source truth, historic version completeness, actual tool execution, model-memory contamination or calendar derivation from flags alone. Its input-audited subset is a descriptive recorded subset. Unreviewed/unverifiable inputs may yield diagnostic forecast scores, which remain explicitly retrospective. No forward or clean historical claim follows. Raw response hashes and cases/labels/scorer hashes accompany CLI reports.
 
+December13 calendar control: real-run scoring also supplies `--calendar /absolute/path/scheduled_targets.json`, prepared by evaluation/prepare_calendar.py at the evaluation clock. This checks independent scheduled target identities/dates and prevents scoring before the scheduled close. The report records whether this check ran. Scheduled calendars still need actual-closure, corporate-action and index-print qualification; the check does not establish those facts. Original synthetic tests may omit this argument and are explicitly marked not checked.
+
 ## C. Comparisons and conclusions
 
 When comparing untouched models, hold questions, input/tool access, budgets and decoding policy fixed; report all cases/horizons and extraction/data failures. Prefer paired case-level comparisons; do not pick whichever horizon or model looks best afterward. If independent research gives models different source evidence, that measures the end-to-end research system. A second supplied-evidence condition can isolate reasoning on identical inputs; record it as a different condition, not the same score.

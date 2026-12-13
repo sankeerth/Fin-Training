@@ -83,10 +83,21 @@ def parse_attempt(attempt,case):
         return None,'parse_or_contract_failure: '+str(exc)
 
 
-def evaluate(cases,attempts,outcomes):
+def evaluate(cases,attempts,outcomes,calendar=None):
     ids={c['case_id'] for c in cases}
     if len(ids)!=len(cases):raise ValueError('Duplicate expected case ID')
     predictions=indexed(attempts,ids,'attempt');labels=indexed(outcomes,ids,'outcome')
+    scheduled={}
+    if calendar is not None:
+        for x in calendar['targets']:
+            key=(x['case_id'],x['horizon_sessions'])
+            if key in scheduled:raise ValueError('Duplicate calendar opportunity')
+            scheduled[key]=x
+        if set(scheduled)!={(cid,h) for cid in ids for h in HORIZONS}:raise ValueError('Calendar must retain all expected opportunities')
+        for c in cases:
+            for h in HORIZONS:
+                s=scheduled[(c['case_id'],h)]
+                if s['instrument']!=c['instrument'] or s['reference_session']!=c['reference_session']:raise ValueError('Calendar instrument/reference mismatch')
     # Outcome ownership, not candidate coverage, defines resolved denominators.
     results=[];horizon_rows={h:[] for h in HORIZONS};pending={h:{} for h in HORIZONS}
     for c in cases:
@@ -104,6 +115,10 @@ def evaluate(cases,attempts,outcomes):
         for h,x in hs.items():
             state=x['status']
             if state not in ('not_collected','pending','matured_unresolved','unresolvable','resolved'):raise ValueError('Invalid outcome state')
+            if calendar is not None:
+                s=scheduled[(cid,h)]
+                if x.get('expected_target_session') is not None and x['expected_target_session']!=s['scheduled_target_session']:raise ValueError('Label differs from independent scheduled target')
+                if state=='resolved' and (aware(s['scheduled_regular_close_at'])>aware(calendar['as_of']) or x.get('expected_target_session')!=s['scheduled_target_session']):raise ValueError('Resolved label has pending/mismatched scheduled close')
             if state!='resolved':
                 pending[h][state]=pending[h].get(state,0)+1
                 if x.get('return_decimal') is not None:raise ValueError('Unresolved label must not carry scored value')
@@ -126,17 +141,20 @@ def evaluate(cases,attempts,outcomes):
         valid=[x for x in rows if x['valid_forecast']];audited=[x for x in valid if x['input_audited']]
         mean=lambda items,key:sum(x[key] for x in items)/len(items) if items else None
         summaries[str(h)]=dict(resolved=len(rows),valid_forecasts=len(valid),coverage=len(valid)/len(rows) if rows else None,fallback_count=len(rows)-len(valid),unresolved=pending[h],standalone_valid_only_brier=mean(valid,'brier'),model_plus_fixed_half_fallback_brier=mean(rows,'brier'),fixed_half_reference_brier=0.25 if rows else None,input_audited_forecasts=len(audited),input_audited_valid_only_brier=mean(audited,'brier'),median_mae_valid_only=mean(valid,'median_absolute_error'),mean_twice_pinball_valid_only=mean(valid,'mean_twice_pinball'),interval80_empirical_coverage_valid_only=mean(valid,'interval80_contains'),interval80_mean_width_valid_only=mean(valid,'interval80_width'))
-    return dict(scope='Retrospective public convenience diagnostic; no blind-history, independence, profitability or trained-model claim',expected_cases=len(cases),received_attempts=len(predictions),primary_horizon_sessions=20,forecast_metrics=summaries,analysis_score='Separate manual rubric; never inferred from JSON validity or return direction',limits=['Case overlap and common regime prevent treating15 as independent samples','Fixed0.5 is a transparent fallback/reference, not a strong market forecast baseline','Valid-only metrics must accompany coverage; fallback score describes model plus fallback','An evaluator qualified label/input flag is a recorded judgment, not automatic source verification','No confidence interval or promotion threshold inferred from this starter'],results=results)
+    return dict(scope='Retrospective public convenience diagnostic; no blind-history, independence,profitability or trained-model claim',expected_cases=len(cases),received_attempts=len(predictions),primary_horizon_sessions=20,scheduled_target_check='checked_against_supplied_calendar' if calendar is not None else 'not_checked',forecast_metrics=summaries,analysis_score='Separate manual rubric; never inferred from JSON validity or return direction',limits=['Case overlap and common regime prevent treating15 as independent samples','Fixed0.5 is a transparent fallback/reference, not a strong market forecast baseline','Valid-only metrics must accompany coverage; fallback score describes model plus fallback','An evaluator qualified label/input flag is a recorded judgment, not automatic source verification','No confidence interval or promotion threshold inferred from this starter','Scheduled calendar checks do not certify actual special closures or index print availability'],results=results)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--predictions',type=Path,required=True);parser.add_argument('--outcomes',type=Path,required=True)
     parser.add_argument('--cases',type=Path,default=ROOT/'model_inputs/cases.json');parser.add_argument('--output',type=Path)
+    parser.add_argument('--calendar',type=Path,help='Evaluator-owned scheduled targets; required by real-run protocol')
     a=parser.parse_args();cases=loads(a.cases.read_text());outcomes=loads(a.outcomes.read_text())
     attempts=[loads(x) for x in a.predictions.read_text().splitlines() if x.strip()]
-    report=evaluate(cases,attempts,outcomes)
+    calendar=loads(a.calendar.read_text()) if a.calendar else None
+    report=evaluate(cases,attempts,outcomes,calendar)
     report['file_hashes']={name:hashlib.sha256(path.read_bytes()).hexdigest() for name,path in [('cases',a.cases),('predictions',a.predictions),('outcomes',a.outcomes),('scorer',Path(__file__))]}
+    if a.calendar:report['file_hashes']['scheduled_calendar']=hashlib.sha256(a.calendar.read_bytes()).hexdigest()
     text=json.dumps(report,indent=2,allow_nan=False)+'\n'
     if a.output:
         if a.output.exists():raise ValueError('Choose a new report file; preserve prior runs')

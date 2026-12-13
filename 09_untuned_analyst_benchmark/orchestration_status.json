@@ -1,0 +1,30 @@
+{
+  "updated_utc": "2026-12-13T11:17:52.556500+00:00",
+  "phase": "Harness qualification before final cases",
+  "run_root": "/Users/sy/AI Workstation Runs/orchestration-20261213",
+  "harness_candidates": [
+    "anomalyco/opencode",
+    "huggingface/smolagents ToolCallingAgent",
+    "Auditable standard-library explicit tool loop"
+  ],
+  "development_condition": "Separate development tasks only; never final 15 messages, evaluator outcomes or blogger conclusions for harness tuning",
+  "final_benchmark_gate": "Do not start until harness/config frozen and coordinating research chat confirms identical conditions",
+  "model_queue": [
+    "thinkingmachines/Inkling-2-Mini (already running, native mixed NVFP4/MXFP8 weights; no FP8-weight claim)",
+    "SUFE-AIFLM-Lab/Fin-R1",
+    "OVHaiLLM/Qwen-Open-Finance-R-8B",
+    "Qwen/Qwen4-35B-A3B",
+    "Qwen/Qwen3.8-27B"
+  ],
+  "precision_policy": "Requested FP8 weights for queued models; verify original revisions, conversion/quantization and runtime; KV FP8 is separate. No silent substitutions. No final cases used as calibration.",
+  "constraints": [
+    "one model loaded at a time",
+    "115 W requested/enforced per GPU",
+    "ECC enabled",
+    "private loopback API",
+    "no hardware stress tests",
+    "no training/purchases/subscriptions",
+    "never read evaluator_only or expose full repository to candidates"
+  ],
+  "status": "Researching pinned harness code and model metadata; no development or final benchmark calls yet"
+}

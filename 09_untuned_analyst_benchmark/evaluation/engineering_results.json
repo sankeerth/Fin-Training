@@ -1,7 +1,7 @@
 {
   "scope": "Synthetic engineering and packaging only; no model/market-performance result",
-  "local_date": "2026-12-12",
-  "unit_test_methods": 9,
+  "local_date": "2026-12-13",
+  "unit_test_methods": 13,
   "unit_test_result": "passed",
   "isolated_generated_files_reproduced": 24,
   "model_calls": 0,
@@ -12,6 +12,16 @@
     "record_response.py": "b30e25821a9fb4a76968d561a4f7963f246bdc4465a637e1c6726f88ac593f2d",
     "test_evaluate.py": "a34e8942a82a41993f8cc578e424ff742f1cef21871fc1f442bdfec79e09a37a",
     "build_starter.py": "8df15aa24b4591d1f50df9ce9172711357526450f04a86be4315aac7080ce5b0",
-    "evaluate.py": "babc37045c8bec1a11ea6af048285fe1128499c267f9e9fc49db27583607c9f1"
-  }
+    "evaluate.py": "553c63089d60765ed0d4754fcb8d58b59648452bee9276b4dfad719dcff8fd34",
+    "prepare_calendar.py": "8a56704a8e794b4f8fdf68b33d9633288f88227169f34104ee7a74c77d957d1d",
+    "test_calendar.py": "9a004db6b4fa0ccf24cde402bd4c83fc762a6fcc58a4b4da7c99847d0372fdb3"
+  },
+  "unit_test_scope": {
+    "original_scorer_packaging": 9,
+    "scheduled_calendar_and_scorer_link": 4
+  },
+  "isolated_generated_files_reproduced_date": "2026-12-12",
+  "calendar_targets_prepared": 45,
+  "calendar_target_prices_collected": 0,
+  "model_calls_note": "No benchmark candidate calls by this evaluation package; separate workstation smoke response exists"
 }

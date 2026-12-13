@@ -13,4 +13,22 @@ Do not collect outcomes until model answers are frozen if a separate collector i
 
 Input chronology is a different audit: match material claims/numbers in the candidate report to admissible source versions and verify no later information. `input_audit_status` can be passed, failed, unverifiable or not_reviewed. Current downloaded history that resembles an old chart does not certify original availability. Original article versions and modern model memory remain limitations.
 
+The evaluator can prepare scheduled targets before model execution without reading prices or outcomes:
+
+```
+python3 evaluation/prepare_calendar.py --as-of 2026-12-13T09:36:03+00:00 --output "/Users/sy/Documents/Fin Training Runs/calendar-20261213/scheduled_targets.json"
+```
+
+Use the actual evaluation timestamp for later work. This bounded 2026–2027 cash-equity schedule was checked against the linked NYSE/ICE and Nasdaq calendars on December 13. It counts sessions after the reference and respects scheduled early closes and DST. Its elapsed-close status does **not** resolve a label: unexpected closures, security events, index print conventions and feed/action checks remain separate. It never edits the outcome template or fetches prices. Keep this evaluator artifact away from the candidate.
+
+For real-run scoring supply `--calendar /absolute/path/scheduled_targets.json` to evaluation/evaluate.py. It checks all opportunity identities, scheduled target dates and maturity at the saved as-of. Scoring without that argument remains available for original synthetic fixtures and explicitly reports `scheduled_target_check=not_checked`; it is not a calendar-qualified real run. If an actual special closure changes a target, qualify a revised calendar/version with evidence before scoring rather than editing a label to match a missing vendor row.
+
+## Feed choice before inspecting performance
+
+For the first bounded collection, **propose Yahoo Finance Close plus explicit split/action checks** as the primary free-route candidate across these ten instruments; qualify access/definitions before accepting it. Map SPX to Yahoo `^GSPC`, and use exact ETF/equity symbols for the other nine. Do not use SPY as an index substitute. The [Yahoo historical table](https://finance.yahoo.com/quote/%5EGSPC/history/) currently describes Close as split-adjusted; [Yahoo's adjustment help](https://help.yahoo.com/kb/SLN28256.html) describes dividend adjustments in Adjusted Close. Therefore do not substitute `Adj Close` or a client's automatic dividend-adjusted default for our price-only target. These definitions were checked December13; no benchmark prices or action histories were fetched by that check. Snapshot actual endpoint fields and verify behavior rather than trusting a column name alone.
+
+A split strictly between reference and target must be neutralized exactly once. A common split factor applied to both endpoints cancels in their ratio, but the candidate's stated reference price still needs compatible units for the absolute0.01 check. A later split can make today's downloaded reference differ from the as-of quoted level even when the economic return agrees. Preserve original quoted/reference units or a documented common basis transformation; never widen tolerance to hide a split. Dividend distributions remain excluded even when their ex-dates occur inside the interval. Other reorganization/delisting events need explicit treatment and may remain unresolved.
+
+If access is unavailable or prices/actions cannot be qualified, record that fact and select a documented alternative **before viewing model forecast performance**, not whichever feed makes a model look better. Existing Dolt/Yahoo-derived records are not independent confirmation of Yahoo. A separately sourced S&P index close (e.g. a qualified official-index/FRED record) may check `^GSPC` identity/values, but does not independently verify the equity/ETF panel or option economics. Retain free access failures; don't purchase or bypass sign-in restrictions for this starter.
+
 The lightweight checker validates the accounting/schema and records declared judgments; it does not fetch bars, build a universal exchange calendar or certify the source manifest. The source-specific execution worker must supply those checks. This bounded assignment covers15 selected cases, not a whole-universe training-data job.
