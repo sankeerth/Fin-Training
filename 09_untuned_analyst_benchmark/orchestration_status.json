@@ -1,7 +1,7 @@
 {
   "updated_utc": "2026-12-14T06:52:04.114606+00:00",
-  "phase": "Corrected OpenCode15 completed and provisionally evaluated",
-  "run_root": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213",
+  "phase": "Daily39 technical qualification and preparation",
+  "run_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
   "constraints": [
     "one model loaded at a time",
     "115 W requested/enforced per GPU",
@@ -11,11 +11,11 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "15 native completions;0 technical stops;7 strict valid contracts; sampled arithmetic agrees but material reasoning/identity/calendar errors and weak forecast coverage. No full analyst/edge claim.",
+  "status": "User authorized all39dailyupdates; no actualdaily modelrun approved yet. Separate synthetic schema/tool qualification inworkstationchat.",
   "active_job": null,
   "final_benchmark_started": true,
-  "next_independent_work": "Scoped execution/evaluation complete; proposals in evaluation report. Other models remain deferred.",
-  "coordinator_decision_needed": null,
+  "next_independent_work": "Finish technical qualification and approve exact dailyfreeze; root evaluates after outputs frozen.",
+  "coordinator_decision_needed": "Native schema mechanism qualification and root daily protocol/approval pending",
   "workstation_context_verification": {
     "verified_utc": "2026-12-13T18:56:29.568178+00:00",
     "model": "thinkingmachines/Inkling-2-Mini",
@@ -47,7 +47,7 @@
     "user_decision": "Keep 256K context with 8-bit KV cache; 128K fallback only if necessary.",
     "receipt_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/context-capacity-verification.json"
   },
-  "scope": "Inkling only; revised supported limits; hardware monitoring; separate dev qualification before15case rerun",
+  "scope": "daily_price_only_updates_v1;39after-closeupdatesSPX/SMH;onlyInkling/OpenCode;1/5sessionforecasts;preservev4baseline",
   "cleanup_receipt": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/inventory/resume-cleanup.json",
   "coordinator_approval_requested": false,
   "smolagents_removal_receipt": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/inventory/smolagents-removal-receipt.json",
@@ -428,5 +428,25 @@
   },
   "evaluation_report": "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/REPORT.md",
   "evaluation_summary": "09_untuned_analyst_benchmark/evaluation/inkling_results_summary.json",
-  "follow_up": "Disabled after completed execution/evaluation; no other models automatically"
+  "follow_up": "Disabled after completed execution/evaluation; no other models automatically",
+  "daily_development_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
+  "daily_updates": {
+    "condition": "daily_price_only_updates_v1",
+    "authorized_updates": 39,
+    "inputs": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/inputs-v3",
+    "protocol": "09_untuned_analyst_benchmark/daily_updates/PROTOCOL.md",
+    "input_audit": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/input_audit_v3.json",
+    "model_generation_started": false,
+    "workstation_chat": "01a26d03-5e3c-7d53-a324-79de8fbb89c0",
+    "needs_human_permission": false,
+    "next_step": "Syntheticnative-schema+toolqualification,freezeverification/rootapproval,then39sequentialupdates"
+  },
+  "daily_schema_assessment": {
+    "dev_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
+    "latest_candidate_inputs": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/inputs-v3",
+    "memory_policy": "Exact original+immediately previous same-origin native raw, stable immediate-condition index, compact unchanged same-origin forecast ledger; root checks.py/calendar_reference.py helpers will be frozen.",
+    "direct_schema": "Unqualified: agent request.body omitted onwire; model-level body forwarded schema but suppressed required tool use and returned dummy values. All traces retained.",
+    "proposed_mechanism": "Explicit finalize_assessment MCP control signal gates a single next native schema-constrained OpenCode response with tool_choice none; no wrapper stripping/financial resampling. Synthetic qualification pending.",
+    "actual39_started": false
+  }
 }

@@ -1,3 +1,7 @@
+# Active override —39 daily follow-ups (December14)
+
+User authorized all39 after-close Inkling/OpenCode updates for SPX andSMH throughDec11, replacing the cancelled8weekly proposal. Follow [the daily protocol](daily_updates/PROTOCOL.md) and response schema. Qualification and newfreezeapproval precede model generation; original15-case outputs stay unchanged. Root prepares packets/eval; existing workstationchat owns runtime. No othermodels/training. The earlier corrected-run plan below remains provenance, not permission to restart it.
+
 # Active execution plan — corrected OpenCode-only Inkling diagnostic
 
 Updated December 13, 2026. The latest user instructions supersede the earlier two-harness comparison, small execution budgets, unconditional continue-on-error and retention of old raw results. RUN_PROTOCOL.md and EVALUATION.md still govern evidence boundaries and scoring except for the explicit technical-repair/deletion changes here.

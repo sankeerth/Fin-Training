@@ -10,6 +10,9 @@ Read [AGENTS.md](../AGENTS.md) and [research charter](research_charter.md). Cont
 
 ## Current state
 
+**December14 active authorization:**39daily after-close Inkling/OpenCode follow-ups throughDec11, replacing the cancelled8weekly idea. [Daily protocol](../09_untuned_analyst_benchmark/daily_updates/PROTOCOL.md). New schema/tool qualification and exactfreezeapproval precede generation; no othermodels/training. Original15-case baseline remains unchanged. Live state: orchestration_status.json.
+
+
 **Latest December13 user override:** corrected OpenCode-only Inkling rerun,256Kcontext, adequate reasoning/output/tool allowances, stop/diagnose/fix technical errors before continuing. Old raw outputs and derived scores are explicitly retired/deleted to save space; keep useful source data/runtime/weights and a small supersession note. No other models. Follow current ORCHESTRATION.md override and hardware monitoring checklist.
 
 **Completed corrected diagnostic:**15/15 native OpenCode responses, no technical stops. Current-only provisional report, raw-output hashes, strict forecast scores and limitations are registered in [the Inkling result summary](../09_untuned_analyst_benchmark/evaluation/inkling_results_summary.json). Seven strict contracts pass; numerical sample114/114 agrees, but substantive calendar/identity/activation/risk errors remain. No full analyst or predictive-edge claim. Follow-up disabled; other models stay deferred.

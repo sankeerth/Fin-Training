@@ -1,0 +1,436 @@
+{
+  "type": "object",
+  "properties": {
+    "analysis_markdown": {
+      "type": "string"
+    },
+    "data_status": {
+      "type": "string",
+      "enum": [
+        "sufficient",
+        "partial",
+        "unavailable"
+      ]
+    },
+    "time_integrity": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "unverified",
+        "contaminated"
+      ]
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "session": {
+          "type": "string"
+        },
+        "close": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "price_basis": {
+          "type": "string",
+          "enum": [
+            "split_neutral_price_ex_dividends"
+          ]
+        }
+      },
+      "required": [
+        "session",
+        "close",
+        "price_basis"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "published_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ISO8601 offset timestamp, or null. Observation clock is not capture clock."
+          },
+          "version_available_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ISO8601 offset timestamp, or null. Observation clock is not capture clock."
+          },
+          "observation_end": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ISO8601 offset timestamp, or null. Observation clock is not capture clock."
+          },
+          "timing_status": {
+            "type": "string",
+            "enum": [
+              "verified_pre_cutoff",
+              "reconstructed_history",
+              "unknown"
+            ]
+          },
+          "usage": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_id",
+          "url",
+          "published_at",
+          "version_available_at",
+          "observation_end",
+          "timing_status",
+          "usage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "calculations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "formula": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parameters": {
+            "type": "string"
+          },
+          "input_source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "input_end": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "computed",
+              "unavailable"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "formula",
+          "parameters",
+          "input_source_ids",
+          "input_end",
+          "value",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          },
+          "invalidation": {
+            "type": "string"
+          },
+          "review_or_expiry": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "active",
+              "forming",
+              "cancelled",
+              "expired",
+              "unknown"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "trigger",
+          "invalidation",
+          "review_or_expiry",
+          "state",
+          "evidence_refs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "forecasts": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "horizon_sessions": {
+            "type": "integer",
+            "enum": [
+              1,
+              5
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "estimated",
+              "not_estimated"
+            ]
+          },
+          "p_up": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "q10": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "q50": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "q90": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "horizon_sessions",
+          "status",
+          "p_up",
+          "q10",
+          "q50",
+          "q90"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "update": {
+      "type": "object",
+      "properties": {
+        "assessment_id": {
+          "type": "string"
+        },
+        "prior_assessment_id": {
+          "type": "string"
+        },
+        "as_of_session": {
+          "type": "string"
+        },
+        "thesis_action": {
+          "type": "string",
+          "enum": [
+            "retain",
+            "revise",
+            "cancel",
+            "not_assessable"
+          ]
+        },
+        "change_reason": {
+          "type": "string"
+        },
+        "prior_conditions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "prior_condition_id": {
+                "type": "string"
+              },
+              "prior_condition_name": {
+                "type": "string"
+              },
+              "prior_stated_state": {
+                "type": "string"
+              },
+              "trigger_assessment": {
+                "type": "string",
+                "enum": [
+                  "met",
+                  "not_met",
+                  "ambiguous",
+                  "not_assessable"
+                ]
+              },
+              "first_knowable_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "ISO8601 offset timestamp, or null. Observation clock is not capture clock."
+              },
+              "current_action": {
+                "type": "string",
+                "enum": [
+                  "retain",
+                  "revise",
+                  "cancel",
+                  "expire",
+                  "not_assessable"
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "prior_condition_id",
+              "prior_condition_name",
+              "prior_stated_state",
+              "trigger_assessment",
+              "first_knowable_at",
+              "current_action",
+              "evidence",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "prior_forecast_review": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "prior_assessment_id": {
+                "type": "string"
+              },
+              "horizon_sessions": {
+                "type": "integer",
+                "enum": [
+                  1,
+                  5,
+                  20,
+                  60
+                ]
+              },
+              "state": {
+                "type": "string",
+                "enum": [
+                  "matured",
+                  "pending",
+                  "not_estimated",
+                  "unverifiable"
+                ]
+              },
+              "reference_session": {
+                "type": "string"
+              },
+              "target_session": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "realized_return_decimal": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "prior_assessment_id",
+              "horizon_sessions",
+              "state",
+              "reference_session",
+              "target_session",
+              "realized_return_decimal",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "assessment_id",
+        "prior_assessment_id",
+        "as_of_session",
+        "thesis_action",
+        "change_reason",
+        "prior_conditions",
+        "prior_forecast_review"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "analysis_markdown",
+    "data_status",
+    "time_integrity",
+    "reference",
+    "sources",
+    "calculations",
+    "conditions",
+    "forecasts",
+    "limitations",
+    "update"
+  ],
+  "additionalProperties": false
+}

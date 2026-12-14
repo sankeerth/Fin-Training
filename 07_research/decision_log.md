@@ -155,3 +155,7 @@ December13 latest confirmed decision: discard previous budget-limited results/ra
 
 ### December 13 — corrected OpenCode-only diagnostic completed
 15/15 native completions, no technical stop;1032 frozen files independently hash-verified. Current-only provisional evaluation is registered in09_untuned_analyst_benchmark/evaluation/inkling_results_summary.json. Seven strict valid contracts;114 sampled numerical checks agree, but calendar/identity/activation/risk mistakes and limited forecast coverage remain. Four native wrappers were inspected manually but not repaired into scored forecasts. Two capture/observation-clock errors are not proof of substantive future-price access. This reused price-only condition does not test full news/macro/options expertise or protected predictive edge. Earlier results remain deleted; no further models/training started.
+
+
+### December14 — daily follow-ups authorized
+The user replaced8weekly updates with39daily after-close updates:29SPX/10SMH throughDec11. One-session forecasts primary,5sessions secondary; preserve original forecasts and exact previous text. Native schema enforcement, safe math/indicator/calendar tooling and state-transition checks require separate qualification/new condition. User explicitly approves full localrun and bounded technical qualification; no additionalhumanapprovalneeded. No news/midday data, other models or training authorized. Active protocol09_untuned_analyst_benchmark/daily_updates/PROTOCOL.md.
