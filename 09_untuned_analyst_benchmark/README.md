@@ -2,7 +2,7 @@
 
 Prepared December12,2026. Goal: give an **untouched open-weight model**15 historical research questions and measure whether it can produce useful, grounded market analysis before any financial post-training. This is a separate top-level folder and runs without imports from the larger training project. No benchmark candidate answers or outcomes have been collected/scored at the preparation checkpoint; a later workstation startup smoke response is recorded separately below.
 
-December13 execution update: the [harness-first orchestration plan](ORCHESTRATION.md) records the requested Inkling development comparison and sequential four-model FP8 queue. Inkling has passed a workstation smoke response; this is not a completed analyst benchmark. Live setup state is recorded separately in workstation_readiness.json and orchestration_status.json. The starter now also has 15 engineering tests: eleven scorer/packaging/nested-chronology tests and four calendar-control tests. Actual model runs and labels stay outside this repository.
+December 13 execution update: the corrected **OpenCode-only Inkling** development diagnostic has passed realistic report/tool qualification and is running under the [active orchestration plan](ORCHESTRATION.md). Other models are deferred. Previous budget-limited raw results/scores were retired and deleted at the user’s request. Live state is in orchestration_status.json. The evaluator has 16 synthetic engineering tests: twelve scorer/packaging/chronology/coherence checks and four calendar checks. Actual run outputs and market-source labels remain outside this repository; no capability result is established by startup or qualification.
 
 ## Start here
 
