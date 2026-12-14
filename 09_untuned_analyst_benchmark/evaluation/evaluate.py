@@ -134,6 +134,12 @@ def evaluate(cases,attempts,outcomes,calendar=None):
             hs[h]=x
         if set(hs)!=set(HORIZONS):raise ValueError('Evaluator must retain all horizons')
         row=dict(case_id=cid,response_status=status,input_audit_status=o['input_audit_status'],raw_output_sha256=hashlib.sha256(attempt['raw_output'].encode()).hexdigest() if attempt and type(attempt.get('raw_output')) is str else None,horizons=[])
+        # A necessary consistency check; keep marginal losses and denominators unchanged.
+        row['forecast_coherence_issues']=[]
+        if p:
+            for h,f in p['forecasts_by_horizon'].items():
+                if f['status']=='estimated' and ((f['p_up']<.5 and f['q50']>0) or (f['p_up']>.5 and f['q50']<0)):
+                    row['forecast_coherence_issues'].append(dict(horizon_sessions=h,issue='p_up conflicts with median sign',p_up=f['p_up'],q50=f['q50']))
         for h,x in hs.items():
             state=x['status']
             if state not in ('not_collected','pending','matured_unresolved','unresolvable','resolved'):raise ValueError('Invalid outcome state')

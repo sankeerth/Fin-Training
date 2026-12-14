@@ -59,6 +59,21 @@ class StarterControls(unittest.TestCase):
         for f in p['forecasts']:f.update(status='not_estimated',p_up=None,q10=None,q50=None,q90=None)
         self.resolve();self.assertEqual(evaluate(self.cases,[self.attempt(output=p)],self.labels)['forecast_metrics']['20']['fallback_count'],1)
 
+    def test_probability_median_inconsistency_flag_preserves_losses(self):
+        self.resolve()
+        for probability,median in ((.4,.02),(.6,-.02)):
+            p=copy.deepcopy(self.output)
+            p['forecasts'][1].update(p_up=probability,q50=median)
+            r=evaluate(self.cases,[self.attempt(output=p)],self.labels)
+            self.assertEqual(len(r['results'][0]['forecast_coherence_issues']),1)
+            self.assertEqual(r['forecast_metrics']['20']['valid_forecasts'],1)
+            self.assertAlmostEqual(r['forecast_metrics']['20']['standalone_valid_only_brier'],(probability-1)**2)
+        for probability,median in ((.6,.02),(.4,-.02),(.5,.02),(.6,0)):
+            p=copy.deepcopy(self.output)
+            p['forecasts'][1].update(p_up=probability,q50=median)
+            r=evaluate(self.cases,[self.attempt(output=p)],self.labels)
+            self.assertEqual(r['results'][0]['forecast_coherence_issues'],[])
+
     def test_time_contamination_and_unknown_version(self):
         p=copy.deepcopy(self.output);p['sources']=[dict(source_id='fixture',url='https://example.test',published_at=None,version_available_at=self.cases[0]['cutoff_exclusive'],observation_end=None,timing_status='unknown',usage='fixture')]
         self.assertEqual(parse_attempt(self.attempt(output=p),self.cases[0])[1],'post_cutoff_source')

@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-14T04:49:01.552842+00:00",
-  "phase": "OpenCode-only development diagnostic v4 preparation/qualification",
+  "updated_utc": "2026-12-14T05:07:28.777241+00:00",
+  "phase": "Approved v4 OpenCode15 development diagnostic running",
   "run_root": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213",
   "constraints": [
     "one model loaded at a time",
@@ -11,10 +11,15 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "Explicit human authorization relayed by coordinator; oldresult cleanup complete bothhosts; fullbatch NOT started; reuse15cases development diagnostic, not sealed test",
-  "active_job": null,
+  "status": "Launched unchanged frozen v4 after coordinator approval; starting B13 position1 with5s hardware telemetry. Only Inkling loaded; no hardware configuration changes.",
+  "active_job": {
+    "kind": "OpenCode15 approved development diagnostic",
+    "remote_pid": 52903,
+    "run_root": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/runs-v4",
+    "log": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/run-v4.log"
+  },
   "final_benchmark_started": true,
-  "next_independent_work": "Report results and disable follow-up. No more model calls or other-model setup automatically.",
+  "next_independent_work": "Supervise real run, hardware alerts and technical stop; preserve/freeze/copy outputs for coordinator scoring",
   "coordinator_decision_needed": null,
   "workstation_context_verification": {
     "verified_utc": "2026-12-13T18:56:29.568178+00:00",
@@ -77,7 +82,8 @@
       "calculator",
       "price_at",
       "price_history",
-      "price_stats"
+      "price_stats",
+      "price_lookback"
     ],
     "retry_policy": "Technical failure stops batch; repairs require new version and retained current-run failures. Financially wrong or malformed completed answers are results, not repair targets.",
     "concurrency": 1,
@@ -85,5 +91,33 @@
     "tokenize_endpoint": "/v1/tokenize"
   },
   "superseded_prior_runs": "Previous budget-limited results retired/deleted at user request; not a financial-capability verdict. No previous scores retained in current status.",
-  "other_models": "Deferred; only Inkling loaded"
+  "other_models": "Deferred; only Inkling loaded",
+  "qualification_receipt": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/qualification/synthetic-price-tool-cycle/qualification.json",
+  "safeguards_receipt": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/safeguards.json",
+  "freeze": {
+    "local_receipt": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/freeze_receipt.json",
+    "remote_receipt": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/freeze_receipt.json",
+    "sha256": "c01b56683454397eb6a1c4076caa089b07f0e578e0ebbb785a3211979b26bead",
+    "model_manifest_path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/model-manifest.json",
+    "model_manifest_sha256": "d8e6815b137489f0918defa85a4622c792ec8669e68a9a34756b10760316e9e8",
+    "limits_path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/limits.json",
+    "limits_sha256": "900d3a41bd1d57484e375cf0be1027250facee2dabcb4095c334f6adf1fdb18c",
+    "qualification": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/qualification/synthetic-analyst-450rows/qualification.json",
+    "safeguards": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/safeguards.json",
+    "preflight_remote": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/preflight-v4/preflight_summary.json",
+    "approval_remote": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/coordinator_approval.json",
+    "launch_script": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/launch-approved.sh",
+    "preflight_local": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/preflight-v4/preflight_summary.json",
+    "preflight_sha256": "ffc18b7d714e1f3c8321d8d0c0acddec64dbf33ff804c92674a841e607a97e79",
+    "all15_preflight_fit": true,
+    "preflight_model_calls": 0,
+    "preflight_input_range": [
+      14654,
+      25460
+    ]
+  },
+  "coordinator_approval": {
+    "path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/coordinator_approval.json",
+    "sha256": "7eae5d5c1269b03a4ec553986ba88be1d3fabc9bf2ec906d0a2cd14b30f24de4"
+  }
 }

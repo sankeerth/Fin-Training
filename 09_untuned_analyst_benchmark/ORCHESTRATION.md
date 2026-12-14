@@ -4,9 +4,9 @@ Updated December 13, 2026. The latest user instructions supersede the earlier tw
 
 ## Goal and current authorization
 
-Run the15 financial-analysis questions on **untouched Inkling2Mini through OpenCode only**, obtaining enough completed analysis to evaluate the model and harness. Bad financial performance is an acceptable finding. Other models and new harness exploration remain deferred; only Inkling may occupy VRAM. No training, stress tests, paid services, brokerage or bulk acquisition.
+Run the 15 financial-analysis questions on **untouched Inkling 2 Mini through OpenCode only**, obtaining enough completed analysis to evaluate the model and harness. Bad financial performance is an acceptable finding. Other models and new harness exploration remain deferred; only Inkling may occupy VRAM. No training, stress tests, paid services, brokerage or bulk acquisition.
 
-The previous raw run outputs and derived scores/reviews are retired and deleted at the user's explicit request. They are not a verdict on the model's capabilities. The restrictive8Kreasoning/output,12calculator and200Kcumulative-input budgets obstructed the intended test. Keep only a small supersession/configuration/removal note and reusable assets. Historical Git commits are not rewritten to erase small previously committed summaries.
+The previous raw run outputs and derived scores/reviews are retired and deleted at the user's explicit request. They are not a verdict on the model's capabilities. The restrictive8K reasoning/output,12 calculator and200K cumulative-input budgets obstructed the intended test. Keep only a small supersession/configuration/removal note and reusable assets. Historical Git commits are not rewritten to erase small previously committed summaries.
 
 ## Ownership and assets
 
@@ -20,15 +20,15 @@ The previous raw run outputs and derived scores/reviews are retired and deleted 
 ## Qualify execution before the full batch
 
 1. Verify exact existing model revision, native template, reasoning handling, serving engine, weight/KV precision, device allocation and API settings. No silent model/precision substitution.
-2. Keep **262144-token context**, with input+reasoning+tool history+output fitting the actual request.128Kfallback only for a documented runtime/fit issue. Capacity does not mean every prompt must fill it.
-3. Verify publisher/runtime support and the effective wire request for a generous reasoning-inclusive generation allowance;64K/request is being qualified, not yet a successful test or an asserted native maximum. Do not silently retain the old8Kallowance. Inspect OpenCode output metadata, provider token fields, step/finalizer behavior and reasoning passed between calls.
+2. Keep **262144-token context**, with input+reasoning+tool history+output fitting the actual request.128K fallback only for a documented runtime/fit issue. Capacity does not mean every prompt must fill it.
+3. Verify publisher/runtime support and the effective wire request for a generous reasoning-inclusive generation allowance;64K per request is being qualified, not yet a successful test or an asserted native maximum. Do not silently retain the old 8K allowance. Inspect OpenCode output metadata, provider token fields, step/finalizer behavior and reasoning passed between calls.
 4. Set and record adequate total-generation, tool-action, cumulative-input and time allowances from supported behavior and successful development completion. Watchdogs should catch genuine runaway loops without prematurely forcing normal reasoning to end. All configured ceilings and their rationale must be visible in the actual run manifest; do not describe them as hardware limits.
 5. On separate development tasks, demonstrate complete structured final output, successful actual tools and correct error accounting. Include a realistic history-sized input, not only a trivial greeting. No final-case outcomes or blogger conclusions in qualification. Deterministic date-indexed history/return/extrema tools may be added if small and declared; no large framework rewrite.
-6. Register the configuration/tool/code hashes and actual successful completion receipts before the15-case batch. Machine-readable coordinator verification does not require another human permission request.
+6. Register the configuration/tool/code hashes and actual successful completion receipts before the 15-case batch. Machine-readable coordinator verification does not require another human permission request.
 
 ## Stop, diagnose and repair technical failures
 
-Stop the batch at a safe boundary on transport/runtime/parser/budget/timeout/loop failures or critical hardware conditions. Save enough current-attempt diagnostics to identify the cause. Do not continue through15known-broken cases. Diagnose the limiting layer, correct it, verify on development tasks, then resume/restart with a declared configuration/version and a repair note. The user explicitly authorizes these technical fixes and reruns.
+Stop the batch at a safe boundary on transport/runtime/parser/budget/timeout/loop failures or critical hardware conditions. Save enough current-attempt diagnostics to identify the cause. Do not continue through15 known-broken cases. Diagnose the limiting layer, correct it, verify on development tasks, then resume/restart with a declared configuration/version and a repair note. The user explicitly authorizes these technical fixes and reruns.
 
 Do not confuse completed financial mistakes with setup failures. Unsupported prices, invented evidence, incoherent forecasts and bad conclusions must be scored, not tuned away. If malformed output occurs, first distinguish an adapter/extraction problem from the model's native malformed answer. A confirmed model failure remains a result; do not repeatedly regenerate until it looks correct. Report which cases/configurations were retried for technical reasons and do not silently choose the best answer.
 
@@ -36,19 +36,19 @@ These public cases and some outcomes have now been exposed to the coordinator. R
 
 ## Evidence and evaluation boundary
 
-The present supplied-evidence condition contains only bounded daily price history, source/clock qualifications and generic SMA20/50/200/WilderRSI14. The original15packets cover251–483sessions through each case's reference date. Independent Decimal checks previously verified their feature arithmetic; this is input engineering, not financial skill.
+The present supplied-evidence condition contains only bounded daily price history, source/clock qualifications and generic SMA20/50/200/WilderRSI14. The original 15 packets cover 251–483 sessions through each case's reference date. Independent Decimal checks previously verified their feature arithmetic; this is input engineering, not financial skill.
 
 It lacks news, issuer earnings/filings, macro releases, breadth, valuation, relative benchmark panels and historical option quotes. A successful price-analysis run cannot establish full blogger-style news/macro/options expertise. Original exact-version availability and corporate-action completeness are unresolved; treat inputs as current reconstructed history, not certified then-known bytes. Model memory can also contain later knowledge.
 
 Candidate gets prepared messages, date-bounded supplied packets and the declared tools only. Fresh context per case; no evaluator files, blogger conclusions, future prices, other cases' answers or full repository access. A raw endpoint cannot independently fetch news. A new retrieval/evidence condition must be separately qualified rather than silently added.
 
-Freeze current outputs before scoring. Account for all15opportunities, failed/invalid/abstained forecasts, native finish reasons, repair attempts and pending horizons. Review supported analysis separately from5/20/60-session price-return forecasts (20primary), and both separately from trading economics. No options/trading P&L is measured by this starter. Use EVALUATION.md and the evaluator-owned target calendar/source manifest; do not rescale missing environment capabilities into a high overall analyst score.
+Freeze current outputs before scoring. Account for all 15 opportunities, failed/invalid/abstained forecasts, native finish reasons, repair attempts and pending horizons. Review supported analysis separately from5/20/60-session price-return forecasts (20 primary), and both separately from trading economics. No options/trading P&L is measured by this starter. Use EVALUATION.md and the evaluator-owned target calendar/source manifest; do not rescale missing environment capabilities into a high overall analyst score.
 
 ## Hardware and monitoring
 
-Keep the existing dual RTX PRO4000Blackwell24GB setup, requested/enforced115W limits, ECC and loopback API. Inkling uses publisher mixed NVFP4/MXFP8 weights and MXFP8KV; that is not an all-FP8 weight checkpoint. The separate6000machine is not assumed available. No automatic fan, driver, power or networking changes.
+Keep the existing dual RTX PRO 4000 Blackwell 24GB setup, requested/enforced 115W limits, ECC and loopback API. Inkling uses publisher mixed NVFP4/MXFP8 weights and MXFP8 KV; that is not an all-FP8 weight checkpoint. The separate 6000 machine is not assumed available. No automatic fan, driver, power or networking changes.
 
-Follow [the saved hardware-monitoring checklist](RUN_PROTOCOL.md#hardware-monitoring-checklist--confirmed-december-13-user-instruction): run-order positions1/4/7/10/15,5-second samples, both GPUs plus CPU/RAM/swap, before/after available ECC/AER counters and bounded Xid/error evidence. Record concrete alerts/stop conditions before execution. Preserve logs with current results, keep them away from the candidate and do not call this dedicated CPU/RAM stress testing.
+Follow [the saved hardware-monitoring checklist](RUN_PROTOCOL.md#hardware-monitoring-checklist--confirmed-december-13-user-instruction): run-order positions 1/4/7/10/15, 5-second samples, both GPUs plus CPU/RAM/swap, before/after available ECC/AER counters and bounded Xid/error evidence. Record concrete alerts/stop conditions before execution. Preserve logs with current results, keep them away from the candidate and do not call this dedicated CPU/RAM stress testing.
 
 ## Coordination and completion
 
