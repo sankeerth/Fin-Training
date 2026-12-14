@@ -66,3 +66,23 @@ Method reference: the author-hosted [Forecasting: Principles and Practice, distr
 ## Superseded first execution — not a model-quality verdict
 
 The user retired and authorized deletion of the previous two-harness raw results and derivative reviews/scores. Restrictive8Kgeneration,12calculator-action and200Kcumulative-input budgets prevented a useful capability test. Keep this small configuration note, not their earlier performance tables or financial conclusions. The corrected active condition is OpenCode-only with adequate verified budgets, technical-error stop/diagnose/fix handling and256Kcontext. Read ORCHESTRATION.md. Reused public cases remain development diagnostics because their outcomes have been exposed to the coordinator; no fresh-validation claim.
+
+## Corrected OpenCode-only execution — December13 result
+
+All15 untouched Inkling2Mini cases completed with native stop, no technical reruns or watchdog exhaustion. The coordinator independently verified all1032 frozen output files. Across123requests/313toolactions, the model generated461,548tokens and processed5,344,365cumulative inputtokens in~98.6minutes. Largest single output19,067tokens; largest input95,421tokens. Five required telemetry windows retained115W/ECC and reported no hardware errors/thermal throttling (GPU peaks69.18/72.14°C). These observations do not certify general hardware integrity.
+
+Seven of15 responses meet the unchanged strict contract. Four native final messages contain extra prose/fences; one uses invalid condition states; one a null source URL; two confuse capture and observation clocks. Those two clock-field errors do not establish future-price access. Manual inspection of embedded objects did not repair official scored responses. All15 analyses remain accounted for.
+
+A fixed numerical sample independently reproduced114 reference/indicator/backward-return claims within rounding tolerance; three structured indicator fields were null. Most indicators were supplied, so agreement is not independent indicator implementation. Material prose errors remain: SMH misidentified as SPDR rather than VanEck; untriggered breakdowns marked active; early-close sessions denied/mishandled, distorting volume comparisons; wrong horizon/calendar labels; incorrect short-risk wording; a drawdown with reversed high/low time order. Some summaries and explicit conditional scenarios are useful, and absent news/options evidence is generally acknowledged.
+
+| Horizon | Matured | Valid forecasts | Pending | Valid-only Brier | Model+0.5fallback Brier |
+|---|---:|---:|---:|---:|---:|
+|5sessions|15|5|0|0.2140|0.2380|
+|20sessions(primary)|6|1|9|0.2025|0.2421|
+|60sessions|1|0|14|unavailable|0.2500|
+
+Fixed0.5 reference=0.25. Five valid5-session forecasts have median absolute error20.40percentage points and80%interval coverage1/5 with mean width20.86percentage points. The sole valid20-session estimate has median error5.19points and misses its interval. These weak-coverage, overlapping convenience observations do not establish skill or calibration. No strong numerical/cheap-text baseline or trading economics were tested. Four cases abstain on every horizon; in inspection only,32of45 horizon entries contain estimates, but strict ingestion excludes many.
+
+Overall analyst competence remains not assessable: price-only evidence, no issuer/news/macro/breadth/options integration. Reused cases and outcome-exposed coordinator preclude protected validation. Exact original availability remains unverified; no clean input-audited forecasts. Future work should separate structured-output delivery, calendar/identity/state/calculation tools, protected evidence integration, and matched forecast baselines before selecting targeted SFT. No other model or training run was started. The scoped follow-up is disabled.
+
+[Machine-readable current summary and artifact hashes](evaluation/inkling_results_summary.json). Full provisional report: `/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/REPORT.md`. Raw runs stay external; earlier discarded results remain deleted.
