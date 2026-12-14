@@ -9,7 +9,7 @@ Read [PROTOCOL.md](PROTOCOL.md) for the frozen population, memory policy, schema
 - `checks.py`: strict JSON/identity/forecast checks plus exact immutable memory construction and prior-condition/review checks. Does not repair official answers.
 - `calendar_reference.py`: bounded2026–2027 scheduled-session calendar; no prices/outcomes. Unexpected closures remain unaudited.
 - `evaluate.py`: separate evaluator-owned labels/reference preparation before outputs, and frozen-output scoring afterward.
-- `test_checks.py`:11small synthetic engineering checks, not market/model-performance observations.
+- `test_checks.py`:12small synthetic engineering checks, not market/model-performance observations.
 
 Current external inputs: `/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/inputs-v3/`. All39prefix boundaries and156 independent float-versus-Decimal indicator checks agree. Current input audit: `/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/input_audit_v3.json`.
 

@@ -12,6 +12,9 @@ class DailyChecks(unittest.TestCase):
  def check(self,d):return validate_response(json.dumps(d),self.req,self.packet,self.mem,schema())
  def test_valid_and_unchanged_prior_raw(self):
   self.check(self.answer);self.assertEqual(self.mem['quoted_assessments'][0]['raw_output'],json.dumps({'conditions':[{'name':'above105','state':'forming','trigger':'close>105','invalidation':'close<95','review_or_expiry':'daily'}],'forecasts':[{'horizon_sessions':1,'status':'estimated','p_up':.5,'q10':-.1,'q50':0,'q90':.1}]}))
+ def test_missing_prior_output_not_fabricated(self):
+  m=memory(self.req,{'B06':{'reference_session':'2026-11-02','raw_output':None}})
+  self.assertIsNone(m['quoted_assessments'][0]['raw_output']);self.assertEqual(m['forecast_ledger'],[]);self.assertFalse(m['history_receipts'][0]['parsed_for_memory_only'])
  def test_wrapper_and_duplicate_keys_rejected(self):
   with self.assertRaises(ValueError):validate_response('Here '+json.dumps(self.answer),self.req,self.packet,self.mem,schema())
   with self.assertRaises(ValueError):loads('{"x":1,"x":2}')

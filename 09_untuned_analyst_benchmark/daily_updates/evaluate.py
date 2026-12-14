@@ -66,7 +66,7 @@ def score(inputs,run,evaluator,output,original_runs=Path('/Users/sy/AI Workstati
     try:
      validate_response(a['raw_output'],r,packet,mem,schema());review='passed_executable_contract_not_truth_certification'
     except (ValueError,TypeError,KeyError,OverflowError,FileNotFoundError)as e:review=str(e)
-  elif a:admission='execution_'+str(a['execution_status'])+'_'+str(a['finish_reason'])
+  elif a:admission=('history_boundary_failure: '+memory_status) if a['execution_status']=='completed' and a['finish_reason']=='stop' else 'execution_'+str(a['execution_status'])+'_'+str(a['finish_reason'])
   result={'assessment_id':r['case_id'],'origin_case_id':r['origin_case_id'],'forecast_admission':admission,'history_boundary':memory_status,'update_review_contract':review,'raw_sha256':hashlib.sha256(a['raw_output'].encode()).hexdigest() if a and type(a.get('raw_output'))is str else None,'horizons':[]}
   for label in [x for x in ev['opportunities'] if x['assessment_id']==r['case_id']]:
    h=label['horizon_sessions'];row={'assessment_id':r['case_id'],'horizon_sessions':h,'state':label['state']}

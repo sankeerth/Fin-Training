@@ -38,6 +38,7 @@ def inspect_prior(raw):
  return d if type(d)is dict else None
 
 def history_record(assessment_id,reference_session,raw):
+ if type(raw)is not str:return {'assessment_id':assessment_id,'reference_session':reference_session,'raw_sha256':None,'parsed_for_memory_only':False,'conditions':[],'forecasts':[]}
  d=inspect_prior(raw);conditions=[];forecasts=[]
  if d:
   for i,c in enumerate(d.get('conditions',[]) if type(d.get('conditions'))is list else []):
