@@ -16,3 +16,9 @@ Current external inputs: `/Users/sy/Documents/Fin Training Runs/daily-updates-20
 Evaluator-owned labels/reference stay under `/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/evaluator-only/`, never accessible to the candidate. At the fixedDec11evaluationclock,37next-session and29five-session targets have matured;12futuretargets stay pending. No model outputs exist yet from preparing these files. See shared orchestration_status.json for actual qualification/launch state.
 
 Execution belongs to the existing workstationchat; root verifies its newfreeze before authorizing39. Original/latest exact prior text and an unchanged forecastledger are supplied; no reviewerfeedback or cross-originhistory. Everyrawanswer/failure and39hardwarewindows saved outside source repo. Wrong complete predictions remain results. Technical failures stop the batch for a versionedrepair.
+
+
+Technical launch checkpoint: staged native schema mechanism qualified on450synthetic rows (4requests,12tools,22,263generatedtokens), with a prior-forecast-review semantic error preserved rather than resampled.77dependencyhashes verified;39token-only contextfits plus conservative history envelope passed. Exact coordinator approval issued for39; actualPID/progress are in shared orchestration_status.json. This is not a39case completion or financial-quality result.
+
+
+Launch confirmed: external PID81690, remote `/home/sankeerth/ai-research-harness/inkling-daily-v1/runs39-v1`. First updateB06-U20261102 is executing; all39remain to be evaluated after output freeze. Automatic progress/hardware collection and scoped five-minute coordinator follow-up are active. Only Inkling/OpenCode. Live counters in shared status may advance beyond the committed ZIP checkpoint.

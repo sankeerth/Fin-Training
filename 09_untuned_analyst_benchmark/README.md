@@ -2,6 +2,8 @@
 
 Prepared December12,2026. Goal: give an **untouched open-weight model**15 historical research questions and measure whether it can produce useful, grounded market analysis before any financial post-training. This is a separate top-level folder and runs without imports from the larger training project. No benchmark candidate answers or outcomes have been collected/scored at the preparation checkpoint; a later workstation startup smoke response is recorded separately below.
 
+December14: the authorized [39 daily follow-up assessments](daily_updates/README.md) are running on the existing Inkling/OpenCode configuration after staged schema/tool qualification. One-session forecasts are primary,5sessions secondary. Original15-case results below remain unchanged; daily results are not yet available.
+
 December 13 execution update: the corrected **OpenCode-only Inkling** development diagnostic completed15/15 native responses without a technical stop. Seven meet the strict response contract; sampled arithmetic114/114 agrees, but material calendar/identity/activation/risk errors and weak forecast coverage prevent an analyst-skill or trading-edge claim. Read [the current result summary](evaluation/inkling_results_summary.json) for external report/artifact paths and hashes. Other models remain deferred. Earlier budget-limited results stay deleted. The16 synthetic engineering checks are separate from model performance.
 
 ## Start here

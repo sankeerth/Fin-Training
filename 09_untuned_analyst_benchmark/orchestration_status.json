@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-14T06:52:04.114606+00:00",
-  "phase": "Daily39 technical qualification and preparation",
+  "updated_utc": "2026-12-14T09:47:05.949065+00:00",
+  "phase": "Approved daily39 external run active",
   "run_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
   "constraints": [
     "one model loaded at a time",
@@ -11,11 +11,16 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "User authorized all39dailyupdates; no actualdaily modelrun approved yet. Separate synthetic schema/tool qualification inworkstationchat.",
-  "active_job": null,
-  "final_benchmark_started": true,
-  "next_independent_work": "Finish technical qualification and approve exact dailyfreeze; root evaluates after outputs frozen.",
-  "coordinator_decision_needed": "Native schema mechanism qualification and root daily protocol/approval pending",
+  "status": "Daily39 launched once after exactapproval. OnlyexistingInkling/OpenCode, allcases5s hardware, stagednativefinalization and safe-stop guards active. Compact sidecar updates progress without GPT calls; coordinator followup covers this39 only.",
+  "active_job": {
+    "kind": "Approved39dailyaftercloseupdates",
+    "remote_pid": 81690,
+    "run_root": "/home/sankeerth/ai-research-harness/inkling-daily-v1/runs39-v1",
+    "log": "/home/sankeerth/ai-research-harness/inkling-daily-v1/run39-v1.log"
+  },
+  "final_benchmark_started": false,
+  "next_independent_work": "Supervise current39 only with compact existing progress/alerts. On completion freeze/copy/hashverify and coordinator evaluation handoff; on failure stop/versionrepair, neverfinancialresample.",
+  "coordinator_decision_needed": null,
   "workstation_context_verification": {
     "verified_utc": "2026-12-13T18:56:29.568178+00:00",
     "model": "thinkingmachines/Inkling-2-Mini",
@@ -116,91 +121,41 @@
     "sha256": "7eae5d5c1269b03a4ec553986ba88be1d3fabc9bf2ec906d0a2cd14b30f24de4"
   },
   "current_run_progress": {
-    "utc": "2026-12-14T06:52:47.540680+00:00",
-    "completed": 15,
-    "results": [
-      {
-        "case_id": "B01",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B02",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B03",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B04",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B05",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B06",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B07",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B08",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B09",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B10",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B11",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B12",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B13",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B14",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      },
-      {
-        "case_id": "B15",
-        "execution_status": "completed",
-        "finish_reason": "stop"
-      }
-    ],
-    "stopped": null,
-    "outputs_frozen": true,
-    "runner_alive": false,
-    "active_or_last_case": null,
-    "alerts": [],
-    "freeze_verification": "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/freeze_verification.json"
+    "utc": "2026-12-14T09:47:05.949065+00:00",
+    "condition": "daily_price_only_updates_v1",
+    "runner_pid": 81690,
+    "runner_alive": true,
+    "completed": 0,
+    "active_or_last_case": "B06-U20261102",
+    "position": 1,
+    "final_schema_completed": 0,
+    "structural_valid_completed": 0,
+    "prompt_tokens_completed": 0,
+    "generated_tokens_completed": 0,
+    "stop_reason": null,
+    "outputs_frozen": false,
+    "output_complete": null,
+    "hardware_alerts": [],
+    "active_forwarded_calls": 10,
+    "hardware": {
+      "utc": "2026-12-14T09:47:02.813145+00:00",
+      "gpu_c": [
+        "65.91 C",
+        "68.93 C"
+      ],
+      "requested_w": [
+        "115.00",
+        "115.00"
+      ],
+      "enforced_w": [
+        "115.00",
+        "115.00"
+      ],
+      "ecc": [
+        "Enabled",
+        "Enabled"
+      ]
+    }
   },
   "timing_provenance": {
     "path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/timing-observations/provenance.json",
@@ -436,17 +391,130 @@
     "inputs": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/inputs-v3",
     "protocol": "09_untuned_analyst_benchmark/daily_updates/PROTOCOL.md",
     "input_audit": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/input_audit_v3.json",
-    "model_generation_started": false,
+    "model_generation_started": true,
     "workstation_chat": "01a26d03-5e3c-7d53-a324-79de8fbb89c0",
     "needs_human_permission": false,
-    "next_step": "Syntheticnative-schema+toolqualification,freezeverification/rootapproval,then39sequentialupdates"
+    "next_step": "Monitor existing PID81690; freeze all39 outputs, then evaluate. No duplicate launch.",
+    "freeze_sha256": "927ded23f2b3501026b29073eb63d381f9591fc60ec7af0b22cd377a8ec54c98",
+    "approval_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/coordinator_approval.json",
+    "approval_sha256": "1cb59fe1c0736c8740bb99dc0203a049fa0195732b117a81ca47b095b89677d3",
+    "technical_qualification": "Realistic450rows:4modelrequests/12tools/22263generated;nativefinalstop/exactlyoneschemafinal. Prior-reviewsemanticerrorretained;notresampled.",
+    "preflight": "39of39fit,0generation;conservative65.5Kprior envelopefits256K with64Koutput+5Ktoolmargin",
+    "root_independent_checks": {
+      "frozen_files": 77,
+      "feature_checks": 156,
+      "tool_checks": 356,
+      "synthetic_tests": 12
+    },
+    "launch_requested": true
   },
   "daily_schema_assessment": {
     "dev_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
     "latest_candidate_inputs": "/Users/sy/Documents/Fin Training Runs/daily-updates-20261214/inputs-v3",
     "memory_policy": "Exact original+immediately previous same-origin native raw, stable immediate-condition index, compact unchanged same-origin forecast ledger; root checks.py/calendar_reference.py helpers will be frozen.",
     "direct_schema": "Unqualified: agent request.body omitted onwire; model-level body forwarded schema but suppressed required tool use and returned dummy values. All traces retained.",
-    "proposed_mechanism": "Explicit finalize_assessment MCP control signal gates a single next native schema-constrained OpenCode response with tool_choice none; no wrapper stripping/financial resampling. Synthetic qualification pending.",
-    "actual39_started": false
+    "proposed_mechanism": "Small smoke validated:explicit finalize_assessment control tool; nextnativeOpenCode request normalized with exact response_formatJSONschema/tool_choice none; onefinalcall no resampling",
+    "actual39_started": false,
+    "small_smoke_remote": "/home/sankeerth/ai-research-harness/inkling-daily-v1/qualification/schema-tool-smoke/qualification.json",
+    "technical_receipt": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/technical-qualification-assessment.json",
+    "realistic_receipt": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/qualification/synthetic-daily-450/qualification.json",
+    "native_mechanism_qualified": true,
+    "synthetic_semantic_error": "Forecast review omitted/duplicate/extra"
+  },
+  "daily_freeze_handoff": {
+    "local_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
+    "remote_root": "/home/sankeerth/ai-research-harness/inkling-daily-v1",
+    "freeze_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/freeze_receipt.json",
+    "freeze_sha256": "927ded23f2b3501026b29073eb63d381f9591fc60ec7af0b22cd377a8ec54c98",
+    "frozen_files": 77,
+    "model_manifest_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/model-manifest.json",
+    "model_manifest_sha256": "2ed61e283468b83f0600074d99f0cd8c6908dff1bdacae23ff52324761002fc4",
+    "limits_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/limits.json",
+    "limits_sha256": "bb3e6d7261a685c0ae1ce6e597fae8ee5cb87d57654c706bb427ab5e61f2bb60",
+    "schema_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/response.schema.json",
+    "schema_sha256": "eee49e12fd9f2b3a9bcab74165185af8a42a3070b63fd7523d82db284447c1ac",
+    "packet_manifest_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/inputs-v3/input_manifest.json",
+    "packet_manifest_sha256": "4c81976904817cca88ab0eefbad30deff842a79300bd40365751eabae2852940",
+    "requests_sha256": "8a1fd56243bd45c5e2cd471abbf9928b24b1e9b3fdcce99ed42d1cf18cc56727",
+    "preflight_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/preflight39-v1/preflight_summary.json",
+    "preflight_sha256": "4b33b3d9f02fecab98111cb87f884a1c3fcc65c55b606411e4dfae1e9bf3cb30",
+    "context_envelope_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/context-envelope.json",
+    "context_envelope_sha256": "fa095bca8c303053e6a42bf9b6ccf193f909dd79c3f181b5f1d37f4787b8390c",
+    "technical_qualification_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/technical-qualification-assessment.json",
+    "realistic_receipt_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/qualification/synthetic-daily-450/qualification.json",
+    "small_smoke_receipt_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/qualification/schema-tool-smoke/qualification.json",
+    "stops_receipt_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/offline-guards.json",
+    "coordinator_approval_target": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/coordinator_approval.json",
+    "remote_approval_target": "/home/sankeerth/ai-research-harness/inkling-daily-v1/coordinator_approval.json",
+    "launch_script": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/launch-approved.sh",
+    "actual_case_generation_started": false,
+    "semantic_qualification_warning": "Synthetic native shape/tools/mechanism succeeded, but priorforecast reviews includedextraoriginalforecasts. Original failed semantic receipt preserved; no resampling.",
+    "input_version": "inputs-v3 ONLY; exactoriginal/latest sameorigin+unchangedforecastledger; rootlatestchecks/calendar helpers frozen",
+    "preflight_summary": {
+      "cases": 39,
+      "all_fit": true,
+      "model_calls": 0,
+      "input_range": [
+        46065,
+        52076
+      ]
+    },
+    "capacity_summary": {
+      "all_fit": true,
+      "maximum_input": 188268,
+      "reserved_output": 65536,
+      "extra_tool_margin": 5000,
+      "smallest_remaining_headroom": 3340
+    }
+  },
+  "daily_run_checkpoint": {
+    "runner_pid": 81690,
+    "remote_root": "/home/sankeerth/ai-research-harness/inkling-daily-v1/runs39-v1",
+    "local_root": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214",
+    "freeze_sha256": "927ded23f2b3501026b29073eb63d381f9591fc60ec7af0b22cd377a8ec54c98",
+    "approval_sha256": "1cb59fe1c0736c8740bb99dc0203a049fa0195732b117a81ca47b095b89677d3",
+    "completed_count": 0,
+    "stop_reason": null,
+    "progress_path": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/current-progress.json",
+    "watcher_log": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/supervision.log",
+    "notification_receipts": "/Users/sy/AI Workstation Runs/inkling-daily-development-v1-20261214/notification-receipts.jsonl",
+    "resumption": "Inspect existingPID/status first. Never relaunch into nonempty attempt. If stopped preserve/diagnose; if frozen copy/hashverify alloutputs and supplemental timing/kernel before coordinator evaluation. No actualanswer review/scoring before completefreeze. Noothermodels ortraining."
+  },
+  "daily_current_progress": {
+    "utc": "2026-12-14T09:47:05.949065+00:00",
+    "condition": "daily_price_only_updates_v1",
+    "runner_pid": 81690,
+    "runner_alive": true,
+    "completed": 0,
+    "active_or_last_case": "B06-U20261102",
+    "position": 1,
+    "final_schema_completed": 0,
+    "structural_valid_completed": 0,
+    "prompt_tokens_completed": 0,
+    "generated_tokens_completed": 0,
+    "stop_reason": null,
+    "outputs_frozen": false,
+    "output_complete": null,
+    "hardware_alerts": [],
+    "active_forwarded_calls": 10,
+    "hardware": {
+      "utc": "2026-12-14T09:47:02.813145+00:00",
+      "gpu_c": [
+        "65.91 C",
+        "68.93 C"
+      ],
+      "requested_w": [
+        "115.00",
+        "115.00"
+      ],
+      "enforced_w": [
+        "115.00",
+        "115.00"
+      ],
+      "ecc": [
+        "Enabled",
+        "Enabled"
+      ]
+    }
   }
 }
