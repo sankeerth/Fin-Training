@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-13T20:34:36.338637+00:00",
-  "phase": "Both Inkling batches and scoped evaluation complete; other models deferred",
-  "run_root": "/Users/sy/AI Workstation Runs/orchestration-20261213",
+  "updated_utc": "2026-12-14T04:49:01.552842+00:00",
+  "phase": "OpenCode-only development diagnostic v4 preparation/qualification",
+  "run_root": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213",
   "harness_candidates": [
     "anomalyco/opencode",
     "huggingface/smolagents ToolCallingAgent",
@@ -26,7 +26,7 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "30retained attempts and964frozen files verified. Scoped provisional claim review and single-vendor reconstructed forecast scores saved. No useful analyst/forecast edge established.",
+  "status": "Explicit human authorization relayed by coordinator; oldresult cleanup complete bothhosts; fullbatch NOT started; reuse15cases development diagnostic, not sealed test",
   "engineering_checks": {
     "methods_passed": 27,
     "scope": "Boundary/wire/renderer/launch integrity; no finance validity certificate"
@@ -215,7 +215,7 @@
     "user_decision": "Keep 256K context with 8-bit KV cache; 128K fallback only if necessary.",
     "receipt_path": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/context-capacity-verification.json"
   },
-  "scope": "Inkling only;15cases each explicit/OpenCode; no othermodels",
+  "scope": "Inkling only; revised supported limits; hardware monitoring; separate dev qualification before15case rerun",
   "cleanup_receipt": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/inventory/resume-cleanup.json",
   "coordinator_approval_requested": false,
   "smolagents_removal_receipt": "/Users/sy/AI Workstation Runs/orchestration-20261213/resume-inkling-only/inventory/smolagents-removal-receipt.json",
@@ -614,7 +614,7 @@
     }
   },
   "outputs_copied_local_root": "/Users/sy/AI Workstation Runs/orchestration-20261213/final-runs",
-  "both_outputs_frozen": true,
+  "both_outputs_frozen": false,
   "opencode_runtime_observation": {
     "case_id": "B13",
     "initial_observation_corrected": "Native OpenCode continued generation after length; it was not idle. First model5calls, then toolbudgetstop; no harness code changed.",
@@ -726,5 +726,38 @@
     "clean_input_audited_forecasts": 0,
     "overall_analyst_competence": "not_assessable",
     "independent_expert_review": false
+  },
+  "technical_failure_policy": "STOP batch at safe boundary on execution errors; versionfixes/restarts; do notrepairfinancialmistakes",
+  "cleanup_receipts": [
+    "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/previous-results-removal.json",
+    "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/previous-results-removal-ai4000.json"
+  ],
+  "proposed_limits": {
+    "model_requests": 64,
+    "tool_actions": 512,
+    "completion_tokens_per_request": 65536,
+    "completion_tokens_total": 262144,
+    "prompt_tokens_total": 16777216,
+    "wall_seconds": 7200,
+    "tool_output_bytes_total": 4194304,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "seed": 1729,
+    "max_forwarded_request_bytes": 2097152,
+    "rendered_context_tokens": 262144,
+    "exposed_tools": [
+      "calculator",
+      "price_at",
+      "price_history",
+      "price_stats"
+    ],
+    "retry_policy": "Technical failure stops batch; repairs require new version and retained current-run failures. Financially wrong or malformed completed answers are results, not repair targets.",
+    "concurrency": 1,
+    "served_model_id": "inkling-2-mini",
+    "tokenize_endpoint": "/v1/tokenize"
   }
 }
