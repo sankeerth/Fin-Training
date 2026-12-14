@@ -96,7 +96,11 @@ def build():
                         scope='Separate public retrospective convenience starter; not canonical/protected cases; no model outputs or accepted labels registered')
     harness_path=starter_root/'evaluation/harness_development_summary.json'
     harness_status={'registered_provider_calls':0,'scope':'No external harness development summary registered'}
-    if harness_path.exists():
+    retired_prior_inference=False
+    if harness_path.exists() and json.loads(harness_path.read_text()).get('retired'):
+        retired_prior_inference=True
+        harness_status={'registered_provider_calls':0,'scope':'Prior harness-development result artifacts retired at explicit user request'}
+    elif harness_path.exists():
         harness=json.loads(harness_path.read_text())
         calls=sum(r['model_calls'] or 0 for r in harness['records'])
         if calls!=harness['actual_provider_calls'] or calls!=harness['provider_receipt_files_count']:
@@ -113,7 +117,10 @@ def build():
                             report=str(harness_path.relative_to(ROOT)),scope=harness['scope'])
     final_path=starter_root/'evaluation/inkling_results_summary.json'
     final_status=None
-    if final_path.exists():
+    if final_path.exists() and json.loads(final_path.read_text()).get('retired'):
+        retired_prior_inference=True
+        starter_status['scope']='Earlier budget-limited runs retired; corrected OpenCode-only development rerun authorized, not yet registered as completed'
+    elif final_path.exists():
         final=json.loads(final_path.read_text())
         for filename,want in final.get('artifacts',{}).items():
             path=Path(filename)
@@ -139,8 +146,8 @@ def build():
                           experiment_hypotheses=len(rows('05_experiments/experiment_register.csv'))),
             'development_boolean_checks':{'expected_true':booleans.count(True),'expected_false':booleans.count(False)},
             'active_order':'01_strategy/roadmap.md',
-            'model_run':harness_status['registered_provider_calls']>0,
-            'model_run_scope':'Harness development plus completed Inkling two-harness price-only analyst diagnostic; no trained-model or clean-history edge claim' if final_status else 'Registered harness-development inference; no final15 analyst forecast scores yet',
+            'model_run':retired_prior_inference or harness_status['registered_provider_calls']>0 or final_status is not None,
+            'model_run_scope':'Prior budget-limited inference occurred; its results retired at user request. Corrected OpenCode-only rerun authorized' if retired_prior_inference else ('Registered completed analyst diagnostic; see separate starter status' if final_status else 'Registered harness-development inference; no final15 analyst forecast scores yet'),
             'training_run':False,'market_backtest_run':True,
             'market_backtest_scope':'Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test',
             'qualified_predictive_edge_established':False,

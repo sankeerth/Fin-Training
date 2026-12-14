@@ -148,3 +148,6 @@ User prioritizes actual financial-analysis evaluation over more models or harnes
 Latest clarification: user explicitly removes smolagents from disk/environment (retain result/receipt evidence), requests final15 on BOTH OpenCode and explicit loop, and selects256Kcontext with128Kfallback onlyifneeded. This supersedes the proposed64Kbenchmarkcap. Inkling remains the only loaded model.
 
 December13 completed two-harness Inkling diagnostic: both immutable15-case sets reviewed, single-vendor reconstructed forecast labels/limitations recorded. Larger context did not prevent8Kgeneration/tool/cumulative-budget failures. Other models remain deferred. Detailed result report and registered summary are linked from START_HERE/EVALUATION; no predictive edge or training-readiness inference.
+
+
+December13 latest confirmed decision: discard previous budget-limited results/raw artifacts, keep small supersession note; rerun Inkling with OpenCode ONLY at256Kcontext. Verify adequate reasoning-inclusive generation/tool execution on development tasks first. Stop on technical errors, diagnose/fix and register changed configuration before continuing. Bad completed financial answers remain results; no tuning to favorable forecasts. Other models deferred. Reused public cases are development diagnostics due prior outcome exposure. Follow new hardware monitoring checklist.
