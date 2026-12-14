@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-14T05:07:28.777241+00:00",
-  "phase": "Approved v4 OpenCode15 development diagnostic running",
+  "updated_utc": "2026-12-14T06:52:04.114606+00:00",
+  "phase": "Corrected OpenCode15 completed and provisionally evaluated",
   "run_root": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213",
   "constraints": [
     "one model loaded at a time",
@@ -11,15 +11,10 @@
     "no training/purchases/subscriptions",
     "never read evaluator_only or expose full repository to candidates"
   ],
-  "status": "Launched unchanged frozen v4 after coordinator approval; starting B13 position1 with5s hardware telemetry. Only Inkling loaded; no hardware configuration changes.",
-  "active_job": {
-    "kind": "OpenCode15 approved development diagnostic",
-    "remote_pid": 52903,
-    "run_root": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/runs-v4",
-    "log": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/run-v4.log"
-  },
+  "status": "15 native completions;0 technical stops;7 strict valid contracts; sampled arithmetic agrees but material reasoning/identity/calendar errors and weak forecast coverage. No full analyst/edge claim.",
+  "active_job": null,
   "final_benchmark_started": true,
-  "next_independent_work": "Supervise real run, hardware alerts and technical stop; preserve/freeze/copy outputs for coordinator scoring",
+  "next_independent_work": "Scoped execution/evaluation complete; proposals in evaluation report. Other models remain deferred.",
   "coordinator_decision_needed": null,
   "workstation_context_verification": {
     "verified_utc": "2026-12-13T18:56:29.568178+00:00",
@@ -119,5 +114,319 @@
   "coordinator_approval": {
     "path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/coordinator_approval.json",
     "sha256": "7eae5d5c1269b03a4ec553986ba88be1d3fabc9bf2ec906d0a2cd14b30f24de4"
-  }
+  },
+  "current_run_progress": {
+    "utc": "2026-12-14T06:52:47.540680+00:00",
+    "completed": 15,
+    "results": [
+      {
+        "case_id": "B01",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B02",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B03",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B04",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B05",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B06",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B07",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B08",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B09",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B10",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B11",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B12",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B13",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B14",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      },
+      {
+        "case_id": "B15",
+        "execution_status": "completed",
+        "finish_reason": "stop"
+      }
+    ],
+    "stopped": null,
+    "outputs_frozen": true,
+    "runner_alive": false,
+    "active_or_last_case": null,
+    "alerts": [],
+    "freeze_verification": "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/freeze_verification.json"
+  },
+  "timing_provenance": {
+    "path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/timing-observations/provenance.json",
+    "source": "Existing server.log bounded from run start, Prefill batch new/cached tokens + input-throughput field and Decode batch intervalgen-throughput(~78.5t/s sampled), plus request receipts/case elapsed. No configchanges/newinference.",
+    "limitations": "TTFT unavailable; exact isolated prefill/decode request duration unavailable. SGLang input-throughput logging interval is not assumed pure prefill performance. Per-case tokens/elapsed includes tools/prefill. Refresh bounded log and freeze supplemental receipt after15 completes."
+  },
+  "token_accounting": {
+    "collected_utc": "2026-12-14T06:46:24.406008+00:00",
+    "completed_cases": 15,
+    "sum_prompt_tokens": 5344365,
+    "sum_generated_tokens": 461548,
+    "sum_forwarded_calls": 123,
+    "scope": "All completed v4 cases. Counts include repeated/cached prefixes and generated reasoning; no external API price/tokenizer equivalence implied.",
+    "path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/completed-token-accounting.json",
+    "copied_execution_summaries": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/ongoing-hardware"
+  },
+  "usage_interruption_checkpoint": {
+    "saved_utc": "2026-12-14T06:21:44.972249+00:00",
+    "remote_runner_pid": 52903,
+    "remote_run_root": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/runs-v4",
+    "remote_log": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/run-v4.log",
+    "freeze_sha256": "c01b56683454397eb6a1c4076caa089b07f0e578e0ebbb785a3211979b26bead",
+    "approval_sha256": "7eae5d5c1269b03a4ec553986ba88be1d3fabc9bf2ec906d0a2cd14b30f24de4",
+    "approval_path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/coordinator_approval.json",
+    "completed_count": 10,
+    "active_or_last_case": "B03",
+    "progress_utc": "2026-12-14T06:21:16.274522+00:00",
+    "stop_reason": null,
+    "outputs_frozen": false,
+    "runner_alive_last_check": true,
+    "local_supervision_exec_session": 65050,
+    "local_progress_path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/current-progress.json",
+    "remote_collector_and_watchdogs": "Remain active within unchanged approved external runner; no restart/duplicate/disable",
+    "next_step": "Resume by checking existing PID52903, BATCH_STOPPED.json and OUTPUTS_FROZEN.json. If still running, supervise existing job only. If complete, refresh existing collect_timing.py snapshot, copy runs-v4 and timing-observations, verify every OUTPUTS_FROZEN file hash and run summarize_run.py; then publish handoff for coordinator. If stopped, retain diagnostics and diagnose; no automatic relaunch. No other models or scoring/answer review until outputs frozen.",
+    "prepared_postprocess_script": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/summarize_run.py",
+    "timing_collector_script_remote": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/collect_timing.py",
+    "historical_checkpoint_superseded_by_completion": true
+  },
+  "latest_requested_status_check": {
+    "checked_utc": "2026-12-14T06:42:37.238568+00:00",
+    "remote_runner_pid": 52903,
+    "runner_alive": true,
+    "completed_cases": 14,
+    "all_completed_native_stop": true,
+    "current_case": "B05",
+    "current_position": 15,
+    "current_forwarded_calls": 5,
+    "hardware": {
+      "gpu_temperature_c": [
+        68.36,
+        71.75
+      ],
+      "enforced_power_w": [
+        115,
+        115
+      ],
+      "ecc": [
+        "Enabled",
+        "Enabled"
+      ]
+    },
+    "hardware_alerts": [],
+    "stop_reason": null,
+    "outputs_frozen": false,
+    "blockers": null,
+    "next_step": "Leave existing final case running unchanged. After OUTPUTS_FROZEN appears, refresh timing snapshot, copy/hash-verify full outputs and publish coordinator handoff. No duplicate run or other models.",
+    "historical_checkpoint_superseded_by_completion": true
+  },
+  "coordinator_handoff": {
+    "local_run_root": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/runs-v4",
+    "remote_run_root": "/home/sankeerth/ai-research-harness/inkling-opencode-v4/runs-v4",
+    "output_freeze_path": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/runs-v4/OUTPUTS_FROZEN.json",
+    "output_freeze_sha256": "078dc8d68dbc7b06f53ad309e398de0b3b9823db53b1bb9cd5f441c5276629f3",
+    "verified_original_files": 1032,
+    "artifact_receipt": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/FINAL_ARTIFACT_RECEIPT.json",
+    "artifact_receipt_sha256": "161bb2bc342db86810220629c2a136ead68ab6301f31e15b4ec6e5ae66c0563c",
+    "hardware_timing_report": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/post-run-report/REPORT.md",
+    "hardware_timing_json": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/post-run-report/REPORT.json",
+    "timing_provenance": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/timing-observations/provenance.json",
+    "token_accounting": "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/completed-token-accounting.json",
+    "all15_native_stop": true,
+    "scope": "Reused development diagnostic, price-only; not heldout or full financial analyst validation. No answer/scoring review performed by workstation worker."
+  },
+  "completion_summary": {
+    "completed": 15,
+    "run_complete": true,
+    "all_native_stop": true,
+    "totals": {
+      "prompt_tokens": 5344365,
+      "generated_tokens": 461548,
+      "forwarded_calls": 123,
+      "tool_actions": 313,
+      "case_elapsed_seconds_sum": 5918.2579455490195
+    },
+    "hardware": [
+      {
+        "position": 1,
+        "case": "B13",
+        "duration_s": 532.0,
+        "peak_c": [
+          67.66,
+          70.93
+        ],
+        "last5min_mean_c": [
+          67.17770491803279,
+          70.66885245901639
+        ],
+        "thermal_samples": [
+          0,
+          0
+        ],
+        "alerts": 0
+      },
+      {
+        "position": 4,
+        "case": "B04",
+        "duration_s": 532.3,
+        "peak_c": [
+          67.72,
+          70.87
+        ],
+        "last5min_mean_c": [
+          66.63245901639344,
+          70.17196721311475
+        ],
+        "thermal_samples": [
+          0,
+          0
+        ],
+        "alerts": 0
+      },
+      {
+        "position": 7,
+        "case": "B10",
+        "duration_s": 372.0,
+        "peak_c": [
+          68.21,
+          71.45
+        ],
+        "last5min_mean_c": [
+          67.56393442622951,
+          71.08459016393442
+        ],
+        "thermal_samples": [
+          0,
+          0
+        ],
+        "alerts": 0
+      },
+      {
+        "position": 10,
+        "case": "B08",
+        "duration_s": 285.5,
+        "peak_c": [
+          68.57,
+          71.72
+        ],
+        "last5min_mean_c": [
+          null,
+          null
+        ],
+        "thermal_samples": [
+          0,
+          0
+        ],
+        "alerts": 0
+      },
+      {
+        "position": 15,
+        "case": "B05",
+        "duration_s": 420.5,
+        "peak_c": [
+          69.18,
+          72.14
+        ],
+        "last5min_mean_c": [
+          68.48704918032787,
+          71.85540983606558
+        ],
+        "thermal_samples": [
+          0,
+          0
+        ],
+        "alerts": 0
+      }
+    ],
+    "batch_counters": {
+      "available_comparisons": 144,
+      "changed_or_reset": {},
+      "counter_scope_note": "Batch baseline through final monitored test; no lifetime-history claim",
+      "final_gpu_state": [
+        {
+          "uuid": "GPU-3a341ce8-5610-3eae-311e-787d23e24d84",
+          "requested_w": "115.00",
+          "enforced_w": "115.00",
+          "ecc": "Enabled"
+        },
+        {
+          "uuid": "GPU-40022bdf-1c32-17a6-8b1a-50e35d904eae",
+          "requested_w": "115.00",
+          "enforced_w": "115.00",
+          "ecc": "Enabled"
+        }
+      ]
+    },
+    "kernel_returncode": 0,
+    "kernel_relevant_lines": [],
+    "scheduler_decode_medians_tps": [
+      78.87,
+      79.9,
+      76.98,
+      79.12,
+      79.17,
+      80.06,
+      79.91,
+      81.36,
+      79.76,
+      80.32,
+      80.05,
+      80.0,
+      80.16,
+      80.28,
+      79.84
+    ]
+  },
+  "evaluation_report": "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/REPORT.md",
+  "evaluation_summary": "09_untuned_analyst_benchmark/evaluation/inkling_results_summary.json",
+  "follow_up": "Disabled after completed execution/evaluation; no other models automatically"
 }

@@ -132,7 +132,7 @@ def build():
                           diagnostic_labels=final['qualified_labels'],pending_labels=final['pending_labels'],
                           clean_input_audited_forecasts=final['clean_input_audited_forecasts'],
                           report=final['report_path'],scope=final['scope'])
-        starter_status['scope']='Two completed15-case Inkling price-only retrospective runs registered; no protected generalization or trading-edge claim'
+        starter_status['scope']=final['scope']
         starter_status['executed_evaluation']=final_status
     result={'generated_at':datetime.now(timezone.utc).isoformat(),
             'counts':dict(sources=len(sources),books=len(rows('03_data/book_index.csv')),
@@ -147,7 +147,7 @@ def build():
             'development_boolean_checks':{'expected_true':booleans.count(True),'expected_false':booleans.count(False)},
             'active_order':'01_strategy/roadmap.md',
             'model_run':retired_prior_inference or harness_status['registered_provider_calls']>0 or final_status is not None,
-            'model_run_scope':'Prior budget-limited inference occurred; its results retired at user request. Corrected OpenCode-only rerun authorized' if retired_prior_inference else ('Registered completed analyst diagnostic; see separate starter status' if final_status else 'Registered harness-development inference; no final15 analyst forecast scores yet'),
+            'model_run_scope':'Registered completed analyst diagnostic; see separate starter status. Earlier budget-limited results remain retired.' if final_status else ('Prior budget-limited inference occurred; its results retired at user request. Corrected OpenCode-only rerun authorized' if retired_prior_inference else 'Registered harness-development inference; no final15 analyst forecast scores yet'),
             'training_run':False,'market_backtest_run':True,
             'market_backtest_scope':'Bounded current-version price-only causal development policy replay; not model forecasts or a qualified edge test',
             'qualified_predictive_edge_established':False,

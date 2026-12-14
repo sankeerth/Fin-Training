@@ -52,6 +52,6 @@ Follow [the saved hardware-monitoring checklist](RUN_PROTOCOL.md#hardware-monito
 
 ## Coordination and completion
 
-The previous recurring follow-up is paused. Direct coordination for this corrected run is authorized. If monitoring is resumed, restrict it to this OpenCode/Inkling run, preserve actual usage/reset handling and keep unchanged snapshots quiet. No automatic return to other models.
+The corrected run and initial evaluation are complete. The scoped follow-up is disabled after reporting. No automatic return to other models. Current result identities and external report paths are in evaluation/inkling_results_summary.json. Earlier discarded results remain deleted.
 
 Persist the active configuration, tested limitations, exact run paths and next step in orchestration_status.json. Report completed analyses, supported and unsupported claims, forecast coverage/proper losses and all material source/time limits. Finish with a clear capability conclusion and concrete remaining gaps, even when the result is poor. Refresh the single source-only root ZIP at coherent committed checkpoints; do not include large raw model outputs or weights.

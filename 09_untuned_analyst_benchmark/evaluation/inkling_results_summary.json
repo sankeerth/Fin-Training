@@ -1,6 +1,104 @@
 {
-  "retired": true,
-  "reason": "Previous budget-limited results discarded at user request; not a financial-capability verdict.",
-  "replacement": "OpenCode-only corrected development diagnostic; see ORCHESTRATION.md.",
-  "prior_inference_occurred": true
+  "retired": false,
+  "condition": "inkling_opencode_price_only_development_v4",
+  "scope": "One completed15-case corrected OpenCode-only Inkling price-only DEVELOPMENT diagnostic; reused public cases, outcome-exposed coordinator, unverified original availability; no protected generalization/full analyst/trading-edge claim",
+  "context_tokens": 262144,
+  "harnesses": {
+    "opencode": {
+      "attempts": 15,
+      "status_counts": {
+        "native_completed": 15,
+        "technical_stops": 0,
+        "strict_contract_valid": 7,
+        "strict_contract_rejected": 8
+      },
+      "usage": {
+        "forwarded_model_calls": 123,
+        "input": 5344365,
+        "generated": 461548
+      }
+    }
+  },
+  "qualified_labels": 22,
+  "pending_labels": 23,
+  "clean_input_audited_forecasts": 0,
+  "report_path": "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/REPORT.md",
+  "artifacts": {
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/REPORT.md": "d745d7f285738a324443926506edbbfe8a976845cbeb4f37b5d9a049b36f6ce0",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/analysis_review.json": "95faa0c3ac63aea65effd4c1707863565ebf3beb14e5e0d08814aa3aff5735c4",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/claim_audit.json": "765a6f22825913378cd169de18829ba7d415b3c1fc8a10b1eff16d76c028d8ae",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/forecast_scores.json": "cda17815e2d09d1ea9eeda694799c970133c54e78326965e78ecf8dde5e59625",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/freeze_verification.json": "0004c17955d3a78bf6acf190284a4145eb10031d7b8cf58d3498b13ff02dfc8e",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/audit_current_run.py": "2e74cba286e26dd7108eb947b1b2c3f55e7da80e068489cfc63f9fa04b1446c5",
+    "/Users/sy/Documents/Fin Training Runs/inkling-opencode-v4-evaluation-20261213/build_review.py": "64743b3e84380421007ff3f2bc0f034695b715573d5863453a406e854132fd33",
+    "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/runs-v4/OUTPUTS_FROZEN.json": "078dc8d68dbc7b06f53ad309e398de0b3b9823db53b1bb9cd5f441c5276629f3",
+    "/Users/sy/AI Workstation Runs/inkling-opencode-development-v4-20261213/runs-v4/predictions.jsonl": "b75f57ca469fd03aea88cb325e79f30d59507ffd9389a9fa8595c923ec0d3af9"
+  },
+  "forecast_metrics": {
+    "5": {
+      "resolved": 15,
+      "valid_forecasts": 5,
+      "coverage": 0.3333333333333333,
+      "fallback_count": 10,
+      "unresolved": {},
+      "standalone_valid_only_brier": 0.21400000000000002,
+      "model_plus_fixed_half_fallback_brier": 0.23800000000000004,
+      "fixed_half_reference_brier": 0.25,
+      "input_audited_forecasts": 0,
+      "input_audited_valid_only_brier": null,
+      "median_mae_valid_only": 0.20395555682295724,
+      "mean_twice_pinball_valid_only": 0.15237481010101225,
+      "interval80_empirical_coverage_valid_only": 0.2,
+      "interval80_mean_width_valid_only": 0.20859999999999998
+    },
+    "20": {
+      "resolved": 6,
+      "valid_forecasts": 1,
+      "coverage": 0.16666666666666666,
+      "fallback_count": 5,
+      "unresolved": {
+        "pending": 9
+      },
+      "standalone_valid_only_brier": 0.20249999999999996,
+      "model_plus_fixed_half_fallback_brier": 0.24208333333333332,
+      "fixed_half_reference_brier": 0.25,
+      "input_audited_forecasts": 0,
+      "input_audited_valid_only_brier": null,
+      "median_mae_valid_only": 0.051916423295350074,
+      "mean_twice_pinball_valid_only": 0.03058308996201674,
+      "interval80_empirical_coverage_valid_only": 0.0,
+      "interval80_mean_width_valid_only": 0.08
+    },
+    "60": {
+      "resolved": 1,
+      "valid_forecasts": 0,
+      "coverage": 0.0,
+      "fallback_count": 1,
+      "unresolved": {
+        "pending": 14
+      },
+      "standalone_valid_only_brier": null,
+      "model_plus_fixed_half_fallback_brier": 0.25,
+      "fixed_half_reference_brier": 0.25,
+      "input_audited_forecasts": 0,
+      "input_audited_valid_only_brier": null,
+      "median_mae_valid_only": null,
+      "mean_twice_pinball_valid_only": null,
+      "interval80_empirical_coverage_valid_only": null,
+      "interval80_mean_width_valid_only": null
+    }
+  },
+  "numeric_audit": {
+    "passed": 114,
+    "failed": 0,
+    "unavailable_structured": 3
+  },
+  "original_results_remain_deleted": true,
+  "strict_failure_reasons": {
+    "valid_contract_self_report_not_source_certification": 7,
+    "parse_or_contract_failure: Expecting value: line 1 column 1 (char 0)": 4,
+    "parse_or_contract_failure: Invalid condition name/state": 1,
+    "parse_or_contract_failure: Invalid/duplicate source identity": 1,
+    "post_cutoff_source": 2
+  }
 }

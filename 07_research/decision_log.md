@@ -151,3 +151,7 @@ December13 completed two-harness Inkling diagnostic: both immutable15-case sets 
 
 
 December13 latest confirmed decision: discard previous budget-limited results/raw artifacts, keep small supersession note; rerun Inkling with OpenCode ONLY at256Kcontext. Verify adequate reasoning-inclusive generation/tool execution on development tasks first. Stop on technical errors, diagnose/fix and register changed configuration before continuing. Bad completed financial answers remain results; no tuning to favorable forecasts. Other models deferred. Reused public cases are development diagnostics due prior outcome exposure. Follow new hardware monitoring checklist.
+
+
+### December 13 — corrected OpenCode-only diagnostic completed
+15/15 native completions, no technical stop;1032 frozen files independently hash-verified. Current-only provisional evaluation is registered in09_untuned_analyst_benchmark/evaluation/inkling_results_summary.json. Seven strict valid contracts;114 sampled numerical checks agree, but calendar/identity/activation/risk mistakes and limited forecast coverage remain. Four native wrappers were inspected manually but not repaired into scored forecasts. Two capture/observation-clock errors are not proof of substantive future-price access. This reused price-only condition does not test full news/macro/options expertise or protected predictive edge. Earlier results remain deleted; no further models/training started.
